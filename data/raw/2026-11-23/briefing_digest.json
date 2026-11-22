@@ -1,0 +1,91 @@
+{
+  "run_date": "2026-11-23",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 25028.98,
+      "unit": null,
+      "change_pct": -5.61,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 25126.5,
+      "unit": null,
+      "change_pct": -5.54,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 6910.39,
+      "unit": null,
+      "change_pct": -3.7,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 6935.0,
+      "unit": null,
+      "change_pct": -3.64,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 35.89,
+      "unit": null,
+      "change_pct": 26.2,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 4.91,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": -14
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1346.13,
+      "unit": "원",
+      "change_pct": 1.18,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 8408.59,
+      "unit": null,
+      "change_pct": -10.73,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 0,
+    "label": "극도의 공포",
+    "vix": 35.89
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [],
+  "themes": [],
+  "outlook": {
+    "direction": "gap_down",
+    "strong": true
+  }
+}

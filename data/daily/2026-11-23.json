@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.1",
+  "run_date": "2026-11-23",
+  "weekday_ko": "월",
+  "us_session": "2026-11-20",
+  "us_market_closed": false,
+  "generated_at": "2026-11-22T21:25:46Z",
+  "run_status": "DEGRADED",
+  "banner": {
+    "level": "warn",
+    "text_ko": "일부 데이터를 가져오지 못했습니다: 뉴스 요약 일부 없음(제목만 표시)"
+  },
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "symbol": "^NDX",
+      "group": "index",
+      "required": true,
+      "value": 25028.98,
+      "unit": null,
+      "change": -1488.07,
+      "change_pct": -5.61,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        27197.15,
+        27001.78,
+        27116.26,
+        26517.05,
+        25028.98
+      ],
+      "as_of": "2026-11-20T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형 비금융 기업 100개의 흐름을 보는 지수입니다. 국내 기술주와의 연결을 살펴보는 관찰 지표입니다."
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "symbol": "NQ=F",
+      "group": "futures",
+      "required": true,
+      "value": 25126.5,
+      "unit": null,
+      "change": -1473.75,
+      "change_pct": -5.54,
+      "change_bp": null,
+      "contract": "2026-12",
+      "spark": [
+        27284.25,
+        27075.5,
+        27186.75,
+        26600.25,
+        25126.5
+      ],
+      "as_of": "2026-11-20T21:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "나스닥100 근월물 선물입니다. 미국장 마감 이후 분위기 변화를 보여주며, 현물과 기준 시각이 다를 수 있습니다."
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "symbol": "^GSPC",
+      "group": "index",
+      "required": true,
+      "value": 6910.39,
+      "unit": null,
+      "change": -265.44,
+      "change_pct": -3.7,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39
+      ],
+      "as_of": "2026-11-20T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형주 시장 전반의 흐름을 확인하는 지수입니다."
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "symbol": "ES=F",
+      "group": "futures",
+      "required": true,
+      "value": 6935.0,
+      "unit": null,
+      "change": -262.25,
+      "change_pct": -3.64,
+      "change_bp": null,
+      "contract": "2026-12",
+      "spark": [
+        7439.0,
+        7359.0,
+        7340.5,
+        7197.25,
+        6935.0
+      ],
+      "as_of": "2026-11-20T21:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 근월물 선물입니다. 미국장 마감 이후에도 달라지는 시장 분위기를 볼 수 있습니다."
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "symbol": "^VIX",
+      "group": "volatility",
+      "required": true,
+      "value": 35.89,
+      "unit": null,
+      "change": 7.45,
+      "change_pct": 26.2,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        22.91,
+        25.46,
+        24.56,
+        28.44,
+        35.89
+      ],
+      "as_of": "2026-11-20T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 옵션 가격으로 계산한 시장의 예상 변동성입니다. 하락이 국내장 상승을 보장하지는 않습니다."
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "symbol": "^TNX",
+      "group": "rates",
+      "required": true,
+      "value": 4.91,
+      "unit": "%",
+      "change": -0.14,
+      "change_pct": null,
+      "change_bp": -14,
+      "contract": null,
+      "spark": [
+        5.12,
+        5.1,
+        5.07,
+        5.05,
+        4.91
+      ],
+      "as_of": "2026-11-20T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 10년 만기 국채 수익률입니다. 변화는 bp로 표시하며, 3bp는 0.03%포인트입니다."
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "symbol": "KRW=X",
+      "group": "fx",
+      "required": true,
+      "value": 1346.13,
+      "unit": "원",
+      "change": 15.73,
+      "change_pct": 1.18,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        1333.25,
+        1335.67,
+        1333.01,
+        1330.4,
+        1346.13
+      ],
+      "as_of": "2026-11-20T22:35:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "1달러당 원화 가격입니다. 값이 오르면 원화 약세를 뜻합니다. 역외 시세 기준이며 기준 시각을 함께 표시합니다."
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "symbol": "^SOX",
+      "group": "sector",
+      "required": false,
+      "value": 8408.59,
+      "unit": null,
+      "change": -1011.13,
+      "change_pct": -10.73,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        9610.65,
+        9642.88,
+        9652.8,
+        9419.72,
+        8408.59
+      ],
+      "as_of": "2026-11-20T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 반도체 업종 지수입니다. 국내 반도체 업종과의 연결을 관찰하는 데 초점을 둡니다."
+    }
+  ],
+  "sentiment": {
+    "source": "VIX",
+    "vix": 35.89,
+    "score": 0,
+    "label": "극도의 공포",
+    "label_en": "EXTREME FEAR",
+    "method": "vix_percentile_252d_v0",
+    "note_ko": "VIX 기반 자체 산출 · CNN Fear & Greed 아님"
+  },
+  "outlook": {
+    "direction": "gap_down",
+    "strong": true,
+    "basis_ko": "반도체(SOX) −10.73% · 한국 ETF(EWY) −8.42% · VIX +26.20%",
+    "hit_rate": 0.833,
+    "test_days": 30,
+    "calibrated": "2026-11-09",
+    "method": "sox_ewy_vix_ols_v1",
+    "note_ko": "시가 이후 장중 흐름은 밤사이 지표로 예측하기 어렵습니다."
+  },
+  "calendar": {
+    "released": [
+      {
+        "time_utc": "2026-11-20T13:25:00Z",
+        "event": "FOMC Member Waller Speaks",
+        "event_ko": "FOMC Member Waller Speaks",
+        "importance": "medium",
+        "forecast": null,
+        "previous": null,
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": null
+      },
+      {
+        "time_utc": "2026-11-20T15:00:00Z",
+        "event": "Revised UoM Consumer Sentiment",
+        "event_ko": "미시간대 소비자심리(확정)",
+        "importance": "medium",
+        "forecast": "51.7",
+        "previous": "51.0",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "소비"
+      },
+      {
+        "time_utc": "2026-11-20T15:00:00Z",
+        "event": "Revised UoM Inflation Expectations",
+        "event_ko": "Revised UoM Inflation Expectations",
+        "importance": "medium",
+        "forecast": null,
+        "previous": "4.3%",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": null
+      }
+    ],
+    "upcoming": [],
+    "status": "ok"
+  },
+  "news": [
+    {
+      "id": "n_f9649999",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Procter & Gamble Has Raised Its Dividend 70 Straight Years. Here's Why I'd Buy Before 2027.",
+      "preview_ko": "",
+      "published_at": "2026-11-22T21:00:02Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGNzQmh2Vnc4RFBpTGxCa0N5VzU5SV92QjFMZzZLSkx4ajl3M1NNQnB4T1lXMG05QU1lM3c2clFZSmtKTWFhbDVOZzkwWUZhWklocXBsMHVOdzZFZHc0OHNDVFFHQk1pSVViVmRvUkdORFBIRWtEQ0ZmUk5CMVA3TDNSQ0xIMVJrUGEyaEF0eHZJcWtOWm5UVHNES2tKZzd5WFF6dkhBZGFRRF9xWWFVMTZLbTFiVXRBNjR1ZURLODBxY0RIMjBv?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7dfab6eb",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "U.S. Treasury Secretary Scott Bessent Just Delivered Great News to Former Nvidia CEO Jensen Huang. Should You Buy Nvidia Stock Before Nov. 25?",
+      "preview_ko": "",
+      "published_at": "2026-11-22T20:48:04Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUEVKRkVqR0szTXRkd3d2TUdIc09Iczc0VFZQdkRFU2xIWGVNSWJRMXRKVlVyM1hBb3E3amtoaWo4Y0c2VFozQ2VpQ3V3VWJiR29ySUVSU1hnYTBDMTZSVDNUNkh4QVlwdG12ZU5ZOFBSRlB6Y0NHbDVDRDVTeWJhdUlHY3djRUVvejlESnhZV0IxTGgwMU5vM00zWkdRMmc1NzVkTGI2cExaMFpSZnNmeVFpakNIaDF6bmJMcXFIWEUzckRkTVZJc3pKdWVLazNzdWdXcEhDYXZBQmxTZEZKVTRlNG1tSDBCSkg4Sm5qRHBQcWJvSFVfY0syV1R6cHhsVEFTTkNpYzVtdFR2SGc?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_740a6fd9",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Warren Buffett’s Successor, Greg Abel, Has Invested Nearly 47% of Berkshire Hathaway’s $360 Billion Stock Portfolio in Just 3 Stocks (and None Are AI Hyperscalers)",
+      "preview_ko": "",
+      "published_at": "2026-11-22T20:47:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPam9lcUIybDhzMEFMZkFsU2xZWkdJR19fOGplTllISm95UXQ5SmVkLXlUMnZobzhDMmVWWlAtYjFsVzFfQjhPWGZwSkl2bnFvLTZnajEtYnlyQkFYcFUyYVRDMVoxb25UYmJNdWZnaXlJQzhMdHFZYUl3Z0RxbGxLUWNoeU5fQW85REdLWmMtRmNONnV4MXBWLU8zWVlLV3lF?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f11fd924",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Why York Space Systems Stock Plunged This Week",
+      "preview_ko": "",
+      "published_at": "2026-11-22T20:34:08Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3RiVEMwWElfRXpBRlBlUFFlMzJEVXdfV0ZYT3Bjbi16NE5TenYxRnhWcW9rX2I2YndXaTVpX0xVRGp5cFhMSGRaQzJYRzdYc3lVRGNONl9QUkk5Mk1vZjFHYjhPZzBveUN5c2NEcWJGandYSVRsenZ0X1EtZXlkemJQTWpmaWo0ZVc3YlJwV3lrbXh2NmlocHBJSk5hTXh6ck9UcA?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1a9a76d0",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Dip Buyers Hesitate to Step In as Nasdaq 100 Nears a Bear Market",
+      "preview_ko": "",
+      "published_at": "2026-11-22T20:31:44Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHZubEhRQlFlOHctVERKbjNHYUJoS2ZpQk9FOEhoX1JMY2Z4LW1maVJ4OVBPRzJ1R213dW9nd0l6NmpxWXhxbDJfRHNXOVZwdHVtUk1YYjFDM2FDRUhQUElKaE5GeHlWUlBkV0RvNXhHLVloem9EUmZwdlZfeVZtN2VuQkptcGdHclBZQkhlV0tEbkxOODVqY1R4dm91azczNXBEMmpxUXNsY2J6UEVxRUpNYWUxZw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2f6a43bf",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Does Anthropic Have a Competitive Advantage? These are the Four Big Ones",
+      "preview_ko": "",
+      "published_at": "2026-11-22T20:30:02Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOS12WU1wSHRKVGd0Ri1maGVSSS13eGtFWHlKNzVBcnFQQ0RPWTZSMnlrUTA0YnRVRHI2T19JdE4zYWFuLVE3bnEtS3ZQQXJreTlQSHNDR1RYMi1WS1Jwa3FKaC1ZLUZtTk45bjRBVk1ISjMxUzRMTEVWZlFycGtMS2VpU2FaNXNaTmw5aW8wM0poUVhBd19XRnNnM0dVUGV2UVhub3VWcXc1WGVJQnlYZW5VaW8?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_76ee9836",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "When Can Anthropic Insiders Sell? What the Post-IPO Lockup Period Means for Shareholders.",
+      "preview_ko": "",
+      "published_at": "2026-11-22T20:29:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY09GSEV4TkItSW1jZW9HV0JId1JtV2dKblJYUlZkR0QyNDhtRm9jZDZqamtsYzZzRXQwSGhzN3dqRHozSFZIOXo1YnRVdW82eEtVYjJPT2lsRHJsdEphbmNsaEVLLVdNR0tVYl9JN1pOeVpvb3htQkczZE1DcnN6RzI2cWR3TVN3VDhZeXh1RkhHUjJLcnhGbWpDQjhfZw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ccb38cb0",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Trump Points Finger At Dems For Stock Market Slide: 'It Will Only Get Worse'",
+      "preview_ko": "",
+      "published_at": "2026-11-22T20:26:05Z",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUV5a2U0SnBCN3dSUHBJYzU1Yl9wTWhFSVpsLXA0NlQtTDBIZDBOUDc4U1Y2Tjd6LWdxblNrbkVieHVzeU1lU1hnMlF3ZXF5bWtDMW0tNFRQdkpEcEhWYjRMaVRtOEtUQUJUZUtxWlFmSVpPNkxWSG5ldTJTM2s0OENSRQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    }
+  ],
+  "themes": [],
+  "themes_rule_ko": "S&P 500(−3.70%)보다 1%p 이상 오른 종목만",
+  "briefing": {
+    "direction": "gap_down",
+    "direction_ko": "갭하락 우세",
+    "confidence": "high",
+    "headline_ko": [
+      "미 기술주 급락,",
+      "반도체 먼저 확인"
+    ],
+    "headline_emphasis": "반도체",
+    "points": [
+      {
+        "title_ko": "위험회피",
+        "text_ko": "나스닥100과 S&P 500 모두 크게 밀렸습니다."
+      },
+      {
+        "title_ko": "금리·환율",
+        "text_ko": "미국 10년물은 −14bp, 원 / 달러는 올랐습니다."
+      },
+      {
+        "title_ko": "국내연결",
+        "text_ko": "필라델피아 반도체 급락에 반도체를 관찰합니다."
+      }
+    ],
+    "focus_chips": [
+      {
+        "label": "반도체",
+        "anchor": "#news"
+      }
+    ],
+    "risks_ko": [
+      "VIX 상승과 원 / 달러 강세가 오늘 부담입니다."
+    ],
+    "source": "gpt-5.5",
+    "label": "참고용"
+  },
+  "sources": [
+    {
+      "name": "yfinance",
+      "items": [
+        "NDX",
+        "NQ",
+        "SPX",
+        "ES",
+        "VIX",
+        "US10Y",
+        "USDKRW",
+        "SOX"
+      ]
+    },
+    {
+      "name": "KRX 상장 목록(FinanceDataReader)",
+      "items": [
+        "themes"
+      ]
+    },
+    {
+      "name": "Forex Factory",
+      "items": [
+        "calendar"
+      ]
+    },
+    {
+      "name": "CNBC Top News RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "CNBC Markets RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "MarketWatch Top Stories RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - US stocks RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - Fed / rates RSS",
+      "items": [
+        "news"
+      ]
+    }
+  ],
+  "warnings": [
+    "뉴스 요약 일부 없음(제목만 표시)"
+  ]
+}
