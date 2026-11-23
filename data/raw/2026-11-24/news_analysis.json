@@ -1,0 +1,2208 @@
+{
+  "news": [
+    {
+      "id": "n_0aa90cd0",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Dow soars 1,400 points; Nasdaq surges 6% in its best day since April 2025 as Jensen Huang returns to Nvidia",
+      "preview_ko": "",
+      "published_at": "2026-11-23T21:10:49Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e3a79f42",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "엔비디아 CEO 복귀, 주가 31% 급등",
+      "preview_ko": "젠슨 황 CEO 복귀 소식에 엔비디아 주가가 급등했다.",
+      "published_at": "2026-11-23T21:08:05Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "summary_ko": [
+        "엔비디아 이사회는 미국 정부 고위층의 의견을 반영했다고 밝혔다.",
+        "젠슨 황의 복귀로 주가는 31% 상승했다.",
+        "이는 투자자들에게 긍정적인 신호로 작용하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 주가 상승을 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [
+        "NVDA +31.48%"
+      ],
+      "coverage": 8
+    },
+    {
+      "id": "n_26e93aaa",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "CrowdStrike to buy Zscaler in $44 billion deal as AI supercharges cyberattacks",
+      "preview_ko": "",
+      "published_at": "2026-11-23T21:04:03Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_5b5a2db0",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "연준 존 윌리엄스, 금리 인상 가능성 언급",
+      "preview_ko": "인플레이션 목표 달성을 위한 금리 인상이 예상된다.",
+      "published_at": "2026-11-23T21:02:17Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+      "summary_ko": [
+        "연준의 존 윌리엄스는 인플레이션을 2027년까지 2% 목표에 가깝게 만들 것이라고 말했다.",
+        "그는 시간이 지남에 따라 금리가 더 높아질 가능성을 시사했다.",
+        "이는 시장에 중요한 신호로 작용할 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 금리 동향에 대한 확인이 필요하다."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 +1bp"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_cc01cc3d",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Jensen Huang cheered by Nvidia employees after return, pledges to be a better CEO",
+      "preview_ko": "",
+      "published_at": "2026-11-23T20:57:41Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/jensen-huang-nvidia-ceo-return.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6c942604",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "엔비디아, AI 거래에 새로운 활력 불어넣다",
+      "preview_ko": "엔비디아의 복귀가 AI 거래에 긍정적인 영향을 미쳤다.",
+      "published_at": "2026-11-23T20:03:25Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/investingclub/2026/11/23/nvidia-breathes-new-life-into-the-ai-trade-plus-qnity-inks-a-smart-deal-to-get-stronger.html",
+      "summary_ko": [
+        "엔비디아의 CEO 복귀가 AI 거래에 새로운 활력을 주고 있다.",
+        "투자자들은 긍정적인 반응을 보이고 있다.",
+        "이는 시장에 긍정적인 영향을 미칠 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1a5c8d17",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "아마존, AI 스타트업 Decart 인수",
+      "preview_ko": "AI 모델 동기화 소프트웨어로 주목받고 있다.",
+      "published_at": "2026-11-23T19:34:38Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html",
+      "summary_ko": [
+        "아마존이 AI 스타트업 Decart의 칩 소프트웨어를 인수한다고 발표했다.",
+        "Decart는 AI 모델을 다양한 칩에서 동기화하는 소프트웨어로 유명하다.",
+        "이는 아마존의 AI 전략 강화에 기여할 것으로 보인다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_c54cbd73",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "기술주, 엔비디아 CEO 복귀로 반등",
+      "preview_ko": "기술주가 엔비디아 소식에 반등했다.",
+      "published_at": "2026-11-23T19:19:08Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html",
+      "summary_ko": [
+        "엔비디아 이사회가 젠슨 황의 복귀를 승인하면서 기술주가 반등했다.",
+        "나스닥은 지난주 10% 하락 후 반등세를 보이고 있다.",
+        "이는 기술주에 긍정적인 영향을 미칠 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 엔비디아의 긍정적인 소식에 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_bf1b713d",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "DNI Jay Clayton tapped as acting national cyber director",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:12:49Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/jay-clayton-cyber-director-kirsten-davies-trump.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_bb9ac655",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "ESPN, NFL to show Super Bowl 61 in Imax theaters",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:08:37Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/espn-nfl-super-bowl-imax.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_507d187c",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주주, 옵션 시장 활용 방안 제시",
+      "preview_ko": "엔비디아 주주들이 손실을 회복할 수 있는 방법을 제시했다.",
+      "published_at": "2026-11-23T18:52:46Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/an-options-strategy-for-making-even-more-of-your-money-back-in-nvidia-.html",
+      "summary_ko": [
+        "엔비디아 주주들은 옵션 시장을 통해 손실을 회복할 수 있는 전략을 모색하고 있다.",
+        "이 전략은 주가 하락에 대응하기 위한 방법으로 제안되었다.",
+        "주주들에게는 추가적인 수익을 창출할 기회가 될 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 엔비디아 주가 흐름 확인 필요."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_a882940f",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "모건스탠리, 큰 매수 기회 도래 분석",
+      "preview_ko": "모건스탠리는 최근 매도세가 매수 기회를 만들었다고 분석했다.",
+      "published_at": "2026-11-23T18:42:36Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/morgan-stanley-says-this-is-a-big-buying-opportunity-were-not-going-to-miss-it.html",
+      "summary_ko": [
+        "모건스탠리는 최근의 매도세가 매수 기회를 제공했다고 분석했다.",
+        "투자자들에게 포트폴리오 조정의 신호로 해석되고 있다.",
+        "시장 심리가 회복될 가능성을 시사한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 투자자들의 매수 심리 변화 여부 관찰."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e8321516",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아, 전 CEO 복귀로 주가 상승 기대",
+      "preview_ko": "전 CEO의 복귀가 엔비디아 주가에 긍정적 영향을 미칠 것으로 예상된다.",
+      "published_at": "2026-11-23T18:11:14Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
+      "summary_ko": [
+        "엔비디아는 전 CEO 젠슨 황의 복귀로 주가가 안정될 것으로 기대하고 있다.",
+        "황의 복귀는 AI 관련 주식에 긍정적인 영향을 미칠 것으로 보인다.",
+        "시장 전문가들은 이로 인해 매도세가 멈출 것으로 전망하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 주가 흐름을 따라 강세로 출발하는지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_de960aad",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stocks making the biggest moves Monday: Boeing, Nvidia, CoreWeave, Newmont & more",
+      "preview_ko": "",
+      "published_at": "2026-11-23T18:05:00Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/stocks-moving-the-most-today-live-updates.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_efc83263",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "젠슨 황 복귀, 시장 매도세 완화 기대",
+      "preview_ko": "젠슨 황의 복귀가 시장의 매도세를 완화할 것으로 보인다.",
+      "published_at": "2026-11-23T18:00:47Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
+      "summary_ko": [
+        "젠슨 황의 복귀가 AI 관련 주식의 안정성을 높일 것으로 예상된다.",
+        "전문가들은 이로 인해 시장의 매도세가 멈출 가능성이 있다고 분석하고 있다.",
+        "다만, 여전히 데이터 센터와 지출 리스크는 남아있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 시장 반응을 주목할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_93833278",
+      "category": "geopolitics_commodities",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "트럼프, 엔비디아 CEO 복귀 거래 언급",
+      "preview_ko": "트럼프는 엔비디아 CEO 복귀에 대한 거래를 언급했다.",
+      "published_at": "2026-11-23T17:16:39Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html",
+      "summary_ko": [
+        "트럼프 대통령은 엔비디아의 젠슨 황 복귀에 대한 거래를 언급했다.",
+        "그는 황의 복귀가 국가 안보에 위협이 되지 않을 것이라고 말했다.",
+        "이 발언은 엔비디아 주가에 긍정적인 영향을 미칠 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 업종의 엔비디아 주가 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f47b3e74",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims",
+      "preview_ko": "",
+      "published_at": "2026-11-23T16:45:31Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_580ba0c4",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market",
+      "preview_ko": "",
+      "published_at": "2026-11-23T15:30:27Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c8eae1b2",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "주택 시장 동결이 경제에 미치는 영향",
+      "preview_ko": "모기지 금리 급등으로 주택 시장이 얼어붙었다.",
+      "published_at": "2026-11-23T15:22:03Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/housing-market-real-estate-economy.html",
+      "summary_ko": [
+        "모기지 금리가 급등하면서 주택 시장이 얼어붙고 있다.",
+        "이로 인해 구매자와 판매자 모두 어려움을 겪고 있다.",
+        "경제 전반에 부정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 부동산 시장의 동향과 소비 심리 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_129a26de",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "Nvidia 칩 사건에 대한 새로운 조사",
+      "preview_ko": "Nvidia 칩 사건에 대한 조사가 진행 중이다.",
+      "published_at": "2026-11-23T14:40:11Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-megaspeed-chipmaker-us.html",
+      "summary_ko": [
+        "미국이 Megaspeed와 Alice Huang에 대한 조사를 시작했다.",
+        "이들은 Nvidia 칩 사건과 관련된 인물로 알려져 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 동향 확인 필요."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0d3acef7",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "VIX 급등, 매수 신호로 해석",
+      "preview_ko": "VIX의 급등이 매수 기회를 시사할 수 있다.",
+      "published_at": "2026-11-23T14:14:28Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/wall-streets-fear-gauge-just-flashed-a-buy-sign.html",
+      "summary_ko": [
+        "VIX의 급등이 매수 신호로 해석되고 있다.",
+        "역사적으로 이러한 패턴이 매수 기회를 나타낸 경우가 많았다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 증시의 변동성 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_499f2d10",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "피자 체인, 수요 감소 압박",
+      "preview_ko": "피자 체인들이 수요 감소에 직면하고 있다.",
+      "published_at": "2026-11-22T13:00:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/22/pizza-chains-sales-glp-1-demand.html",
+      "summary_ko": [
+        "도미노, 파파존스, 피자헛이 수요 감소와 경쟁 심화에 직면하고 있다.",
+        "GLP-1 사용이 문제의 일부로 지적되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 외식업체의 수요 변화 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b84aff7e",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "Bessent의 입장 변화가 시사하는 바",
+      "preview_ko": "Bessent의 입장 변화가 주목받고 있다.",
+      "published_at": "2026-11-23T21:00:59Z",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
+      "summary_ko": [
+        "재무장관 Scott Bessent가 Nvidia에 대한 입장을 바꿨다.",
+        "그의 변화가 트럼프와 중국에 대한 경향을 드러낸다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 정책 변화 확인 필요."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2ca0a484",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "기술 장애가 새로운 종말 경제를 부추긴다",
+      "preview_ko": "기술 장애가 AI 사이버 공격에 대한 우려를 증대시킨다.",
+      "published_at": "2026-11-21T15:04:56Z",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/11/21/emergency-prep-spending-tech-outages.html",
+      "summary_ko": [
+        "최근 기술 장애로 AI 사이버 공격과 전력망에 대한 우려가 커지고 있다.",
+        "이로 인해 종말 경제에 대한 논의가 활발해지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 기술 업종의 직접적인 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c1e5edac",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "연준 의장, AI 혁명에 대한 고민 필요",
+      "preview_ko": "AI가 전환점에 이르렀다는 분석이 제기됐다.",
+      "published_at": "2026-11-20T21:07:08Z",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
+      "summary_ko": [
+        "케빈 워시가 AI의 전환점에 대해 언급했다.",
+        "그는 일자리와 금리에 대한 어려운 질문에 직면하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0ec33f30",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "엔비디아, 하루 최대 주가 상승 기록",
+      "preview_ko": "엔비디아 주가가 30% 이상 급등했다.",
+      "published_at": "2026-11-23T21:19:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/short-sellers-get-smoked-as-nvidia-tallies-biggest-one-day-gain-in-stock-market-history-e9dc6e9c?mod=mw_rss_topstories",
+      "summary_ko": [
+        "엔비디아가 하루 만에 30% 이상 상승하며 주식 시장 역사상 최대 상승폭을 기록했다.",
+        "이에 따라 공매도 투자자들이 큰 손실을 입었다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 급등을 따라 상승하는지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_bec8b776",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "HPE, 역대 최고의 성장률 기록",
+      "preview_ko": "HPE의 실적이 주가 상승의 촉매가 되고 있다.",
+      "published_at": "2026-11-23T21:16:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/hpe-just-posted-its-strongest-growth-ever-and-its-stock-is-tacking-on-more-big-gains-4421cebb?mod=mw_rss_topstories",
+      "summary_ko": [
+        "HPE가 역대 최고의 성장률을 기록하며 주가가 상승하고 있다.",
+        "엔비디아 CEO의 복귀가 긍정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 업종의 동반 상승 여부 관찰."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_a8adecbd",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 CEO 복귀, 주식 시장 구세주 역할",
+      "preview_ko": "엔비디아 CEO의 복귀가 주식 시장에 긍정적 영향을 미쳤다.",
+      "published_at": "2026-11-23T20:51:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/the-return-of-jensen-huang-has-saved-the-u-s-stock-market-for-now-why-the-rebound-may-not-last-f72656ce?mod=mw_rss_topstories",
+      "summary_ko": [
+        "엔비디아 CEO의 복귀가 주식 시장에 긍정적인 영향을 미쳤다.",
+        "투자자들은 여전히 다른 문제들에 대해 걱정하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e10705ac",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "AI 생태계에 대한 투자 기대감 고조",
+      "preview_ko": "AI 생태계에 대한 투자가 계속될 것이라는 기대감이 커지고 있다.",
+      "published_at": "2026-11-23T20:25:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/oracle-and-coreweave-stocks-stage-big-gains-as-investors-bet-the-ai-cash-will-keep-flowing-eeb1aa85?mod=mw_rss_topstories",
+      "summary_ko": [
+        "엔비디아의 AI 생태계 지원이 클라우드 기업에 중요한 역할을 하고 있다.",
+        "오라클과 코어위브 주식이 큰 상승폭을 기록했다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 클라우드 및 AI 관련 업종의 동반 상승 여부 관찰."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_69a2cb94",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장의 큰 반등, 경고 신호로 해석",
+      "preview_ko": "주식 시장의 큰 반등이 불안한 신호로 해석되고 있다.",
+      "published_at": "2026-11-23T19:54:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/why-mondays-huge-stock-market-rally-is-actually-a-warning-sign-for-bulls-49d227a8?mod=mw_rss_topstories",
+      "summary_ko": [
+        "주식 시장의 큰 반등이 곧 불황을 의미할 수 있다는 분석이 제기됐다.",
+        "대부분의 큰 반등은 불황기 동안 발생한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_dade4541",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 복귀 후 주식 상승폭 확대",
+      "preview_ko": "엔비디아의 복귀가 기술 섹터에 긍정적인 영향을 미쳤다.",
+      "published_at": "2026-11-23T19:44:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/these-stocks-are-the-biggest-gainers-after-jensen-huangs-return-to-nvidia-bb886140?mod=mw_rss_topstories",
+      "summary_ko": [
+        "엔비디아의 복귀가 AI 관련 주식에 긍정적인 영향을 미쳤다.",
+        "기술 섹터 전반에 걸쳐 주요 상승폭을 기록했다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술 업종의 동반 상승 여부 관찰."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3fa657bd",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "I’ve paid for long-term-care insurance for 20 years. Is it still worth it?",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:32:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/ive-paid-for-long-term-care-insurance-for-20-years-is-it-still-worth-it-1b2cd52d?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_fea7bb07",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "트럼프, 엔비디아 CEO 복귀 신호로 황의 중요성 강조",
+      "preview_ko": "트럼프가 엔비디아 CEO의 중요성을 언급했습니다.",
+      "published_at": "2026-11-23T19:28:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/trumps-push-to-reinstate-jensen-huang-signals-nvidias-ceo-is-too-big-to-fail-10709210?mod=mw_rss_topstories",
+      "summary_ko": [
+        "트럼프가 엔비디아 CEO 젠슨 황의 복귀가 중요하다고 강조했다.",
+        "그는 황의 뇌력이 기업에 큰 위협이 될 수 있다고 말했다.",
+        "기업 거버넌스와 수출 통제에 대한 우려가 제기되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_78afc511",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "엔비디아, CEO 복귀로 주가 31% 급등",
+      "preview_ko": "엔비디아의 CEO 복귀로 주가가 급등했습니다.",
+      "published_at": "2026-11-23T21:14:26Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQXQxeWtYZkw0VGdES0pzRTNhc1h5aW9VNWNkRU0zeVE0QzBBYk12VmM1cjFkWEJSUmwzQndzZHVJaGF3bGdvSGI1UEtwWXBzZ1NuZExiejR2bkFsVl9ZWl9hS1FEekV3TS1ZV1hnZnNSVU9ybGRJTkF5b193dXVPLUs1ZDRJMWY3X25UYV8wNEU0RTliTXk4NFNDUElmWjZhSFJXVy1MSmlsbXZEajY5MEJoVmpBWEt1a3g0SFRFalpZSmdXWjVZYw?oc=5",
+      "summary_ko": [
+        "엔비디아가 CEO 젠슨 황을 복귀시키며 주가가 31% 상승했다.",
+        "이로 인해 반도체 주식들이 동반 상승했다.",
+        "주식 시장이 급등하며 투자자들의 관심을 끌고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 급등에 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3f558229",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "나스닥, 황 복귀로 1,471포인트 급등",
+      "preview_ko": "나스닥이 엔비디아 CEO 복귀로 급등했습니다.",
+      "published_at": "2026-11-23T21:11:56Z",
+      "source": "Kiplinger",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZU4wMDJ5RGQtN0Z3THRxOUpGX04xcjZ3STFGZ1pEVTJ1dmp6cTNEZ2FuaC1Ddl83cUJLMU9MLU40aVRJbzJHTWlmWEZuMU9jS0k4LXoybF9pWmd5cExBcmQ3eGZKLV9IcndONEhBVmYyTEUyUzNJVzdKcWFzZW1IeXlTWTg2eU1sc2o3Wk9mMkpvXzI2ZGhVUk9ZTUp2TUhxMExjbXFVTFhZckZfM25rMmRvcTU?oc=5",
+      "summary_ko": [
+        "나스닥 지수가 젠슨 황의 복귀로 1,471포인트 상승했다.",
+        "주식 시장이 전반적으로 반등하고 있다.",
+        "투자자들의 긍정적인 반응이 이어지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 업종이 나스닥 상승에 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_96d67373",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 CEO 복귀, 주식 시장에 미치는 영향",
+      "preview_ko": "엔비디아 CEO 복귀가 주식 시장에 미치는 영향 분석.",
+      "published_at": "2026-11-23T21:10:56Z",
+      "source": "FOX 32 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mSlBIamFUMnNvdG1VaVNnbjBoeEFRWGY1SF9lYTlBVUx4S0hEZ09RWjZaSzVibTVvU0hmQlNtQXVRYkw5Y2FFblNSU0hDS1FDRi1scG5POVNrSWoyRmZHNzN6LXhfZ9IBa0FVX3lxTE0wLU1hTS13T0VrWFlxenctMVhKMHc1TGgyczVSNmt3bC1id0FhbTctT3hmUTFvblJZQlhZRHFYQ21GTDd5cmY2TWpqNEdjaE5veGIwSTZBUURzajFWWXNlakE5bUR0QktWWWpr?oc=5",
+      "summary_ko": [
+        "젠슨 황의 복귀가 주식 시장에 긍정적인 영향을 미칠 것으로 예상된다.",
+        "반도체 업종의 주가가 상승할 것으로 보인다.",
+        "투자자들의 신뢰가 회복될 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b17a5af6",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "주식 시장, 급락 후 반등하며 엔비디아 주가 상승",
+      "preview_ko": "주식 시장이 급락 후 반등했습니다.",
+      "published_at": "2026-11-23T21:06:04Z",
+      "source": "ABC30 Fresno",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeXQ3ZkJ4OVFibHBERjR0bTJPc2U0MGd3TWdvNDZ0a0pmd21EU2Z2cS1nZnY5XzlzSXczMHNUcnR0Q0I5VEU0SWlmOEFGcVl6RTFFbjd1QlhSRjlhU3Q4eE9uRlE3anBtX3N6cDRpWk9tQzNwSEpuZDIzMlVDZnQyVElxTDRCRFZnVUxCaTZR?oc=5",
+      "summary_ko": [
+        "주식 시장이 급락 후 반등하며 엔비디아 주가가 상승했다.",
+        "투자자들의 긍정적인 반응이 이어지고 있다.",
+        "반도체 주식들이 동반 상승하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 미국 시장 반등에 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8884458d",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "미국 주식, 황 복귀로 급등하며 지난주 하락분 회복",
+      "preview_ko": "미국 주식이 황 복귀로 급등했습니다.",
+      "published_at": "2026-11-23T21:04:00Z",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNF9ZLU84V2VPZHBHcGx0V3p5TVVoV21zbUYyQWFOWU96ZjBmcExvQ1lpVmtFRzl5RVpXdFg3TGhUM3ZHM282MkdnMVgxZ2lwUTRkcm9KaWlHMEcyZ3R6amZIM25vMFRRM0l1OXNxMFFSQVVnR3hzY3BNb1NyUWwxa2hLMndRMkpVZ2l2X0N2Z3JFcmRVMzRMZldCbzlEZkpGZjNmTVJZdw?oc=5",
+      "summary_ko": [
+        "미국 주식이 젠슨 황의 복귀로 급등하며 지난주 하락분을 회복했다.",
+        "반도체 주식들이 특히 큰 상승폭을 보였다.",
+        "투자자들의 신뢰가 회복되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 주식의 반응을 주의 깊게 살펴야 한다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8c66ba45",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "투자자들, 황 복귀에 놀라며 주식 급등",
+      "preview_ko": "투자자들이 황의 복귀에 놀라고 있습니다.",
+      "published_at": "2026-11-23T21:02:00Z",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmRUU280U212czQ5Tl9Nb0RjYXoteDBQOUNXNExXVUNjT0JQcGRGWjhtcm04SlF4UzViLVU3MURlSV91T2FEUDc2ZXNwX3dqOGtxeVZxd2hKdWZOM0hEN1daeFA5UC1GN3ROS2FWZWlzNVBHR3B0M3kxUkZuRDVCZkVKdTJZQWp1Z1BYcERhUk5mRzVMSjVzRVZCb0JuM3lwM2JHQ2xuX1dSZGRPV1NqWFgwR0RfODJ4VTZjUg?oc=5",
+      "summary_ko": [
+        "투자자들이 젠슨 황의 복귀에 놀라며 주식이 급등하고 있다.",
+        "반도체 업종에 대한 긍정적인 전망이 이어지고 있다.",
+        "주식 시장의 전반적인 반등이 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_eb7e1863",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주가, 황 복귀로 31% 상승",
+      "preview_ko": "엔비디아 주가가 31% 상승했습니다.",
+      "published_at": "2026-11-23T21:01:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemk0SV9PYnRiczQ2YXRSdmZCQl9wU0ZpYUZCa2FtSEROZEdhLThsSHc1MDVrZ05rZUp0Yy0yTzczZ1Y5Tzl1bUFvd1ROcXJlNWNtMkNTcnVxVUVvZnljdndISjlKX1lwaFBabEpxZHlQQ3dRYng3SENVRXppSzV5VHBKNnhxYVhSS0d4YVhDWWhzaWw1c0JZdE1Qc3ZONUkyNFhMLUxvZ3JrY3BFUlJCV1VlSm9iMmY2bFhFcTE2VTNHTHlPNGlmczdLMWFndzA?oc=5",
+      "summary_ko": [
+        "엔비디아 주가가 젠슨 황의 복귀로 31% 상승했다.",
+        "반도체 주식들이 동반 상승하고 있다.",
+        "주식 시장의 긍정적인 반응이 이어지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 급등에 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0e2c4d03",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "SciSparc Announces 1-for-5 Reverse Share Split",
+      "preview_ko": "",
+      "published_at": "2026-11-23T21:01:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLTdNTzl3OVZwem82Z19mclpQQWdHaGtjTGlTM0s1U0pkNDVPY25OdDVrUE9JTWZBZkhnLWhmN3JoazVUbk9XWmZyNjlQdVJpWnd0VGZkT2VkaEoya2IxLVc5QkxWamgwN2xHTlpLT1pheFpwNUVGc2dGbl8zaDRpWTU4dEJ5NHZSODVKOW9yb01OMnFTMzBTN3R4Zw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_87da07c0",
+      "category": "theme_earnings",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "암 홀딩스 주가 급등 이유",
+      "preview_ko": "암 홀딩스 주가가 급등한 이유를 분석합니다.",
+      "published_at": "2026-11-23T20:49:46Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0JZRlR6ZFVtQnZoQUY1T05BelBXUklPenhmZFFGbnZwbHltel9UYVN4dnp2NGRmOE1IeldIRU1BNHBSX2t6M3pPZnZlRGRQYndPMkNiZmlhM19XWVhYYVZWRTBqOEc4ZG9qeVZlLW9CVFlNb1pVcEFBbmxUMjN4VHl0Z0RUdlhkQk5ENWVpbmFOTXlRNzdUU3Nydw?oc=5",
+      "summary_ko": [
+        "암 홀딩스의 주가가 급등한 이유에 대한 분석이 진행되고 있다.",
+        "시장 반응이 긍정적으로 나타나고 있다.",
+        "투자자들의 관심이 집중되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e4232c1b",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "채권 선물 하락, 주식 선물 수요 감소",
+      "preview_ko": "채권 선물이 하락하며 주식 선물 수요가 감소했습니다.",
+      "published_at": "2026-11-23T20:37:14Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2FnY19ZVXo4MGlTUlpSamM4Z0Fwd2J0aGxxMWlDYXNXMkFYc2ZtSkpfRS1aQ2VLdFdKSEVPaHdmanA0NzBONHd2dFhUbXlKWE1JRGhZaXVOcG5PdlZqLU9xMGd3UWFid0NuMmpYYnByMmxad2FpZXgza2U1NHRVbDZnV2szanN3aUxROW5JSmFUQnZKbFpnbWZMdmhzQTZKanlsV0pxZWI2TTh1MzdmZGQyTmk?oc=5",
+      "summary_ko": [
+        "채권 선물이 하락하면서 안전 자산에 대한 수요가 줄어들었다.",
+        "주식 선물에 대한 수요가 감소하는 추세다.",
+        "시장 전반의 불안정성이 반영되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9cd491e5",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장이 10% 하락, 투자 전략 공개",
+      "preview_ko": "주식 시장이 10% 하락한 상황에서 투자 전략을 공개했습니다.",
+      "published_at": "2026-11-23T20:32:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHBybVgyN2RGSUpjeHJrb0s0aXhCSnEtN282bmlTZGJ5cGp1NzdvZ29reFNqMml5SG51VTNIR2wyc2pKU3NMSnZaSFcyTG95VHJ2N2dweVZ6MDNDM2JQNGk2MXlmN3hzcGF0MnRrak5GRWJ1bG1jVWFidlNqRXlCcXVLZzZFZWJsekdrMXlEcDB1N2xo?oc=5",
+      "summary_ko": [
+        "주식 시장이 최근 10% 하락했다.",
+        "투자자가 자신의 투자 전략을 공유했다.",
+        "시장 불안정성이 강조되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3be21c82",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "황의 엔비디아 CEO 복귀로 주가 급등",
+      "preview_ko": "엔비디아 CEO 복귀로 시장이 급등했습니다.",
+      "published_at": "2026-11-23T20:22:26Z",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQakE1eld6Ynlnd3ExWkk3QndCd0RUM0E0M3I2eTFHREVyUG5ESEJoUmdJZFhYNG4xRi1VTGlHX0gwOXFMVm9zZl82MlRnZ1QzbU42Z3Fka2VIX0JTakE2b0FSOHBzU2xLaHpwVWMtS0Z5YjhtRnR5MHJLczJrdkh0aGpQT2hXanVWSWZuRkx4RGRwOUE?oc=5",
+      "summary_ko": [
+        "엔비디아의 황 CEO가 복귀하면서 주가가 급등했다.",
+        "이는 AI 관련 주식에 대한 베팅을 촉진했다.",
+        "시장 전체가 긍정적인 반응을 보였다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 상승세를 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_54a5abb6",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 베팅 촉진, 시장 급등",
+      "preview_ko": "AI 관련 주식에 대한 베팅이 촉진되었습니다.",
+      "published_at": "2026-11-23T20:12:20Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMFVRM2J2cTZ6eU02Qzk1TF83UmhsSEN3SlpHYjJuc2lDeXBVM0h6WkN2bEJCUlk5RnZNOFMta05FOXFqeTZQQWZnbFl2RG1WTWVNSXYwVWhZRFZxRkx6SDlhTWtUWk92UVBJa2FGWVk3ak9rOUVJYjZ6RDBqcUZCOEpiWmFVWGxvVmM1Y2prdDk2N19EZG0xWjU3aFV5QkJ6MjF4eExGSkd3TWxaWGRBVzhB?oc=5",
+      "summary_ko": [
+        "AI 관련 주식에 대한 베팅이 증가하면서 시장이 급등했다.",
+        "엔비디아 CEO 복귀가 주요 요인으로 작용했다.",
+        "투자자들의 긍정적인 심리가 반영되었다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 AI 관련 주식이 엔비디아의 상승세를 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b26107b3",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "프레시펫, 반려동물 사료 시장에서 두각",
+      "preview_ko": "프레시펫이 반려동물 사료 시장에서 두각을 나타냈다.",
+      "published_at": "2026-11-23T20:12:12Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFdNTmRycTJQa0dTZXdSRHlPNzZ2aXlHMW1OTnZtTnVjWG1VWmY3Q19wYWhIUXpuc2p0ZXBuZ1p2ZDc2ZXhEUEdabS1jS3NEME45UWp2QkpEMDE4Q1FMSFNZOUc4V211eUMtZ3JBcWp5ZEVpQkVRUUZSUlZKV2Q0Zks2LWhhWFFxTUdIZ09EbkUzakZrZmFfQ0NEemc?oc=5",
+      "summary_ko": [
+        "프레시펫이 반려동물 사료 시장에서 두각을 나타내고 있다.",
+        "이 회사의 마진과 현금 흐름이 개선되고 있다.",
+        "이러한 성장은 관련 기업들에게 긍정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반려동물 관련 업종의 주가에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9d17a023",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "성장주, 최대 72% 성장 가능성 분석",
+      "preview_ko": "성장주에 대한 분석이 진행되고 있다.",
+      "published_at": "2026-11-23T20:07:40Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbWw5QlhTSjdnMEpDd3J4X0RkVE1lZTlUU1cxTWhaSGRJeWVUcWl1aTQxQWNMZ0lsU3RZZnhFaGQtNm5HNTVSWXpqWENGYXlMeWY5b19WRXZlVC1sZUxfOEltVUFKVUY3UkpMUlVCdlNNS2psUFoxOWRiUm92al9vZ2lMaDVobkdxUHk1RVUyZkJ6dHZidDdHeVBmUlA?oc=5",
+      "summary_ko": [
+        "성장주에 대한 분석이 진행되고 있다.",
+        "일부 기업은 최대 72%의 성장 가능성을 보이고 있다.",
+        "이러한 기업들의 주가에 대한 관심이 높아지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 성장주에 대한 투자 심리 확인이 필요하다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_a1a26590",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "우버와 디디, 현금 보유 비교",
+      "preview_ko": "우버와 디디의 현금 보유 비교가 진행됐다.",
+      "published_at": "2026-11-23T20:05:41Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGxHazBvYXdrNEFxemRfTmlNdTlaYnZBX0pXbGJoQUJyMXc0OGRUVVhIa3dmM2hDRzYySWpHZlhmeXZ2VldmQWpqZGpTVC1LUkxYWGdLaUZSUjB6YUJMRkJ2cnR4Qjl2Q01pelg2UkprWmN3NlNpZXlhMEJZQkZXX0pXZ0lTalZiSmN2cEJxUFlST1R4VFE?oc=5",
+      "summary_ko": [
+        "우버와 디디의 현금 보유에 대한 비교가 진행되고 있다.",
+        "투자자들은 두 기업의 재무 상태에 주목하고 있다.",
+        "이러한 비교는 관련 기업들의 주가에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 모빌리티 업종의 주가에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [
+        "UBER",
+        "DIDI"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ffd9ff51",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "다타독 주가, 시장의 평가 재조명",
+      "preview_ko": "다타독 주가에 대한 시장의 평가가 재조명됐다.",
+      "published_at": "2026-11-23T19:56:49Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWpMZzdaUDNmdDJCYldpMUFDaTJPdlhMUFlLVVl0UnlLbjJBRnplNC1QaHpidTVSZ3V5clRhV1ptNHBOb01mSXlDTXBJdzJXNEpZaU9UWHNVUmp1dS1mY0JwTHZiZTRYX0RBdzd4bVRBUnQyU3BPOXJOaUFWRmp1N0pEYUxIS1hROU9OaUhXTUt6ZWJGbEdhOVdB?oc=5",
+      "summary_ko": [
+        "다타독 주가에 대한 시장의 평가가 재조명되고 있다.",
+        "투자자들은 다타독의 성장 가능성에 주목하고 있다.",
+        "이와 관련된 기업들의 주가에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 IT 업종의 주가에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [
+        "DDOG"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_86e4a951",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "구글 주가, 급등 이유 분석",
+      "preview_ko": "구글 주가 급등의 이유가 분석됐다.",
+      "published_at": "2026-11-23T19:56:41Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2ZwTV80UUsydkpBaXQyTGMyajM5ZFRUM2ZaWnF1VUZob1h4MlNYeE1MS2hoTnlFaERsVVNUSVRJOWZfMFo5M0VETUF4dGNxc3NEN1BTNzBROFdkVFE5TnN1VHYwQmlrbjQ2Zml3a3dtSm4tTWtHZlNnRnVnSTRlazMweGN2V0xfUWxlaDc1MEF0R3ptZldXVXIzNWc?oc=5",
+      "summary_ko": [
+        "구글 주가가 급등한 이유에 대한 분석이 진행되고 있다.",
+        "투자자들은 구글의 실적 개선을 긍정적으로 보고 있다.",
+        "이러한 흐름은 관련 기업에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 IT 업종의 주가에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [
+        "GOOGL"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_582cc365",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Wall Street just put a $1 trillion price on Jensen Huang as Nvidia stock soars 31% after his return as CEO",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:54:00Z",
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTF9hZHJLYXVSQWY0Q0tMUmo3WWQ2T0JSQlFCd1VRcXBfYWQySDE2MEotMEFTR3owSlZNdUEyYUg4WTJMVzRsUlZYazlHQVNkMUZRNFFSYUYtcUVpM0xKcEp5akZkRDhla0ZMeEtuQmNiM2xHbXhETTJiYlhaOWNkZl9PRHpaX2d6Z290OU1JV3NkeE1fTnc?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b70b4372",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "테슬라 주가, 상승 이유 분석",
+      "preview_ko": "테슬라 주가 상승의 이유가 분석됐다.",
+      "published_at": "2026-11-23T19:48:57Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFA0V1hDV2VPREN5aW5OQTN3U2lSam1QUjVualY2ZkV2TGFCbXNxdXh0elh6R2t6U3U2SVkzdlVWc201eUdocTZHSW1NZVhlNDNwREQzYW9iWndYbDlGM1Mzb21lWF9xNG5WZkVKM0FMd1lNM2wzcmV5Y1A1LVdRZkhVMUN0ZDQ5QVdFMTAxcUZzdGRrejNF?oc=5",
+      "summary_ko": [
+        "테슬라 주가가 상승한 이유에 대한 분석이 진행되고 있다.",
+        "투자자들은 테슬라의 성장 가능성을 높게 평가하고 있다.",
+        "이러한 흐름은 관련 기업에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 전기차 관련 업종의 주가에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [
+        "TSLA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_950daeb8",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "AI 시대의 시장 집중 재평가",
+      "preview_ko": "AI 시대의 시장 집중에 대한 재평가가 이루어졌다.",
+      "published_at": "2026-11-23T19:48:28Z",
+      "source": "Invesco",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTBCdTF2T1RRc2p6S3ZkRjB2OU9GZDVwSUtnNm5iWWgydVRkd0FTM3l6MGpsVzRXYU1qaW81ZDNCVGprUGt0QXBYaE5rNlhCemthczh6YkpWSkxPRHpza0VtRDVUTjJFUUlibUU1OXNOcml1T3VjS0hfcjFxX0xtTDkwdmt1YmE1LXc?oc=5",
+      "summary_ko": [
+        "AI 시대의 시장 집중에 대한 재평가가 이루어지고 있다.",
+        "투자자들은 AI 관련 기업들의 시장 점유율에 주목하고 있다.",
+        "이러한 재평가는 관련 기업들의 주가에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 IT 업종의 주가에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d8c099b0",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stock Market Today, November 23, 2026: Nvidia Surges on Jensen Huang’s Return, Nasdaq Jumps Nearly 7%, Dow Soars",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:47:24Z",
+      "source": "Eurasia Business News",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnQycUtpVGkxa0dZbl83Ykdvc3QwUzBSbkJScFdlS2R2V0o3VWI1eGlEM01sQXlJdmtXQzN4Rl84MGt5RDdEbzZkcmdqNEEtZy1PSVlrRkJPZ29mNTRrdXREcUtoVnByakJtNmx4NGVSejFMYXQzcndzWUxfYk5ZcElKWXN6LW1RT3JSUDNMcG9oRkxLX0ZBNl9xT2Jfa3Zqdmc3N0pOZ3dnVlVDUWtPVWg0RG5DSlZ1ekx6RGFfR0lUaDZLc01Ub1gxSXRKY0N6QklCQlBTdlp3elVET1p2bDMyVQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_5e77643b",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "트럼프, 엔비디아 주가 회복 언급",
+      "preview_ko": "트럼프가 엔비디아 주가 회복을 언급했다.",
+      "published_at": "2026-11-23T19:46:34Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1l0YldHVjdWbVRmRXVkTWxOQTN0bWlZTU9rbkRMaS1MRlh6eW9zS2hESkNxVEdWODFIM3VLNkRsYmxCcUdEWGNLdlUtRU8zN3FUNGlPY3c4aWVPV0tiQ1lJN3E5VmlINjg3ZmhjdUNmZS1oZnFHenhNTXRZLWpNWWVHaDE2N0pIZURQVWlxWURBZnNSaE9YMTlyOTc3UzN0QmFWX296RzZJbEJqYnNjQjJfWVZ5MlBFNm9GbXVqMl9iTDVjSEQ1SDVfT0ZFTFhBYzE4dVNnS2JObHlmMFY4?oc=5",
+      "summary_ko": [
+        "트럼프가 엔비디아 주가 회복에 대해 언급했다.",
+        "엔비디아는 주가가 급등하며 시가총액이 1조 달러에 가까워졌다.",
+        "이 발언은 엔비디아 주가에 긍정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 상승세를 따르는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b439ff8b",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Why Jensen Huang's Nvidia Return Could Hurt Anthropic Stock",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:38:10Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3RxdGVsWDFVU25vRXQwLXRaQXotT1BhS0FBQ1NpV0ExUld6aHFJNWttb0xhcHc0eFNKVGlOLVJJbnlFYmhVRjF5YnREeV80cHdYbUxwNHJLbHJ1MXNDM0lFbkYwNmV3UWlFQ3YxOUNwWUMyZGlnVm9EVzZUMjc1QWtiNUtFMlNpbFVLNkV0SnhUTlJFSUJRX0VDM2E?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_46c1baa5",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "US stock market today: Nasdaq Composite surges 6.5% as Nvidia jumps 30%",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:24:42Z",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkhhLWZsSzRjYjY0NlU1ZDM3ckpSS19QcFFhMVNGYnB6LUpvbVFqYU03ZS16ZHdMa19oT3RMZmlITFFzcEpNc1lEd1VHT3RkVU5wSEU1ekVUcEkwZ19ldDY0emQ3ZTdGZ1l2ZE5wamZOWlBaUGwxZFRhQ0dxOEJ3ZmJsTkRtVFFtcDVCckxXYkN6UQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6fb64a7d",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Here's the 1 Stock I'd Most Want to Buy If the Market Crashes",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:20:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3hZeXM3OGx3M2xIbGFrV052Smx6NkttUFJSdTRjSjA0d2hSZDltU04wR2U2WFFNX0dlRkl2am0ya1pqNUR3ZlFvMFYtLXBBc3dkdUNvVVBuQVJNZjdQN0x2NHh6Z0oxeDEwVDFDYjJmTk5GcjVUWVFXcWY2ajFKYlQ2U2VscUljU1hBcnVPVQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9fcfbf5e",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "기술주 급등, 엔비디아 랠리로 나스닥 100에 2조 달러 추가",
+      "preview_ko": "엔비디아의 랠리가 나스닥 100에 큰 영향을 미쳤다.",
+      "published_at": "2026-11-23T19:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNekR3Z3ZzOWpmNk0xdUYzMVczU25pSGdnUi1teC1IbVZyX256RkJvQU4xcXdjU3ZtRzdDTG5NRDZDWFRFX25HUTBHbjJYRTZyaGFJT2tpNEItMTVXNXdFejliWGZKSmN0c2tJa2N6NmhOeTFBMzd4OWxZUjdBMmljT1VJalduc01UckdJRGJkeXRfNWVBcHJiaWNoVQ?oc=5",
+      "summary_ko": [
+        "엔비디아의 랠리가 나스닥 100에 2조 달러의 가치를 추가했다.",
+        "기술주 전반에 긍정적인 영향을 미쳤다.",
+        "투자자들의 관심이 집중되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 엔비디아의 상승에 따라 강세를 보일지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [
+        "나스닥100 +6.86%",
+        "S&P 500 +4.73%"
+      ],
+      "coverage": 14
+    },
+    {
+      "id": "n_51c10cb2",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아가 S&P 500과 주식 시장을 끌어올리다",
+      "preview_ko": "엔비디아가 S&P 500을 상승시켰다.",
+      "published_at": "2026-11-23T19:18:57Z",
+      "source": "Mott Capital Management",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHItNTBKRFBRNm8zMXpTWExGcmlQZzVqUFJtUDBmT3Rjb1lBMlVsUkw2RjJZY2U1X21ReDdmR0dkNVFDM21yd0FnblRKVS16eTdkTEFraVJpaUhwb3NTdWMyZDlueTgtdzJSZnpHWmpBcmZ6WVN6blp6YjFGY0p2Rm9kS1huVkVrLWthNTgzVmQ?oc=5",
+      "summary_ko": [
+        "엔비디아의 주가 상승이 S&P 500 지수를 끌어올렸다.",
+        "기술주가 전반적으로 긍정적인 반응을 보였다.",
+        "시장 회복에 기여한 것으로 평가된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 대형주가 엔비디아 상승에 따라 긍정적인 반응을 보일지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b55983f0",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "China Next-Gen Commerce And Supply Chain (SEHK:3928) Stock Trades At A Premium On A 15x Three Year Run",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:13:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2xjOUxaWUMtMm9BWTY3bVc0dldEbVpCeFVsd3VpQnBEa3dXclRSVGVqa29GbUpwM19TQ1F4S2Q5XzM4ckVLTEhsWWVkMGRmMy03bUotRnpRRFB5elFTWTVDSUhsNlhvRVppbERzRHZWeUVxa3FBS1VCNVBpVGd4b1AwZnIwQjJYRnZHbi1RVkp3WWxvTGpWX2Q1SQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_77175d7c",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Is Micron Technology Stock a Buy at $700?",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:12:01Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN25CbDJEbTJVNVlOd3Q1bEVndjlGcU85NE03RkVNLVJsZWNGZlNHYW16QjJKMW1NYkV3LU9IcWhDenphdmNCVWd5Q1pyVlYwdzRoa09XQjV6aExveWUyNHBIdlBFSmNOdmg1VGJZMnRrU092YkpGbUZKdzRMNW1MUjI1SVJJZXRvNzFsY2hVZFZlS1ZWOWVKbzQ1bXQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_cd5bec6c",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "PepsiCo (PEP) Stock May Be 49% Undervalued Following Margin Concerns",
+      "preview_ko": "",
+      "published_at": "2026-11-23T19:11:21Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVUdmVlJzZ1hCcW1ubUtSVU5sUnpPTkNmUklJOHhRRG1DVV92MkZKVWd6YkVaU0lLTml2dmJ0b1pyZkpLSFVJYnpXcXE5T1hJSkVoQWlhQWxzWWlCS3AtOTNLdnkyaGNYVG5MMVBiSVZXWmYweXJubkFQcEhadDZOUGxmdGRXdm1vWHJOQU9JcXdydGs?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3b746190",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "젠슨 황, 엔비디아 CEO 복귀로 주가 급등",
+      "preview_ko": "젠슨 황의 복귀가 엔비디아 주가를 끌어올렸다.",
+      "published_at": "2026-11-23T19:06:00Z",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXRXMlFUQkJfcnJPMGVlaWZRejZzSnVuRWJiV1E3TUM3c3pkWkxSSGZJaGtCcEc0Uzdja0xzbFFNcWRIZEtZNlFHMHNDclAzVzJqUHU2Z2lFRE51V3AwSWV1cnRoamFsbDVleTdVUFVhSElYMEhXTlhiNkhQNWtSZlRGT1FYQURPeE9RTA?oc=5",
+      "summary_ko": [
+        "젠슨 황이 엔비디아 CEO로 복귀하면서 주가가 급등했다.",
+        "이로 인해 미국 주식 시장이 전반적으로 상승세를 보였다.",
+        "엔비디아의 리더십 변화가 긍정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 업종이 엔비디아 CEO 복귀에 따라 강세를 보일지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_fff0ec8c",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 주식, 젠슨 황 복귀 후 급등",
+      "preview_ko": "젠슨 황의 복귀로 미국 주식이 급등했다.",
+      "published_at": "2026-11-23T19:04:00Z",
+      "source": "WILX",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHA5czlUNWMxQlhETmpZN2RDSlRJRF92N2YwTlN4ejZMT19HUHk3NGNxTWVfWDQyQ05US21ZaGhablUyWGdMU1ljeWUzRElwNUw0WmsxMHlEOVVaOVBLbmZ0ME11TnlaN0R1VVNqOXZYYmZLc0w5NHRBWFZETjRGc2pXRlk3RW44dHlvTTEwZ0loTlU3cGJFMnhqdlFMMkxFX0VaS2s0ZHhrWnBvNm91Y1hDZGF1UEpxMUtWUjlhSdIB0wFBVV95cUxQVmZTaXE4QjZPZjNjSzZfQ2VoclVPSzNtTzZmdmJnN016NVNMT3VjM1oyWUJKZW1TUlJDS0M3dGxoQ1VVbk9TS05RcDVPb0pkVUhUV0RXWjl0MWo1MGlZSXd4d3ZhN2RJaDhsb2ZoNTBaTnBMT09zNzRIeHBrN2ttcW1xVEttaXlHQ2F1eUtyZFZaemw1VkxUbDN2ZzBhMnRyNkU4TUw2VDdveWx0eUlfVFc5a0JIMy1HUkxYcmdKdWRPZmtBbzg5bzZ0dTA5ZWpWYkdV?oc=5",
+      "summary_ko": [
+        "젠슨 황의 복귀가 미국 주식 시장에 긍정적인 영향을 미쳤다.",
+        "주식 시장이 지난 주 하락분을 상당 부분 회복했다.",
+        "투자자들의 신뢰가 회복된 것으로 보인다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 시장이 미국 주식 상승에 따라 긍정적인 영향을 받을지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_76627078",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stock market rebounds sharply after sell-off, Nvidia soars",
+      "preview_ko": "",
+      "published_at": "2026-11-23T18:33:45Z",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSlB3RXVfeXI1TTlad3gyeV9qSkpHY3lfOUFFVXZ3dldYWkk0WFVZeWF2dVBqa3lSbkl5ci1KY0JvcUNHcHNaaGI5ckdzdk4zdldQbzhudVMxNnlvckhJT19WNFJiZnFUbUdBeUJ0djV0cHJyM1FtRVRBZXRGaXFQNUtaVXp5RlB3OVNuaXN3SGkzX1M2NXfSAZsBQVVfeXFMT29XZ19ucmZqVXY1T2NtcUctWC1RT1RUUEZ3d2NwRTR1TTNrYkJpU0ZqQTNCc1A5NW9hVTM4N212LVBPMThUdEJfYV81RnprY3lCZDR2amo2dkpDRjNCQ1FOdHczUHRGY0I5aFlnQVA2U3F6aURzY0lnLUdoM2hEQjVWRndqUk9CSUs5eDNkQkp2aGRFemRqOFRKaEk?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_17659ffe",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "대만, AI 시장 안정 위해 마진콜 규정 완화",
+      "preview_ko": "대만이 AI 시장 안정을 위해 규정을 완화했다.",
+      "published_at": "2026-11-23T17:52:34Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYWJqWU1MWEVPTm00ME9BVVg3TXFscUlud0FGYm9PMVVXTm5ySmIyTUxnbE5MdzdYUW5wS2dkdTBiUHNPeXkyWGU3NS1yNFhRY1JPR1phUkZkOXV6dS1NUTBVNUpheUNOY2FZSnFOcExaLUtjaDhlSTNHdV9Ma3BwblMzRjVqQW5qYS1IazhnMHYyZ3I0YWtHTWFlUXZ6TG5OWWRCVUtGcktQUQ?oc=5",
+      "summary_ko": [
+        "대만이 AI로 인해 불안정해진 시장을 안정시키기 위해 마진콜 규정을 완화했다.",
+        "이 조치는 투자자들에게 긍정적인 신호로 작용할 수 있다.",
+        "AI 관련 주식에 대한 투자 심리를 개선할 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d9f4d891",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "앤트로픽 주식, 월요일 기술주 랠리로 급등",
+      "preview_ko": "앤트로픽 주식이 기술주 랠리로 급등했다.",
+      "published_at": "2026-11-23T17:50:22Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQXRnRF9CZ2JPbnNHMWZFRDZRbU82dmQwbHBVeHQ1cWxwdGlTUFJUZFpSOWFZN1lWSm1BbklRZFZFMlBaMEJiV0RQVHQtaG94QzhheFBWSXhWUDJCN3hwaU5hS3FHTGJrR3VlNXZ1aU5XckRoMXI0aHVNSFRJSkJfRExzclFiV2tDVVBieUExcmdaYzd0bTUzMHpoSVptN3FENFl3YnIybW9nNUo0RHBhMktGSl9tUm91OFRWZA?oc=5",
+      "summary_ko": [
+        "앤트로픽 주식이 월요일 기술주 랠리의 영향을 받아 급등했다.",
+        "기술주 전반의 상승세가 이어지고 있다.",
+        "AI 관련 기업들의 주가가 긍정적인 흐름을 보이고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 AI 관련 기업들의 주가 흐름을 주목할 필요가 있다."
+      },
+      "us_tickers": [
+        "ANTH"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_398a3f68",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "주식 시장 하락, AI 버블 붕괴 우려",
+      "preview_ko": "AI 버블 붕괴 우려로 주식 시장이 하락하고 있다.",
+      "published_at": "2026-11-23T17:44:00Z",
+      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZklrV0VpTVZhVlN2bWFING1HakdRdHNPaHBMNFA0Z29MSWI3N3lhRnVGeGVlUWZScGQzMm1GeVE5cnZPQ3RvUjI1MUVQbE5kWDctNFVFdWRYamJEdXlQRDBnSi1EblUzc3gxMDZCcklOcFNVby1mWFRweXFNWmh1WEdEcmxFUV9UM3RMSC13bkZ2dG1LbDQ0SFJOV05QV0JKM1VaZzdDTnVQR0NM?oc=5",
+      "summary_ko": [
+        "주식 시장이 하락세를 보이며 AI 버블 붕괴에 대한 우려가 커지고 있다.",
+        "투자자들은 AI 관련 주식에 대한 신뢰를 잃고 있다.",
+        "이러한 상황은 기술주에 부정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 업종의 하락 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6f4cf3e4",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주식, 33% 상승 후 기술주 랠리",
+      "preview_ko": "엔비디아 주식이 33% 상승하며 기술주가 랠리 중이다.",
+      "published_at": "2026-11-23T17:42:37Z",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudm5KUURwcnIwWFpwSzdnZy05Mm1jVjNUN2ZxazU4aE9ISkZwWExIRXl0djJsekZnNDNIbmVlSWdQOE1udVMzel9rWWJaS3JyYWZ6dlJhZ1E2Wkk?oc=5",
+      "summary_ko": [
+        "엔비디아 주식이 33% 상승하며 기술주가 전반적으로 랠리를 보이고 있다.",
+        "Jensen Huang의 복귀가 주가에 긍정적인 영향을 미쳤다.",
+        "기술주에 대한 투자 심리가 개선되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 및 기술주가 엔비디아 상승을 따라 강세로 출발할지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8940422c",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Europe's STOXX logs strongest day in over six months on tech boost",
+      "preview_ko": "",
+      "published_at": "2026-11-23T17:21:00Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDFuaFRyaktlcVA5TVR0eXF2QlktZ3ZVU3JkbzZycU8zTU90WEhFSlhuVTc5RTRCdVctYVpuQzZhdUJnN1BlZWdOYkZEQXg5alR6d1BDVWEwMEszRTlRUFB1aG9ueFhHWmZmbkI1dmFSSmNZMVF6VzlhZFpBOG5BaVJ0QlprZnRVRmVIZ2djcXFzM3VrU2VQa3FQelVLU2Qzd2MwT19jTUdkRnVWYmc?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d41a8706",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장, 2008년 이후 가장 격렬한 월요일 아침",
+      "preview_ko": "주식 시장이 2008년 이후 가장 격렬한 월요일 아침을 맞이했다.",
+      "published_at": "2026-11-23T17:16:23Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFNJdGdWTmtqd2t0Mkh1Qk1MWVR1MHpQZ1l6YklOSGlyOFJHb3BEVjhkbjlaOHMtOTkyaEhIeGNWT0NySzZPUXFmb185bkZYMWkyeld3WGpWcDdpWnZ5M21VRW9UeE53OGhxcFFGVWlLZ2xqWElaSkg5ZHdjdzVwc2dkOURjelp2dmR3YnlVQWxkajJ5YWtLY3BDaUJvNVlOOURuRzZDVUV4blk5UkJnTGhLSnJkNEV3N0E?oc=5",
+      "summary_ko": [
+        "주식 시장이 2008년 이후 가장 격렬한 월요일 아침을 맞이하고 있다.",
+        "투자자들의 심리가 크게 흔들리고 있다.",
+        "이러한 변동성이 한국 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장의 변동성을 주의 깊게 살펴볼 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0e11c454",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "월가, 엔비디아 복귀로 급등",
+      "preview_ko": "엔비디아의 복귀로 월가가 급등하고 있다.",
+      "published_at": "2026-11-23T17:05:13Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUV8xQS1Xa09sWUwzZlR6YzZyQTBlRk1jRWJNNWFROHY1ZDdicFNhLXkwRWIyV3YtM2NJSXRJY05mTHhyU3JHTFRndEdmQlZEYXJlMVJzMmhmTGdXOFAzZERRdmduRjZXSmpBLWVWQjBxUWNIVDdHZ0M0VXdja3EyZ2xzWGhSVXc0d0VIczl5Y2UyMDlzTzdBbw?oc=5",
+      "summary_ko": [
+        "엔비디아의 복귀가 월가의 주가 상승에 기여하고 있다.",
+        "기술주가 전반적으로 상승세를 보이고 있다.",
+        "투자자들은 기술주에 대한 신뢰를 회복하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 월가의 상승세를 따라 강세로 출발할지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_cc2cde82",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "테슬라, 13% 상승 및 FSD 업데이트 발표",
+      "preview_ko": "테슬라 주식이 13% 상승하며 FSD 업데이트를 발표했다.",
+      "published_at": "2026-11-23T16:29:00Z",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRklMYUtseGRNMjJBTmk0V3Fnbjl6M0xfY0JTOHVYVGczeVpzeVNNb2gyUEhsXzNwaE5CcV9YZWx2ZUxfdWQtQjJDVl9ibHBKc1Z4c0hkbFhHenBscE81eUpGb2tiTGVEcmVEMWJsYm9FN2pDU0NRaVExdzZaV2JNRU5tZ0hpSFo0NHdFM2Rna0dVc3VpR094U2ZITko3SF9PV0RiMzBYZVREVTJF?oc=5",
+      "summary_ko": [
+        "테슬라 주식이 13% 상승하며 새로운 FSD 업데이트를 발표했다.",
+        "이러한 소식은 전기차 시장에 긍정적인 영향을 미칠 수 있다.",
+        "투자자들은 테슬라의 성장 가능성에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 전기차 관련 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "TSLA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e3d07e4e",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Weekly market commentary",
+      "preview_ko": "",
+      "published_at": "2026-11-23T16:26:20Z",
+      "source": "BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4ca31b91",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아, 젠슨 황 복귀로 주가 급등",
+      "preview_ko": "젠슨 황의 복귀로 엔비디아 주가가 급등하고 있다.",
+      "published_at": "2026-11-23T16:25:06Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMUU4TU5rZk5fRHVMMnZyVVJSU2ctQWFjR0tYVlNaZUp2d1cwOXp5bGlyWm9sZmRzWHlCUmdEU3JwZ3Z5LW12TXR5cW5QY3pCNUxKT2tUbEQ2d2NnMlg3bDdkSWVTWEJCYVFvQVBXX05ESU5UMzV2aXJ5eThVbXBZcVU5NFltaFpFcDdLS3RfV2g3QUUxclV4TGVzcGM0VGpiNDVCYldhSmpnQ0U4ZmdvU2ZNTkhvdU0xWTlBbzBqQ096dDRwSFlGY0FGRHBiUGphVXd3U0dOQVVMMnF1blR6T2NuYzhNUXh2eUd5c1NVbE1EcWV3XzFV?oc=5",
+      "summary_ko": [
+        "젠슨 황이 엔비디아에 복귀하면서 주가가 급등하고 있다.",
+        "이로 인해 나스닥 선물이 급등하며 시장이 반등하고 있다.",
+        "엔비디아의 주가는 역사상 가장 큰 하루 상승폭을 기록할 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 주가 상승을 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_5a1b279e",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장 10% 하락은 드문 일이 아니다",
+      "preview_ko": "주식 시장의 10% 하락은 흔한 현상으로 분석된다.",
+      "published_at": "2026-11-23T15:57:14Z",
+      "source": "WHEC.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkFuVGtiZUhZQjcyRVRxT2F1WjlpU3dFUTRHS2JkOG1wNk5qWEFPMDJvbm9SOUVRS1hmRlg5OEl3UlU3TmdwT0NONEh1aV9nMDdCVXBFM1BFbjlfYVY4dHlaRHkzTTFPYXUtb05xaGplYkRsNzJBemtDWFNqX2RnZHFJcXdCY2lUWmhDNmRCaldxeEhDUGo3T2tVSlgzWUM1Y2pKbA?oc=5",
+      "summary_ko": [
+        "주식 시장의 10% 하락은 불안감을 주지만 드문 일이 아니다.",
+        "역사적으로 이런 하락은 자주 발생해왔다.",
+        "투자자들은 이러한 하락에 대한 심리적 준비가 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_701a9644",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장 반등은 일시적일 것이라는 분석",
+      "preview_ko": "주식 시장의 반등이 지속되지 않을 것이라는 분석이 있다.",
+      "published_at": "2026-11-23T15:51:00Z",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2xrTE1GVmFMbXM5VHhqX01PN1A4OHJhLTktcmswbm9RTHBnUXBmbmFneGw5b0ZXUGZoSDFrakFOZG1MbXRzQUkzcDhfaEJicGItMVNEaDhBWlRvYVlMNEZJLVoycjNKaHl2SGhkUkM2eVZ2Q2dQM01nUWhkTmZfRA?oc=5",
+      "summary_ko": [
+        "주식 시장의 반등이 일시적일 것이라는 분석이 제기되고 있다.",
+        "투자자들은 이러한 반등이 지속되지 않을 것이라는 경고를 받고 있다.",
+        "시장 불확실성이 여전히 존재한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_02d5b9bf",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Nvidia Poised For Biggest One Day Gain In History Of Stock Market As Jensen Huang Returns",
+      "preview_ko": "",
+      "published_at": "2026-11-23T15:03:00Z",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLVd1QlVjLVpLYVhYeG93d2lOblN0YkJvNWJCTlJiSFZhd25iVVBDdTJkZy1MRVgxbHVIMVBNUVNnTXRFTlMzWXpRZjFRcU1DZkQ1NGNlVmFfOXJjSjJlMnoyYnBQMXJpWWlsV0dFWWdiWGI5aUxUaVFORW5MaUk2ZzUxdklBSWpUbTY4dl9abTdnbzBvWFV2TFFFdTJmUXhXa0RqbWxZV1p4OTBlTnNUcjhMUUlHaVBzaTJ0blhGZzh3cEM5UnRjbGNfQUZ5Zw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_873347b0",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "S&P 500, 끔찍한 주를 보냈다",
+      "preview_ko": "S&P 500이 끔찍한 주를 보냈다는 분석이 있다.",
+      "published_at": "2026-11-23T14:45:00Z",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rSGd5ckw5a1BKYmdXdTVYU3pMMHZQN3B0N1ZLMU5ZR1lzWjVwMzJMNjlQYkkycU1MeFh5R1dNeG1HeWZPU1JXZWdVV2ZHRGFOZEwxbnRmempBa0UxZEVINXQ2cF9SNWtYQ3dxTF94SncxYTBqSUE?oc=5",
+      "summary_ko": [
+        "S&P 500이 최근 끔찍한 주를 보냈다는 분석이 있다.",
+        "역사적으로 이런 상황에서 어떤 일이 발생하는지에 대한 논의가 이어지고 있다.",
+        "투자자들은 향후 시장 반응을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_a7d22d31",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 조사로 월가가 조정에 들어갔다",
+      "preview_ko": "엔비디아에 대한 조사가 월가를 조정으로 이끌고 있다.",
+      "published_at": "2026-11-23T14:37:00Z",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR2FodkFXZnpMZUVsNEpoUEdkS0V2RXNxN3Jkeng0NWtHZ2hmaUVOSjFodGpDdGV3dnJHSW9Gb05YMGxlcWNUUjBfZlJDanFlR3Z1Vm5ld3RnWHNsOXRUV2hDczBfUW9XeTh4RF9NM0V5NDJyejdHM1ZKZ19ZcUZqRTRzSEVxQ0N4Wk1wemt0cnNUZGZObWVMUDZWM3NjTU8yZk15d0JzaVZCSHhoZmQ0VS1rMVQwYjl1bDR0dGZYY0w3YTg?oc=5",
+      "summary_ko": [
+        "엔비디아에 대한 조사가 월가를 조정으로 이끌고 있다.",
+        "이로 인해 시장의 불확실성이 커지고 있다.",
+        "투자자들은 엔비디아의 향후 전망에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1b5c41db",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장 오늘: 엔비디아 조사로 조정 진입",
+      "preview_ko": "엔비디아 조사로 인해 주식 시장이 조정에 들어갔다.",
+      "published_at": "2026-11-23T14:30:37Z",
+      "source": "ChartMill",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHJrUmpIM0R1em0tVnc0bWI4d25tdnNMZTdvTEM0cUFLUFh0TGZEZVBRNV9RZTVtbDBIQXN3UTU5bnQzZEYzYVA5ZEdwMk92dVJjQk5lLUJSWElmZmpCU2h5WjJmNHVhTXFDR1hSSm92NXVJVlRFVU9BYkhObDN1eW00bTMzSVN3aXk4Sm5WQkhicWRvV1laelNvNVdQSmNqV3RDY2VaVmxwZ2U4MzJ1QmxVWnc3bkpJZEhjMlZfZkpUYThFdTQ3U0owSUdDbTNoTkc2YW5VN2xzX3pPOFE?oc=5",
+      "summary_ko": [
+        "엔비디아에 대한 조사가 주식 시장에 영향을 미치고 있다.",
+        "이로 인해 시장의 조정이 시작되었다.",
+        "투자자들은 엔비디아의 향후 전망에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2b1e7334",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "나스닥 조정, 다음에 일어날 일은?",
+      "preview_ko": "나스닥 조정 이후 다음에 일어날 일에 대한 분석이 있다.",
+      "published_at": "2026-11-23T14:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmhvQWRGaWFXQlBwMHdVM0M3Z1FjNDkyZUJwTlhQbVRwS0hHaEN0bEF4VlRuWnRCREU1bkhKeF9kRTFqcy1EYzBIeE1rWEwtMWZqSkQ1b1dxbUJ5dmZYTndvSl9TdlZVZFlrdGJIeTRQOVlCbFpPcW04MFdKallBN0dFVmQyQUYtUU5Xb25lcnpPUjI3V2VSVHNSOVBna19LcGtJUzNB?oc=5",
+      "summary_ko": [
+        "나스닥 조정 이후 다음에 일어날 일에 대한 역사적 분석이 있다.",
+        "투자자들은 조정 이후의 시장 반응을 주의 깊게 살펴봐야 한다.",
+        "과거의 사례를 통해 예측할 수 있는 요소들이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8184e07a",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장 월요일 주목할 10가지",
+      "preview_ko": "주식 시장에서 주목해야 할 10가지 사항이 있다.",
+      "published_at": "2026-11-23T14:17:05Z",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnhLS2hLUVZJOWhScUtfUTZ2YzdHVjBxMlJvRmhTa2pzVV9vQmY4c1AtZGZkeTNYVVQybnBvSzkwN1RMSkxlai1SMnpFUmM5WXdEYlVhTVBHb3kyTmJadkVuLTRxaWhaUV83Rkh5WTdlZElfdHVxeDhTRnpqZXlQeEtBZmZUWVFmaGpfTnA1eDFmWktaajJJcklTOW04M1dBc0NGZ0J3Ti1wTFVmbURWZ213?oc=5",
+      "summary_ko": [
+        "주식 시장에서 월요일에 주목해야 할 10가지 사항이 제시되었다.",
+        "투자자들은 이 사항들을 통해 시장의 방향성을 파악할 수 있다.",
+        "주요 기업들의 발표와 경제 지표가 포함되어 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_78608fff",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "엔비디아 주도 AI 반등으로 증시 상승",
+      "preview_ko": "엔비디아가 AI 반등을 이끌며 증시가 상승했다.",
+      "published_at": "2026-11-23T14:15:00Z",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3RqNWFVcFdnMkhKYUp6NWlwR2MzQTZfSG9xb0NKZlhHY2xGVFFpOS1SS2Q0WVM1U0swSkluQmtEakZFRmdwYkV0RnR2VjVpMktWR0MxY1ZxRFY3akhicGRINUdkVzl6Vm5YOU80bW51d3owc0VQazMzX3dNekRWekV6VFJWMGR0RjVSY1hEenhsVXNtZEVfU0V5YXZaaktka1IyenpFbTBabXZqRGtmaWpXbXFmU1VQbGtKYUx0enlXbjQ?oc=5",
+      "summary_ko": [
+        "엔비디아가 AI 관련 주식의 반등을 이끌며 증시가 상승했다.",
+        "다우, S&P 500, 나스닥 모두 상승세를 보였다.",
+        "기술주가 긍정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 및 반도체 업종의 강세 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0d7f672b",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 선물이 손실을 만회하며 상승",
+      "preview_ko": "주식 선물이 손실을 만회하며 상승세를 보였다.",
+      "published_at": "2026-11-23T13:56:09Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXM0NFp6UWF1QUdieTVTdXhUUDlDOS0zdUFHMGs0WW16cnE0UWd0MmU2aTlMLVNsb1dwYlZCbEhPcHd4NnFNdjlhQml4ZGNubXJiWklUREp3SVlPNkxvRmJGb0tDVlN2d1pUNFl2NFJQSmFsaFZBMHdfMFd1VHB3SUNsU0hDUGNSZ1RYTWlUVm12eGhsdjVWYi16MjNoajA?oc=5",
+      "summary_ko": [
+        "주식 선물이 손실을 만회하며 상승세를 보였다.",
+        "기술주가 긍정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 증시가 미국 선물 시장의 영향을 받을지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_dec7ddb2",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 CEO 복귀로 주식 시장 급등",
+      "preview_ko": "엔비디아 CEO 복귀 소식에 주식 시장이 급등했다.",
+      "published_at": "2026-11-23T13:56:00Z",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEZ2IzdVdRZFN3QXJ4djZjWVZBcEtKWURLaGhwaG4xNzUyV3dXMXJtdktYUlNMaHo2eWtEdHNIeUhXLVpZaEV1dVRvd1pPaGpNelY4aERWQ1NZblk5cVdzOHpZbVFhRk9IcUlMamI5MnNLZw?oc=5",
+      "summary_ko": [
+        "엔비디아 CEO 복귀 소식에 주식 시장이 급등했다.",
+        "기술주가 주도하는 상승세가 이어졌다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 및 반도체 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8a29128d",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "AI 버블 우려로 아시아 증시 급락",
+      "preview_ko": "아시아 증시가 AI 버블 우려로 하락세를 보였다.",
+      "published_at": "2026-11-23T09:21:03Z",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWg2VjJNckwyMnpNTjV6cnBRckpmX2hndGxyM29qMnU0aml6bUNicGJPNXJKdzludzVfYVNhSHpJR0xhZjJMeHFDM3d4MldqQUJPbE9ha3VFbjMyLXFEeS1VSkFxejNJN2czNFlnMF9uNGdnb2lPUUdoTmZZeUFrbHFfNjVsZzc5QUVSR3hST2VYaDB1S2dYd0ktRWNoSHNmQUHSAacBQVVfeXFMUHlLZVl5SzNCcWd0RjktYlZwT2pDLXNDZmg1dzNKQ2k4VFZaa08xWjhQcEFubzhxYnpsZWxQU3ZIaGZSZlFzOGlrY3RRNUlLczVZRk8xN05VdkduMFRaVy03ME5zMWFtT0JSSWRqTzZ0cjVtUVBwYzJ5LWZhM0FiOFlSSlJHS1ZhcmZqeGlFdi1CLTBLeVpVSFNJVElhSnQxQmU4WS1hSWM?oc=5",
+      "summary_ko": [
+        "아시아 증시가 AI 버블 우려로 급락했다.",
+        "투자자들은 AI 관련 주식의 과열을 우려하고 있다.",
+        "이로 인해 아시아 시장 전반에 부정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 아시아 증시 하락에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_50037045",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 CEO 복귀로 주가 31% 급등",
+      "preview_ko": "엔비디아 주가가 CEO 복귀 소식에 급등했다.",
+      "published_at": "2026-11-23T07:55:00Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEVIVnBMbFk4UVlXOGlieWlkeWhldU5HWnFSdWNVU3BIU2YycVJnV3NWZGxGNXFMTjlKU3VuUTBnWGxZUjBtV3JCVlZjNU11MXZOT0s4V3QyRTNPNDlBRzAzX095cHphSWNSYnBTZmprLTVmdUVKd0RHc1FCbHdITU9Mb3BZMWlZM3pLQkF5MElMakFJME1WVWZOY0xJVWJnbTQ4dnpsQlNEZw?oc=5",
+      "summary_ko": [
+        "엔비디아 주가가 31% 상승했다.",
+        "CEO 젠슨 황의 복귀가 주가에 긍정적인 영향을 미쳤다.",
+        "AI 관련 주식에 대한 투자 심리가 개선되었다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아 상승을 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8d230456",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "한국, KOSPI 5% 하락 후 증시 안정화 약속",
+      "preview_ko": "한국 정부가 KOSPI 하락에 대응하겠다고 밝혔다.",
+      "published_at": "2026-11-23T02:43:00Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaF9QVUplYkNRSkhhV19adWpudklsdXcxV0dodVVtYzc1WHJUWTNRMkduX1UxaURycVZTREc4RGpzOURZcFhvSTN3MUxwYUhuNWluQzVfSFAydjZ1bnVFR3VYaXpFY05XVW5OOUR2R0E3VkYwZzJHajh6MndCYUtsNnBxOGhib0dUUFlvRlNIRnp2TGl2Mml3emx5emcyQWFMajdNWGhRNnRkbW5fTk1ZUlV2VURvcHgwcndHN0Z1eDE5S19IS0FTZm43NmVZbUk?oc=5",
+      "summary_ko": [
+        "한국 정부가 KOSPI의 5% 하락에 대해 증시 안정화를 약속했다.",
+        "시장 불안정성을 해소하기 위한 조치를 검토 중이다.",
+        "투자자들의 신뢰 회복을 위한 노력이 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_9187fc22",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "엔비디아 매각 후 AI 자본 지출 및 국채 수익률 주목",
+      "preview_ko": "엔비디아 매각이 AI 자본 지출에 영향을 미칠 것으로 보인다.",
+      "published_at": "2026-11-23T20:55:56Z",
+      "source": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUDV2azZBTzc3bG40ejg2SGlUTHRZeGItYXpXRG1tYjVxUFV1NERZeU9wN2wzcEwyTnZESkx2cy11aFc4UkIyRzhCV1BYSXhacWxIdm4zQVJsTGFlemFLTE10a1dFMElRQkpmNWVzWVVKYlRWOXRfQXVrbWJsanJHd2kwMnFmMU56TFVad2tmeXpFM1hvSV9EV0xSUWJONWFWeDhhTA?oc=5",
+      "summary_ko": [
+        "엔비디아의 매각이 AI 자본 지출과 국채 수익률에 주목받고 있다.",
+        "투자자들은 향후 자본 지출에 대한 우려를 나타내고 있다.",
+        "국채 수익률의 변동성도 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4c40bdc3",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "애플, 강한 인플레이션 속에서 주가 상승",
+      "preview_ko": "애플 주가가 강한 인플레이션 속에서 상승했다.",
+      "published_at": "2026-11-23T19:32:32Z",
+      "source": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM05hZVVidmtYQy1BMXU5cy1UZXVab3FFQUE5cmlXUENIRHRSYldzNGFJS1RVWEdZSXVWVUpfdVg5TzdFcDJ1SjA2Z01SQVRWWnpZUVBqYnF4cWRndEtfWm55b19KZ2lQMzZ5SXBqYnU1ZzBmbHBEZzZadXRzdHdBY0drSUx5TWxhZWs1YUhMTC0wX1Ux?oc=5",
+      "summary_ko": [
+        "애플 주가가 강한 인플레이션과 연준의 발언으로 상승했다.",
+        "투자자들은 금리 인상에 대한 우려를 반영하고 있다.",
+        "국채 수익률 상승에 대한 경계가 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4dba6926",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "금, 엔비디아 소식에 3,650달러 회복",
+      "preview_ko": "금 가격이 엔비디아 소식에 따라 상승했다.",
+      "published_at": "2026-11-23T19:25:05Z",
+      "source": "شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XR0JhaTJ3N0xKQzl3NVpMS2d6eDJRUmROR1ZZSlNIR1IwSVhTOUdMZnlnc2czVGhpX3YtLUtMamdMMkRVMHhpaWJJMTBISFQyNThR?oc=5",
+      "summary_ko": [
+        "금 가격이 3,650달러를 회복했다.",
+        "엔비디아 관련 뉴스가 금 가격에 긍정적인 영향을 미쳤다.",
+        "투자자들은 안전 자산으로의 이동을 고려하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 금 관련 주식의 강세 여부 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6d00d379",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "엔비디아가 AI 중심으로 금리 인상 우려 완화",
+      "preview_ko": "엔비디아가 금리 인상 우려를 완화시키고 있다.",
+      "published_at": "2026-11-23T17:38:00Z",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekVNZHhlOGE4S1J0b1d5cjhBUWp2WVkzdEhZaWZRcVc5WU95cktFRXhGbVkwaGxNR1YyM3VnR2hkdkktRHU1UTJZZnBVUjVuWXp5VDB3NGk3XzNGT19KTTdpSHJZeXJISHBJRHVTQXdYWldEZlRhNUI1XzlvSXlSM1I2eERFVzRTR0pmc2JMRGM3UQ?oc=5",
+      "summary_ko": [
+        "엔비디아가 AI 중심으로 금리 인상 우려를 완화하고 있다.",
+        "이는 연준의 금리 인상 확률을 높이고 있다.",
+        "금리가 상승할 경우 주식 시장에 압박을 줄 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장이 금리 인상 우려로 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0e43ce55",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 국채 수익률이 주식 가치에 압박을 가하고 있다",
+      "preview_ko": "국채 수익률이 주식 가치에 압박을 주고 있다.",
+      "published_at": "2026-11-23T16:00:00Z",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY1pWV0lfOF8zZElEaDFHenE4UFdzMWRPcDVuZ3lHUGRTd0RBcnRuYjNQZ05MYmRpd3FMNkRlMkNmRnIxd2piTlVhdTJZeEJIZ2NEYUNUeUViLXhCeERhOC1PSnhmYkVpWVJmcmxBWXhNQkYzc2cwVi1hNWk2aGNnRXVsQ01qLWozS3NGMFRyUW5RY29IbWJuMw?oc=5",
+      "summary_ko": [
+        "미국 국채 수익률이 상승하면서 주식 가치에 압박을 가하고 있다.",
+        "이는 투자자들의 심리에 부정적인 영향을 미칠 수 있다.",
+        "주식 시장의 방향성에 주목할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장의 개별 종목들이 국채 수익률 상승에 따라 영향을 받는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 +1bp"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "n_410509a6",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금리가 인상될 가능성이 줄어들며 금이 반등하고 있다",
+      "preview_ko": "금리가 인상될 가능성이 줄어들며 금이 반등하고 있다.",
+      "published_at": "2026-11-23T15:40:39Z",
+      "source": "ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR3J5NEFTOEpqRGNUN1RjMjR5amdZYy1Kck95RnREUWV4VlI5YXZfYTNDNnZfRlA3NlFkdDEyME1qTmdHUE1qTS15SEN3WGR4M1Vsc2cyaDB4ODBMcnBiUWNLTkgyMjZGMGREU0NsMWZrTU8tYTlZclVLbkZDQVl4eE5GQXN2ZWlVLWlBLS1LdlMwWm1SYVBVS0dPLTlYT2RncTJUSjRBX01DcEVVYXdoRTN1MjBEOHBTSnB1RFRuc0N6X19WQ0VHUjRyRFhVZWdVUFE?oc=5",
+      "summary_ko": [
+        "금리가 인상될 가능성이 줄어들면서 금 가격이 반등하고 있다.",
+        "이는 안전 자산에 대한 수요 증가로 이어지고 있다.",
+        "금 가격의 움직임이 국내 시장에 미치는 영향을 주목해야 한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 금 관련 자산의 반응을 살펴볼 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_94faef62",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금이 2.8% 상승하며 안전 자산으로 주목받고 있다",
+      "preview_ko": "금이 2.8% 상승하며 안전 자산으로 주목받고 있다.",
+      "published_at": "2026-11-23T14:01:15Z",
+      "source": "ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeWZWdVloVVRWOGlySk92UjFaRXVkMzBaSEFGT3IwMmw0YkJlUE5HUmNHZ2xqdDJWMFJVdDFwa0tGUWhjOWNLMnFMWXV2VDBzWmJjYW1XRDlYWVFPMUZycng4MTZJdjNSaDQ0UXdJOWNqZF81RXhwNEo0X09Pd2t4bDlaTG8yTGJYVUZPOHVmMnB6WkJ3WDlKamNMbGIweEcwdlhSS3MzOUIwZF9fYVhBb3BubWx5UDAzWjV6Q3NEMzgzMTJFdDRrUU5ZMW5rMUg0d3FSUTJINEo3eGY0MlE?oc=5",
+      "summary_ko": [
+        "금 가격이 2.8% 상승하며 안전 자산으로 주목받고 있다.",
+        "이는 금리에 대한 불확실성이 커지면서 발생하고 있다.",
+        "국내 금 관련 자산의 반응을 살펴볼 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 금 관련 자산의 반응을 살펴볼 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9b39b522",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "U.S. Treasury I Bond’s 5.51% Yield Offers Investors An Inflation Hedge",
+      "preview_ko": "",
+      "published_at": "2026-11-23T13:40:50Z",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzc0UWdsUkpqMEZXRUFfNHlWQTV2OFBDUlRlbkJ0ZHFCMzlRcW1TUkNNbl9yS0dJaDN5bnN1VzZxUHV0eEFIZ2RaYUEtaXpKSWh4SGQwOGZTR2NqNWdOM3VVWGVFMmhWa18xNU5wTUtmMHh5Mml1eGZtb180YW10X1BLcVd1RG9YN1pWakZXV1k5OWt4dFBwNnlmeXBQcEZVNmc?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    }
+  ],
+  "calendar_actuals": [],
+  "total_batches": 15,
+  "failed_batches": 0,
+  "picked": [
+    "n_9fcfbf5e",
+    "n_e3a79f42",
+    "n_0e43ce55",
+    "n_5b5a2db0",
+    "n_e10705ac",
+    "n_8d230456",
+    "n_1a5c8d17",
+    "n_c8eae1b2"
+  ],
+  "notes": [
+    "7 summaries replaced by titles: numbers not in article"
+  ],
+  "llm_usage": {
+    "gpt-4o-mini": 58157,
+    "gpt-5.5": 14914
+  }
+}

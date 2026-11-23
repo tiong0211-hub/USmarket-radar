@@ -23,6 +23,29 @@
     ]
   },
   {
+    "us_ticker": "GOOGL",
+    "name": "Alphabet",
+    "theme": "인터넷 플랫폼 · 클라우드",
+    "kr_stocks": [
+      {
+        "code": "035420",
+        "name": "NAVER",
+        "link": "competitor",
+        "relation_ko": "검색광고"
+      },
+      {
+        "code": "035720",
+        "name": "카카오",
+        "link": "same_theme",
+        "relation_ko": "플랫폼광고"
+      }
+    ],
+    "reviewed": "2026-11-24",
+    "news_ids": [
+      "n_86e4a951"
+    ]
+  },
+  {
     "us_ticker": "INTC",
     "name": "Intel",
     "theme": "파운드리 · 첨단 공정",

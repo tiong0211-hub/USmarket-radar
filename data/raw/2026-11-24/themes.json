@@ -1,0 +1,305 @@
+{
+  "themes": [
+    {
+      "us_ticker": "NVDA",
+      "name": "NVIDIA",
+      "change_pct": 31.48,
+      "theme": "AI 반도체 · HBM",
+      "momentum_ko": "Nvidia 칩 사건에 대한 조사가 진행 중이다.",
+      "related_news_ids": [
+        "n_129a26de",
+        "n_e3a79f42",
+        "n_0ec33f30"
+      ],
+      "kr_stocks": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "link": "supplier",
+          "relation_ko": "HBM 공급"
+        },
+        {
+          "code": "042700",
+          "name": "한미반도체",
+          "link": "same_theme",
+          "relation_ko": "장비 테마"
+        },
+        {
+          "code": "000150",
+          "name": "두산",
+          "link": "supplier",
+          "relation_ko": "기판 소재"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "MU",
+      "name": "Micron",
+      "change_pct": 19.04,
+      "theme": "메모리 반도체",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "link": "competitor",
+          "relation_ko": "메모리 경쟁"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "competitor",
+          "relation_ko": "메모리 경쟁"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "INTC",
+      "name": "Intel",
+      "change_pct": 16.34,
+      "theme": "파운드리 · 첨단 공정",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "competitor",
+          "relation_ko": "파운드리"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-11-09"
+    },
+    {
+      "us_ticker": "AMAT",
+      "name": "Applied Materials",
+      "change_pct": 14.62,
+      "theme": "반도체 장비",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "240810",
+          "name": "원익IPS",
+          "link": "same_theme",
+          "relation_ko": "증착 장비"
+        },
+        {
+          "code": "036930",
+          "name": "주성엔지니어링",
+          "link": "same_theme",
+          "relation_ko": "증착 장비"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "TSM",
+      "name": "TSMC ADR",
+      "change_pct": 14.08,
+      "theme": "파운드리 · 첨단 공정",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "399720",
+          "name": "가온칩스",
+          "link": "same_theme",
+          "relation_ko": "설계 생태계"
+        },
+        {
+          "code": "200710",
+          "name": "에이디테크놀로지",
+          "link": "same_theme",
+          "relation_ko": "설계 생태계"
+        },
+        {
+          "code": "058470",
+          "name": "리노공업",
+          "link": "same_theme",
+          "relation_ko": "테스트 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "ORCL",
+      "name": "Oracle",
+      "change_pct": 12.34,
+      "theme": "클라우드 · 기업용 소프트웨어",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        },
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-11-12"
+    }
+  ],
+  "proposals": [
+    {
+      "us_ticker": "GOOGL",
+      "name": "Alphabet",
+      "change_pct": 6.34,
+      "theme": "인터넷 플랫폼 · 클라우드",
+      "is_new_theme": true,
+      "kr_candidates": [
+        {
+          "name": "NAVER",
+          "code": "035420",
+          "link_type": "competitor",
+          "relation_ko": "검색광고",
+          "rationale_ko": "NAVER는 검색 서비스와 디지털 광고, 클라우드·AI 서비스를 운영해 Google Search·광고·Google Cloud와 직접 겹치는 사업 영역이 있다.",
+          "confidence": "medium"
+        },
+        {
+          "name": "카카오",
+          "code": "035720",
+          "link_type": "same_theme",
+          "relation_ko": "플랫폼광고",
+          "rationale_ko": "카카오는 모바일 플랫폼 기반 광고와 콘텐츠·AI 서비스를 운영해 Alphabet의 광고 기반 인터넷 플랫폼 사업과 같은 디지털 광고 수요 동인을 공유한다.",
+          "confidence": "medium"
+        }
+      ],
+      "news_ids": [
+        "n_86e4a951"
+      ]
+    }
+  ],
+  "auto": [
+    {
+      "us_ticker": "AVGO",
+      "name": "Broadcom",
+      "theme": "AI 반도체 · HBM",
+      "kr_stocks": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "link": "same_theme",
+          "relation_ko": "AI수요"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "same_theme",
+          "relation_ko": "AI수요"
+        }
+      ],
+      "reviewed": "2026-11-10",
+      "news_ids": [
+        "n_62176b38"
+      ]
+    },
+    {
+      "us_ticker": "GOOGL",
+      "name": "Alphabet",
+      "theme": "인터넷 플랫폼 · 클라우드",
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "competitor",
+          "relation_ko": "검색광고"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "플랫폼광고"
+        }
+      ],
+      "reviewed": "2026-11-24",
+      "news_ids": [
+        "n_86e4a951"
+      ]
+    },
+    {
+      "us_ticker": "INTC",
+      "name": "Intel",
+      "theme": "파운드리 · 첨단 공정",
+      "kr_stocks": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "competitor",
+          "relation_ko": "파운드리"
+        }
+      ],
+      "reviewed": "2026-11-09",
+      "news_ids": [
+        "n_910067d6"
+      ]
+    },
+    {
+      "us_ticker": "META",
+      "name": "Meta Platforms",
+      "theme": "디지털 광고 · 플랫폼",
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        }
+      ],
+      "reviewed": "2026-11-10",
+      "news_ids": [
+        "n_acf96c12"
+      ]
+    },
+    {
+      "us_ticker": "ORCL",
+      "name": "Oracle",
+      "theme": "클라우드 · 기업용 소프트웨어",
+      "kr_stocks": [
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        },
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        }
+      ],
+      "reviewed": "2026-11-12",
+      "news_ids": [
+        "n_34cd832a"
+      ]
+    }
+  ],
+  "listing_checked": true,
+  "rule_ko": "S&P 500(+4.73%)보다 1%p 이상 오른 종목만",
+  "excluded": [],
+  "notes": [
+    "GOOGL: opened #6"
+  ]
+}

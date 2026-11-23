@@ -1,0 +1,212 @@
+{
+  "run_date": "2026-11-24",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 26746.1,
+      "unit": null,
+      "change_pct": 6.86,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 26824.75,
+      "unit": null,
+      "change_pct": 6.76,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7237.17,
+      "unit": null,
+      "change_pct": 4.73,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7266.0,
+      "unit": null,
+      "change_pct": 4.77,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 26.79,
+      "unit": null,
+      "change_pct": -25.36,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 4.92,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": 1
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1341.4,
+      "unit": "원",
+      "change_pct": 0.5,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 9588.05,
+      "unit": null,
+      "change_pct": 14.03,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 4,
+    "label": "극도의 공포",
+    "vix": 26.79
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "기술주 급등, 엔비디아 랠리로 나스닥 100에 2조 달러 추가",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 +6.86%",
+        "S&P 500 +4.73%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 엔비디아의 상승에 따라 강세를 보일지 확인"
+      }
+    },
+    {
+      "title_ko": "엔비디아 CEO 복귀, 주가 31% 급등",
+      "category": "theme_earnings",
+      "importance": 4,
+      "moves_ko": [
+        "NVDA +31.48%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 주가 상승을 따라 강세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "미국 국채 수익률이 주식 가치에 압박을 가하고 있다",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 +1bp"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장의 개별 종목들이 국채 수익률 상승에 따라 영향을 받는지 확인"
+      }
+    },
+    {
+      "title_ko": "연준 존 윌리엄스, 금리 인상 가능성 언급",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 +1bp"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 금리 동향에 대한 확인이 필요하다."
+      }
+    },
+    {
+      "title_ko": "AI 생태계에 대한 투자 기대감 고조",
+      "category": "theme_earnings",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 클라우드 및 AI 관련 업종의 동반 상승 여부 관찰."
+      }
+    },
+    {
+      "title_ko": "한국, KOSPI 5% 하락 후 증시 안정화 약속",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      }
+    },
+    {
+      "title_ko": "아마존, AI 스타트업 Decart 인수",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "주택 시장 동결이 경제에 미치는 영향",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 부동산 시장의 동향과 소비 심리 확인 필요."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "NVDA",
+      "change_pct": 31.48,
+      "theme": "AI 반도체 · HBM"
+    },
+    {
+      "us_ticker": "MU",
+      "change_pct": 19.04,
+      "theme": "메모리 반도체"
+    },
+    {
+      "us_ticker": "INTC",
+      "change_pct": 16.34,
+      "theme": "파운드리 · 첨단 공정"
+    },
+    {
+      "us_ticker": "AMAT",
+      "change_pct": 14.62,
+      "theme": "반도체 장비"
+    },
+    {
+      "us_ticker": "TSM",
+      "change_pct": 14.08,
+      "theme": "파운드리 · 첨단 공정"
+    },
+    {
+      "us_ticker": "ORCL",
+      "change_pct": 12.34,
+      "theme": "클라우드 · 기업용 소프트웨어"
+    }
+  ],
+  "outlook": {
+    "direction": "gap_up",
+    "strong": true
+  }
+}

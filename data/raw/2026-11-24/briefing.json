@@ -1,0 +1,39 @@
+{
+  "direction": "gap_up",
+  "direction_ko": "갭상승 우세",
+  "confidence": "high",
+  "headline_ko": [
+    "미 기술주 급등,",
+    "반도체 먼저 확인."
+  ],
+  "headline_emphasis": "반도체",
+  "points": [
+    {
+      "title_ko": "위험선호",
+      "text_ko": "나스닥100과 S&P 500이 동반 급등했습니다."
+    },
+    {
+      "title_ko": "금리환율",
+      "text_ko": "미국 10년물과 원 / 달러는 상승했습니다."
+    },
+    {
+      "title_ko": "국내연결",
+      "text_ko": "AI 반도체 · HBM과 메모리 반도체를 관찰합니다."
+    }
+  ],
+  "focus_chips": [
+    {
+      "label": "반도체",
+      "anchor": "#news"
+    },
+    {
+      "label": "AI 반도체 · HBM",
+      "anchor": "#themes"
+    }
+  ],
+  "risks_ko": [
+    "미국 10년물 상승이 성장주 부담으로 이어지는지 확인합니다."
+  ],
+  "source": "gpt-5.5",
+  "label": "참고용"
+}

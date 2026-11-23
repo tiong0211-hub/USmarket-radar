@@ -1,0 +1,30 @@
+[
+  {
+    "us_ticker": "GOOGL",
+    "name": "Alphabet",
+    "change_pct": 6.34,
+    "theme": "인터넷 플랫폼 · 클라우드",
+    "is_new_theme": true,
+    "kr_candidates": [
+      {
+        "name": "NAVER",
+        "code": "035420",
+        "link_type": "competitor",
+        "relation_ko": "검색광고",
+        "rationale_ko": "NAVER는 검색 서비스와 디지털 광고, 클라우드·AI 서비스를 운영해 Google Search·광고·Google Cloud와 직접 겹치는 사업 영역이 있다.",
+        "confidence": "medium"
+      },
+      {
+        "name": "카카오",
+        "code": "035720",
+        "link_type": "same_theme",
+        "relation_ko": "플랫폼광고",
+        "rationale_ko": "카카오는 모바일 플랫폼 기반 광고와 콘텐츠·AI 서비스를 운영해 Alphabet의 광고 기반 인터넷 플랫폼 사업과 같은 디지털 광고 수요 동인을 공유한다.",
+        "confidence": "medium"
+      }
+    ],
+    "news_ids": [
+      "n_86e4a951"
+    ]
+  }
+]
