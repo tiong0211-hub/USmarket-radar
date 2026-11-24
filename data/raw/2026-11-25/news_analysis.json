@@ -1,0 +1,2066 @@
+{
+  "news": [
+    {
+      "id": "n_08b5f2cb",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주가 하락, 나스닥 약세",
+      "preview_ko": "엔비디아 CEO 복귀 이후 주가가 하락하며 나스닥이 약세를 보였다.",
+      "published_at": "2026-11-24T21:16:50Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/23/stock-market-today-live-updates.html",
+      "summary_ko": [
+        "미국 주식이 하락하며 나스닥이 약세를 보였다.",
+        "이는 엔비디아 CEO의 복귀 이후 급등했던 주가가 하락한 결과다.",
+        "투자자들은 엔비디아의 향후 전망에 우려를 나타내고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 하락을 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7b37625c",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주가 5% 이상 하락",
+      "preview_ko": "엔비디아 주가가 5% 이상 하락하며 투자자 우려 커져.",
+      "published_at": "2026-11-24T21:15:23Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
+      "summary_ko": [
+        "엔비디아 주가가 5% 이상 하락했다.",
+        "이는 CEO 복귀 이후 주가 상승세가 꺾인 결과다.",
+        "투자자들은 CEO의 개인적 문제에 대한 우려를 나타내고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 하락을 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_fd9d6acc",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "트럼프, 엔비디아 CEO 복귀 원해",
+      "preview_ko": "트럼프가 엔비디아 CEO 복귀를 원했으나 우려가 커지고 있다.",
+      "published_at": "2026-11-24T21:13:39Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
+      "summary_ko": [
+        "트럼프가 엔비디아 CEO의 복귀를 원했으나 우려가 커지고 있다.",
+        "CEO의 개인적 문제로 인해 미국의 국가 안보에 대한 우려가 제기되고 있다.",
+        "정치적 논란이 엔비디아 주가에 영향을 미칠 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_460ecfec",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "인스메드, 샤노피에 인수되며 주가 14% 상승",
+      "preview_ko": "인스메드가 샤노피에 인수되며 주가가 14% 상승했다.",
+      "published_at": "2026-11-24T21:07:19Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
+      "summary_ko": [
+        "인스메드의 주가가 샤노피의 인수 발표로 14% 상승했다.",
+        "이번 인수는 제약 산업에서 가장 큰 거래 중 하나로 평가된다.",
+        "투자자들은 제약 업계의 변화에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 제약 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "INSM"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2116f73a",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "앤트로픽, IPO 가격 아래로 마감",
+      "preview_ko": "앤트로픽 주가가 IPO 가격 아래로 마감했다.",
+      "published_at": "2026-11-24T21:04:03Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
+      "summary_ko": [
+        "앤트로픽의 주가가 IPO 가격인 83달러 아래로 마감했다.",
+        "주가는 111.50달러에서 시작했으나 하락세를 보였다.",
+        "분석가들은 여전히 긍정적인 전망을 유지하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0e1dbd84",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "엔비디아, 후계 계획 필요 없다고 밝혀",
+      "preview_ko": "엔비디아 CEO가 후계 계획이 필요 없다고 밝혔다.",
+      "published_at": "2026-11-24T20:42:07Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+      "summary_ko": [
+        "엔비디아 CEO가 후계 계획이 필요 없다고 직원들에게 전했다.",
+        "CEO의 개인적 문제로 인해 불확실성이 커지고 있다.",
+        "투자자들은 향후 경영 방향에 대한 우려를 나타내고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_54b19165",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "앤트로픽, IPO 가격 아래로 하락",
+      "preview_ko": "앤트로픽 주가가 IPO 가격 아래로 하락했다.",
+      "published_at": "2026-11-24T19:47:42Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html",
+      "summary_ko": [
+        "앤트로픽 주가가 IPO 가격 아래로 하락했다.",
+        "옵션 거래가 급증하며 시장이 분열된 모습을 보이고 있다.",
+        "투자자들은 향후 주가에 대한 우려를 나타내고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c39ea0fc",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "소매업체 실적 개선, 연휴 시즌 기대감 고조",
+      "preview_ko": "소매업체 실적이 개선되며 연휴 시즌 기대감이 커지고 있다.",
+      "published_at": "2026-11-24T19:26:39Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html",
+      "summary_ko": [
+        "소매업체의 실적 보고서가 긍정적인 결과를 보였다.",
+        "소비자 강세와 실행력 강화가 주요 요인으로 작용했다.",
+        "연휴 시즌에 맞춰 소매업체의 회복세가 두드러진다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 소매업체의 연휴 시즌 실적 개선 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3bbd4827",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "소비자 신뢰지수 상승, 인플레이션 우려 여전",
+      "preview_ko": "소비자 신뢰지수가 상승했지만 인플레이션 우려는 여전하다.",
+      "published_at": "2026-11-24T18:34:43Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
+      "summary_ko": [
+        "소비자 신뢰지수가 103.3으로 상승했다.",
+        "민주당의 중간선거 승리가 신뢰에 긍정적 영향을 미쳤다.",
+        "인플레이션에 대한 우려는 여전히 존재한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 소비자 신뢰 지표와의 연관성 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d90d453a",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stocks making the biggest moves midday: Dick's Sporting Goods, Analog Devices, Nvidia, Pinterest & more",
+      "preview_ko": "",
+      "published_at": "2026-11-24T17:24:42Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/stocks-moving-the-most-today-live-updates.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f47983e6",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Commercial real estate activity falls 14% in October, as interest rates rise",
+      "preview_ko": "",
+      "published_at": "2026-11-24T15:05:14Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/commercial-real-estate-activity-falls-14percent-in-october.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d36e529b",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Best Buy reports comparable sales growth of 6.1%, highest in five years",
+      "preview_ko": "",
+      "published_at": "2026-11-24T14:51:58Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/best-buy-bby-q3-2027-earnings.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e170f074",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "Nvidia 주도 상승세, 바닥일까?",
+      "preview_ko": "Nvidia의 상승세가 시장 바닥을 의미할 수 있다.",
+      "published_at": "2026-11-24T12:10:59Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/does-the-nvidia-led-rip-mark-the-market-bottom-maybe-not.html",
+      "summary_ko": [
+        "Nvidia가 주도하는 상승세가 시장의 바닥을 의미할 수 있다는 분석이 있다.",
+        "하지만 최종 바닥이 아닐 수 있다는 의견도 제기되고 있다.",
+        "시장에 대한 불확실성이 여전히 존재한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장의 방향성 확인 필요"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6c376505",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "preview_ko": "",
+      "published_at": "2026-11-24T21:15:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ff4b89aa",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주가 하락, 규제 문제 여전",
+      "preview_ko": "CEO 복귀에도 규제 문제는 해결되지 않아.",
+      "published_at": "2026-11-24T21:14:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-these-major-questions-loom-over-jensen-huangs-return-9096636f?mod=mw_rss_topstories",
+      "summary_ko": [
+        "엔비디아 CEO의 복귀가 규제 문제를 해결하지 못하고 있다.",
+        "전직 임원과의 관계에 대한 조사가 계속되고 있다.",
+        "주가는 하락세를 보이고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종의 엔비디아 주가 하락 영향을 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 3
+    },
+    {
+      "id": "n_34784abe",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "델 주가 상승, AI 호황으로 매출 두 배 증가",
+      "preview_ko": "AI 붐이 델의 매출을 크게 증가시켰다.",
+      "published_at": "2026-11-24T21:14:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/dells-stock-rises-as-the-ai-boom-helps-sales-more-than-double-cfb8cf65?mod=mw_rss_topstories",
+      "summary_ko": [
+        "델의 매출이 AI 호황 덕분에 두 배로 증가했다.",
+        "실적 전망도 긍정적이다.",
+        "주가는 상승세를 보이고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 업종의 델 주가 상승 영향을 확인."
+      },
+      "us_tickers": [
+        "DELL"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1252cb01",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Grocery stores have ‘staggering deals’ for Thanksgiving — but don’t get used to these lower prices",
+      "preview_ko": "",
+      "published_at": "2026-11-24T20:58:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/grocery-stores-have-staggering-deals-for-thanksgiving-but-dont-get-used-to-these-lower-prices-just-yet-7adfc7f5?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_55f1d79b",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "A bipartisan backlash is hitting Nvidia in Washington in the wake of Trump’s push for Huang’s return",
+      "preview_ko": "",
+      "published_at": "2026-11-24T20:42:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/a-bipartisan-backlash-is-hitting-nvidia-in-washington-in-the-wake-of-trumps-push-for-huangs-return-565626f2?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_828a1975",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+      "preview_ko": "",
+      "published_at": "2026-11-24T20:30:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_60114b34",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "preview_ko": "",
+      "published_at": "2026-11-24T20:16:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b8758a59",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "GameStop has been saved by trading cards and even Rolex watches, say Wall Street’s newest bulls",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:48:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/gamestop-has-been-saved-by-trading-cards-and-even-rolex-watches-say-wall-streets-newest-bulls-a932d74c?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ba51d929",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Anthropic’s stock just broke below its IPO price for the first time",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:31:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-just-broke-below-its-ipo-price-for-the-first-time-5dc82668?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0cfb1dee",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Many people overlook this crucial piece of retirement planning — and it isn’t money",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:21:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/many-people-overlook-this-crucial-piece-of-retirement-planning-and-it-isnt-money-a7cf6f2d?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_da8c8bce",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 주식 하락으로 미국 시장 다시 하락",
+      "preview_ko": "엔비디아 등 AI 주식 하락이 시장에 영향.",
+      "published_at": "2026-11-24T21:16:42Z",
+      "source": "WPTF",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RZTJwZFVFS21SVWo5Y2tyMFN4R29OWnBHdXc5Y1BVSEZhQXladnB4aU41cG5WN1N6Tm5MaE1JQnprMU5ORnIwenh1Vjd0dXM?oc=5",
+      "summary_ko": [
+        "엔비디아와 앤트로픽 등 AI 주식이 하락했다.",
+        "이로 인해 미국 시장이 다시 하락세를 보였다.",
+        "AI 관련 주식의 하락이 시장 전반에 부정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 주식의 하락 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA",
+        "ANTH"
+      ],
+      "moves_ko": [
+        "나스닥100 −1.99%",
+        "S&P 500 −0.50%"
+      ],
+      "coverage": 7
+    },
+    {
+      "id": "n_b77eaf21",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 주식 하락으로 미국 시장 다시 하락",
+      "preview_ko": "엔비디아 등 AI 주식 하락이 시장에 영향.",
+      "published_at": "2026-11-24T21:02:42Z",
+      "source": "The Killeen Daily Herald",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYjdyZ29QUVIxd3hmcHVablVyQXM3ZFNDSEVuQWZua3hfd3JYd25kOElkdW5tQlE3R1dPQU9TYXpNejQ1Z29mN3JEekI0Ry1SWm5qQVR2RWxIZHFvcy1XXzhmaTJmcnVaTUpzS0Faek5xVG1mMzFRbWpKS0xUUWNUWWhBTTRWVnNSQ0RGVS0zZE10LVhFTTVRR1lkcjFmZk5KT3QwZzhQZGwyOGx3cGt6QnJrc2UxZGtZQkZmQ2NzRGpNYVNQWC1RdmRuQkNiQjRSNGtHYTZmVUkzdU9VRkhTY1BfdDRlelVDbFE?oc=5",
+      "summary_ko": [
+        "엔비디아와 앤트로픽 등 AI 주식이 하락했다.",
+        "이로 인해 미국 시장이 다시 하락세를 보였다.",
+        "AI 관련 주식의 하락이 시장 전반에 부정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 주식의 하락 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA",
+        "ANTH"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e805a98c",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Anthropic stock falls below IPO price; CEO sells $280 million in shares",
+      "preview_ko": "",
+      "published_at": "2026-11-24T20:37:14Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbHVjNDRzeE1yRVh0TjdHOUdhbVV0YzR2R0dQdGc0a3VCMzNQM0czZ21BMVpLYk9lZ1pCdk9Hb3podjh3MTVMNVNlUUR5NG9WbzExa0JnTjZOY25rdlhLcWd6Z3hEV0doTEFZVkN1M3J1MVdvUEZFWEdvRnA1eUN5ZjZ5QklzalFsVTc5SUl6X3dOaDRfTFhNNEgxcw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b2be2bec",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Incyte (INCY) Stock Is Up 5.1% Today as Health Care Stocks Rally",
+      "preview_ko": "",
+      "published_at": "2026-11-24T20:30:38Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTDFPcUhFQVJYZ2xyOG43QUNWaHpvZ2htZm1qYXBvSkZCcG1NeUtFRThlY0RjOUktZTZnMlpVSTZ5MUliQU5Ta2RsQ3l6Tm9hZDdEbTczZkRnbU1aMjVndldjVk5samFscGo2emJQY3RKbzFFb3RKSHF1VnF2NzJFTkNaQV9EbHZjS0pCZ1h4TQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d7e0d75c",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "휴렛팩커드 엔터프라이즈 주가 16% 하락",
+      "preview_ko": "휴렛팩커드 엔터프라이즈 주가가 급락했다.",
+      "published_at": "2026-11-24T20:12:52Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaVBvTFJXZ2lHS0hhczlqS2l6OXBVT1EyVV9MeDEyMXppZHppbExXSEJtRVVyQXBCcDVmRkk3Rk92U2JIUVFtNC1iX1VMbGwtcElZU3NYWEhYVXMybFF3Vm9TTUxFYkc4OS1kTmpnV0FHOUlYODN3WnNRVjhQcnFWdjE0MVlJdExKSThOQ0NhZ19CZlBWVkFpUGxzcDVQTi1nTG5V?oc=5",
+      "summary_ko": [
+        "휴렛팩커드 엔터프라이즈의 주가가 16% 하락했다.",
+        "실적 발표와 관련된 부정적인 요인이 작용했을 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "HPE"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_36309698",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "3개 성장주, 최대 109% 실적 성장",
+      "preview_ko": "성장주 3개가 높은 실적 성장률을 보였다.",
+      "published_at": "2026-11-24T20:11:05Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdGhBTHhDMXNzaFRrVDRxRVNnNXdidXpPdXg0c0FMbFdUYmhXcE1fTC0zR01WY2o2MWI2VmxzcXVYS1UwR2g5TWxObzVQd05LcnNhZF9UUlZnNWdVMTVBZDhualltVi1DSlpKWWVCeUU4V05Yejd6elMxakt3a0xUYUE1YU83a1VtT1plbWtvalo4cEs4OXdfQ0tnQlo?oc=5",
+      "summary_ko": [
+        "3개의 성장주가 최대 109%의 실적 성장을 기록했다.",
+        "이들 주식의 향후 전망이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_77c8de64",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "세일즈포스 주가, 실적 주목받아 저렴해 보인다",
+      "preview_ko": "세일즈포스 주가가 저렴하다는 분석이 나왔다.",
+      "published_at": "2026-11-24T20:09:29Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkt5MkZHRU4wRTRPMzN1S0VRNVd1S1dCdlphYkZselQ2NXI0Y3E1REROZktuM3ppaWV6ajZULUIydnNFS3hqMjl4MEh5TEVsN0JyVWV4Z0ZGNjFLVmFjTERjRV84NUJyMk1zVUJpb21GbnQtN3hTckFLZXZfMjFnenl1dWZWUnN3SHdMNzdrNTFQRFdqblVKUENTZFlaZw?oc=5",
+      "summary_ko": [
+        "세일즈포스의 주가가 실적에 주목받고 있다.",
+        "현재 주가가 저렴하다는 평가가 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "CRM"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_490defa4",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "TSMC 주가, 새로운 수출 규제로 합리적일 수 있다",
+      "preview_ko": "TSMC 주가가 새로운 규제로 합리적일 수 있다는 분석이 나왔다.",
+      "published_at": "2026-11-24T20:09:04Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1JvdC0wSGFvVjBwYUYzVlhoX2FHMkdLMUdUUUtibHZhUmJzWkxoT24wQlBjeGZfWGxydF92YnAxN3BDRl9VdkFtTVRiY0tyc1ZjS1RYWE16NUN1X2ZDLW1SRW9vYmdxSmhFMzU5UmdJSV81RE9XOGNIWEYwZFJCMm1OWTFzWS1hckRybm9MVXZLUV9HVTRNZmZRNVdMNDlhVkprUC1DYTBKOHdv?oc=5",
+      "summary_ko": [
+        "TSMC의 주가가 새로운 수출 규제로 인해 합리적일 수 있다는 평가가 있다.",
+        "반도체 업계의 동향이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "TSM"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2e917def",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "존슨앤존슨 주가, 공정 가치 아래 거래될 수 있다",
+      "preview_ko": "존슨앤존슨 주가가 여전히 저평가될 수 있다는 분석이 나왔다.",
+      "published_at": "2026-11-24T20:08:56Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb29KV2VNQ3FUZ3Z5S1NVcUR3MkYxSVo4eWJoWUJWTDg4ejlyWllsQkUyVU81cUlSdWJBWXdEWG05QktOLUdxa3k4bk85eERUUjdDUEZLOVg5Vm0zQWtZd0dyVGFaNjlYak9JVXdiRzkxaF92dThZMUxNLTlsSkVEZS1ZaEUwcV9zOTYwRVVmaXhDb0lwSzc2WTVn?oc=5",
+      "summary_ko": [
+        "존슨앤존슨의 주가가 TREMFYA 임상 시험 소식에도 불구하고 저평가될 수 있다는 분석이 있다.",
+        "주가의 향후 방향성이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "JNJ"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_202cadbe",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 증시, 엔비디아와 AI 주식 하락",
+      "preview_ko": "나스닥과 S&P 500이 하락세를 보였다.",
+      "published_at": "2026-11-24T20:08:26Z",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXhISFVWZllNX2ItSVRiWFVqSDFNQzloY29ZNGJjR04wa2lyRWx5Q1Nibjk1SGEzOHNMN0FrU2RiLV9JNW8yQjdHa25EZWRYLXliQzc2RDh5YWRUUHlWX1FRcHpNZmJySFJXM0t1d0lRd1RsSGNpSWF5NTJjNjV4UHR3?oc=5",
+      "summary_ko": [
+        "나스닥과 S&P 500 지수가 하락했다.",
+        "엔비디아와 AI 관련 주식이 부진한 영향을 미쳤다.",
+        "다우 지수는 상승세를 보였다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 IT 업종이 엔비디아 하락에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d2ac0771",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "엔비디아 여파가 주식시장에 미치는 영향",
+      "preview_ko": "엔비디아 여파가 주식시장에 미치는 영향에 대한 분석이 나왔다.",
+      "published_at": "2026-11-24T20:05:47Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObFkxaThXNW00SjRjaXhGSDd4UUJPRFRINUhpNExDLUkyM3BFX1IxOHhFb0lwZnY4VlFOTzRYR0p6eU1jWjFvRHBldDFjdVBXbGZrdGd4WU5LbUsyRVh4ekstQW45bkxsTnZEX3NodVBlUUtvakxLVHNvVlIxc1I4SUszbTU3TmdWM2YyZHRXWFc4SXI2eHpHVFRsdE9qZktuRlhXQTRoS0xvaS1fSjFZMktOQXhTVmxSZUdaUkxickxGTmUxSkJjWlVpM2dfQVBPaDNUVHJKeUw?oc=5",
+      "summary_ko": [
+        "엔비디아의 하락이 주식시장에 미치는 영향에 대한 분석이 있다.",
+        "AI 관련 주식의 부진이 시장에 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2f92498a",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Financial Forecast: Nvidia fallout's impacts on the stock market",
+      "preview_ko": "",
+      "published_at": "2026-11-24T20:05:00Z",
+      "source": "13newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZmNIeElDbUNENG5FVXNIMTdiYkh6cUVRUTF3VXNLQ0JVZlJXenU2Q2ZidGxnX3BIOF9IZ0ZLazVzbjFmOXFzeGlJUGxkelRoZDkxVmluSnNPbnhqbm5CLVhSZ2ZFc1JXUnMwNkRfNFRXVW5Xbkh1ZFRQblM2ajNlNzhVcDNOc180MjhuaGNzU0tEbGFENnBlc2pCWVlKWXQtZ0VvSGZObW15VkVkaC1VU0tXYkM2UXBycENndG1iTXpVV0NVSjBlOWx4RjMwSHNOR3c3Yk1heC04X054NDFsQ1YwR2luYm4yWC1DZ0JiYVBYOW9pUHVGOEIwR3FaTkwxb1E?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4a6f269b",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "유니크 머신, 한 달간 47% 하락",
+      "preview_ko": "유니크 머신 주가가 급락했다.",
+      "published_at": "2026-11-24T20:03:13Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcl9nT2NHQzN4Z3JyQnRDZTNfb2IyZUxqNXhUYTQ2ZUpUM2RsTldFSjZpdjJRcVprUjRIcFZNVjZDam1PcTg4RjFrWVgzZnFKTS15TTh1RDVFdjBXSk43VTBvZGFTOWJBdXpuYURNZGxicHJTdnQtYTlidHk5NkVmOGphOFpmZzJlaDBvOWtEbWl6NEx2d1VKaFZkdw?oc=5",
+      "summary_ko": [
+        "유니크 머신의 주가가 한 달간 47% 하락했다.",
+        "향후 주가 회복 여부가 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "UMAC"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_baa61a74",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "어플라이드 디지털, 한 달간 33% 하락",
+      "preview_ko": "어플라이드 디지털 주가가 급락했다.",
+      "published_at": "2026-11-24T20:02:46Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNzZMQnBRQUFZQ3loY0g3RjROREdFY21wS2x4RTdIeGx4dVpfQW5jZjJMRU40TGNLU01FY3FGdm0xdVdudUdVc2VaeUltSjFpTHJrbzUtWWVrb2dwNTlmTzJ3RFpYU1ROZV9SbHEwamhPNWdGcV84a09udE1XNG5xTDBWZXRuX0EtM3VEaHQtVWlGLS15Qm1zMDJ3?oc=5",
+      "summary_ko": [
+        "어플라이드 디지털의 주가가 한 달간 33% 하락했다.",
+        "주가 회복 가능성이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "APLD"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ffac5f62",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "3 Non-AI Stocks to Buy for Long-Term Dividends and Stability",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:52:02Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXo1V0tXZHVkNmdObkl4cjdrN21lS054ZGgyaWRKcVBsMDlYcXNuLVNKQlNITjZWTXVydW0wak0zVUh1aGFQR3luX1hnU0hwZDBBb2d1Q0s3SFRlcGVGMFJUR3JzaGtyTzBFbGhtaXZ3WVkyQUZyUDZhLTlhM1BNOTVGenR0TmRLUDJBU3hBaGhvR2RnT2tZUEUwRHFONHppY1FQd3RR?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_91d3d921",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Is Microsoft the Best Big Tech Stock to Buy Now?",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:50:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjhKMnNGQnhSYlRPRy10eDFubkxRTnNoc0piNG9CWldtZFdPeFczNnhISDJYSnNkbmVVMjZNbzQzaFRQZHEzQWtXZlBUYjJJZlEtUk9DMTh5Zm1yb2RRZmNhQzdzTVBaMkF6emFKNTZZZDgyd1NMTmF1cmRfWEVmXzVIY0Vha1pnOG8xczVPdzZ6ZlE3TXUzTUpB?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_83c81555",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "The Top 3 Stocks Driving Q4’s Massive Rotation",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:49:40Z",
+      "source": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONXpDUUV5OERydTRpVDZmSWp6X3k5MmdfcmZiMXZoZ3ZOQ1loYjFYbHR2WmJiMVhkVS15WkNxOURkd1V6dXdMeTJ1dC02cDlBR1N5Z0x6VzdIcW92T21vS256OVRObU5lbzEyaWsyRVR3b3VtX3FuMEFHVDQ4X2JkUm12aw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6bc99079",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "23x5 Stock Trading Is Coming: What Public Companies Need to Know",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:46:41Z",
+      "source": "Smith Anderson",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2lvbXpqbV84UjQ1RW1iU2dpaFhMU2JMRlhkSXpyTnJfcXBpMkVJc3JCU0lwSGVXWmIwN2V4ZE1oeUtIU0hFakY5Z1NIV2ZXa3hWWlkwMEVWbk9lVC1sQU44T3djblI0MWUyY1JsSnJlSm1ITEFvME5aWmQ3TkNsRkNDdE0weGhoMUItbVpkVHVPTF9UcG9lLS13dmY3Y0M3LXp3YjBTbnROMWhjeWxZ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9d6ebf5b",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아, 주식 시장에 대한 불확실성 드러내",
+      "preview_ko": "엔비디아의 주가 변동이 시장에 미치는 영향 분석.",
+      "published_at": "2026-11-24T19:45:00Z",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTi03OVRQelFBa2FKOS1ray10bDRKZUtnekpoQl9qdjBXOUNrR2FVMFZ1OElzaE4xRlp4RDBBTGdhTmt3TVVYY3ZkdmtOTDM4cnJhdk9vUDlqM1haSGxLV29ySHFzLVk5OHBMY2wzRHZNaFpoUzdEQURVTWMtWXE5WmR3MFl3NVVOZHBmOGxwdnN1cjFRNkVYVnJ6TG02STNzWFJQMW1SRTdOZw?oc=5",
+      "summary_ko": [
+        "엔비디아가 주식 시장에 대한 불확실성을 드러냈다.",
+        "이로 인해 투자자들의 심리가 위축될 가능성이 있다.",
+        "주식 시장의 전반적인 방향성에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아의 하락세를 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_75e28b42",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "DW News. . Jensen Huang's return to Nvidia added nearly a trillion dollars to the chipmaker's value in a day and buoyed the entire US stock market. But the spectacular rebound also exposes how much of Wall Street, and of the pension savings of teachers an",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:30:22Z",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM09SVGFEdnlhYnlvM1JxbC1IZmNGZkYzd2NuaWtOWlNqR1VmY0Radl8xVTNUMkd5Z0N0Q2Vyc3FYemNNLThveFlwUFV4b1E1bnlvTEYzOC1YQWJudXE4Q1VSa1dpcHhQd3ZqSTZMcDJLdzUtMVdHRTZZRWFWVkQ1bFV1dUdJT1RmU3BwN25XZHRQVU5CdGtGR1p5ZFo0dGhNYlRHcmszaURWZFptLXpkNWVkWEpoTFVMWW81NGVmelVMaXJLNEllVnRJam4tMGp5bFBpM2pUdGNRSml4aWEwUGxn?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2667df3e",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Why Fluence Energy Stock Is Powering Higher Today",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:29:27Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOHhEMFhZUTc1WWItVzE3cGFiUE9GdjJ3WE1waXF2V1hFSXBXQ2kzaW82cTRzRWFMLTh6MjI5ZTVmWmMzMW00U1hvWXE0eUZ0Zmxta1VEYUF2Vm1fNTdjZ3lVUkZDVHJkcXZ2SjJDdk81UHp6ZHFQcVgwN2FEZF9QczhubkhxbDNTbVdNc25oTlJDUWpUMGhYOFZONUJ2QWM?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_043cbc17",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Nvidia, Anthropic and other AI stocks get back to tumbling and drag the US market lower",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:14:00Z",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbEdHU1ZWMjgzb1lYODBaTEJpdWNXUXVpUmlDTmVxSTBjUVlOYlBBWmZXSzVrMWR3SE9NYTg5cVNuemZFZHlJdU1PdGdybnh1NUFQVTVINkJUUk1Sb0hmNnI5YS1LQTl5SUJibWpWekVQU1BqR3NuQWhVeHZlUVJ3bDEtRmZZNmVHWVFFRTA2RUhFcTQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8318da05",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "BlackRock (BLK) Stock Looks Fairly Priced As Its 67% Run Continues",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:09:16Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEEyWTg1T08wZ0hRS3A1Sld5Z0t6Zm9ONlRYOVpjTl8tVFB4WWtDZzBWVzNKcDVSVjhlRHp5eWxjQ2J5MnFzTE1EWjk1UWE0VnFUUWtyZDNiVExzUEVGSnZJTzJhbG5jY2FwbEJzY3BZUGY5bUMtUDZWWnRVZGlqTnJsTlI2NUVmOTUySHJkbmR4a1F5SnotMXZnNThRUQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_157d5a86",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Descartes Systems Group (TSX:DSG) Stock May Be 24% Below Fair Value After Spot Rate Launch",
+      "preview_ko": "",
+      "published_at": "2026-11-24T19:09:10Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSFpkbXF6S29kSldiR1VjZWpqNmVlc2FrUXh3SnJ5YUVmRTBWdjNUYnd2bW00T1ZVRU82VmZpaGxxZU1EemhBRFA0RDBkN21XRjNBN0sxc1pBSUtpSEVqU0hJZHUwTk15c2ZieS1mRTBoTXlWWVh0WjFZU05GQUE1dVpIVG1wWXpQWVdRcmlaYzRsVU53RjcxeXNDZ1E?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2ad59461",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "주식 하락으로 채권 숏 포지션 청산",
+      "preview_ko": "주식 시장의 하락으로 안전 자산으로 이동하는 모습.",
+      "published_at": "2026-11-24T19:08:17Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONHY1RGR1blI2M1laZ3hwalByMkk4NGMzTmZqVS1HcjNKMVBOVVFFM3VvOHdyaUpNdjk1V1JFUjJCRVJoVTgyUHV5TDF3SzFwTENzRkNjTzB0UVo2U05TRmdhRjFsaGdpUFlKRGN6VENTcDlGbVl3QmtKTnp4S1I4Ujc4TDh3YlNYNVZSTGI3eFAwcWZlUGpzaTY5OTg4QQ?oc=5",
+      "summary_ko": [
+        "주식 시장의 하락으로 인해 트레이더들이 안전 자산으로 이동하고 있다.",
+        "퀀트 투자자들이 채권 숏 포지션을 청산하고 있다.",
+        "이러한 움직임은 시장의 불안정성을 반영한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장의 안전 자산 선호 현상 관찰."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 −1bp"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "n_adc05681",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "아질런트, 강한 수요에도 주가 고평가",
+      "preview_ko": "아질런트 주가가 여전히 고평가된 것으로 분석된다.",
+      "published_at": "2026-11-24T19:07:33Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFd3bDFEM2haYTlBRUMwMElzOE8zbUdLNml6Q0ZGdWFIUk43Q2M2TWRuUjFHaU81ai1GWXZnZmp1MkdDTmVCUDVxMWRNVnlVTXZId1U1Y0V0Ul93NFFuc0w5V29UZ1d2UWltZmI5aWJPNGdvb1NMTkliQWw4UWxOWUlhcXBqR0t1WU8weHluRUdWdG1TQ1ZTWHJ3?oc=5",
+      "summary_ko": [
+        "아질런트의 강한 수요 업데이트가 있었으나 주가는 여전히 고평가된 것으로 보인다.",
+        "투자자들은 이 주식의 가치를 재평가할 필요가 있다.",
+        "실적에 대한 기대감이 주가에 반영되지 않은 상황이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 관련 업종의 실적 발표에 주목."
+      },
+      "us_tickers": [
+        "A"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f248c226",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AMD 주가, 황 회장 복귀 후 시장 혼란",
+      "preview_ko": "AMD 주가가 시장의 비이성적 흐름을 보여준다.",
+      "published_at": "2026-11-24T18:14:00Z",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZFZiUXAwenUzWFNOTXVsanB4ZEdoeU1nMFozQTF5T0NNRnZGZG1UVnhuWXFwb3Rhc2ZlU1h5dVc1aXUydlcxdEl3ZUZGY2p5MzBQUEZGSzNWb1ZkZ2tDQnh4NTJLX2FJUUtfSmVvQllMY3FESV9uc0g5Z25fTlpBV2FHMjhJY3M?oc=5",
+      "summary_ko": [
+        "AMD 주가가 황 회장의 복귀 이후 시장의 비이성적 흐름을 나타내고 있다.",
+        "주식 시장의 전반적인 방향성에 대한 의문이 제기되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "AMD"
+      ],
+      "moves_ko": [
+        "AMD −8.86%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_a60b6432",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "샌디스크 주가 급락 이유",
+      "preview_ko": "샌디스크 주가가 급락한 이유를 분석한다.",
+      "published_at": "2026-11-24T18:05:55Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaURRc09FdUF0akVDSmtRd2ZFMmpyLVZfcjRmYUVKVFY4MFlGNUg0SUJEeE1PLTVQYXZQYV9ST3FEQm9ldUZjQnotZ1YtTmwwdG1aZ0hWQXI0M1BYS0lrRmZkdl9IRklRbjZ6QnB1enZhWVdFUWt5M0pubEN4ankwX253S3FnOXZCYXhmZGRMTmN4LVRjZnlkR09QTFE?oc=5",
+      "summary_ko": [
+        "샌디스크 주가가 급락하며 투자자들의 우려가 커지고 있다.",
+        "주가 하락의 원인에 대한 분석이 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 메모리 반도체 업종의 동향을 살펴볼 필요가 있다."
+      },
+      "us_tickers": [
+        "SNDK"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_36bec97c",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "딕스 주가 상승 이유",
+      "preview_ko": "딕스 주가가 상승한 이유를 살펴본다.",
+      "published_at": "2026-11-24T18:05:43Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFpENFdnUzBoTWNRWTd0cmlVc1lmV0diejUtOW4yZlVtaW8wQzhLZ3VSUVQ2cTJTS0ViYmd2ajBSVU9hdXdhVm1wMjBzcERfMVpCOGpmS0dwLW8tNHF6R2hpTWphZlFPa0VJRlNINTVWblFrS3VmejFrUzJUeFh6RjFpaGx2eU9pRmJ2bVJLMEw1Z1U1TnBpcXUxclk?oc=5",
+      "summary_ko": [
+        "딕스의 주가가 상승하며 긍정적인 시장 반응을 얻고 있다.",
+        "상승 원인에 대한 추가 분석이 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 스포츠 용품 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "DKS"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e87ca0fc",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "Nvidia 드라마, AI 의존도 과시",
+      "preview_ko": "Nvidia의 상황이 시장의 AI 의존도를 드러낸다.",
+      "published_at": "2026-11-24T18:05:00Z",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHJrOW9PVjh5OFBNZG9oUDBwS1gxUG1aSm5DZGFHMVJCa1V0azZpWTFtX2xkTm9HYXBLbjJuSmktX0hTV3BwUVlVODVSdFNTYlU0VVB4OERRS3F0a1VOQlIySFRmMjhKek52cmd2WWNnOFQtejN2bUlNTXlSWkowR2d1eGg?oc=5",
+      "summary_ko": [
+        "Nvidia의 최근 상황이 주식 시장의 AI 의존도를 보여준다.",
+        "AI 관련 주식의 향후 전망에 대한 논의가 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 동향을 주목할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b8331740",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "앤트로픽 IPO 가격 하회, Nvidia 7% 하락",
+      "preview_ko": "앤트로픽 주가가 IPO 가격 아래로 떨어졌다.",
+      "published_at": "2026-11-24T17:55:36Z",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN1ZuUmNEcndjM1cxS3RIUGVCOF9HVFNneTJJMUJPMEoyVV9yVHZmZ1BQTEVGODkzVUJQTk5PZkh6dVpHQ3JPb0hRd0ZLT0E1OE5EZkFCd1JzRElmdlI1OElWQVUwamtBRXJ2dTBpVF9hMGZPeHNQaFh1Q0VFZWZfcFVLWnpPU3JOcEF2NHA3NE9oUW9abGhuNGdxRnZHa2NiUHRidGFTbTFKR0l4RTdpWWhRbmJpa2VaZ0xkeEJUdVhVajFIZl9qREdn?oc=5",
+      "summary_ko": [
+        "앤트로픽 주가가 IPO 가격을 하회하며 Nvidia도 7% 하락했다.",
+        "AI 관련 주식의 하락세가 지속되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "ANTH",
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b61270ad",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "Nvidia 9% 하락, AI 랠리 둔화",
+      "preview_ko": "Nvidia 주가가 9% 하락하며 AI 랠리가 둔화되고 있다.",
+      "published_at": "2026-11-24T17:45:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYVZqbFp0S2VwUjFCTVJFWkJZS2NSbnNNVl9yVkRDQ0U4bElGTU56bF85Qi1JbVZfam85b1E4eFZyRl9wbElvQVRtZU1UcDk1eWVMcXplN2JwM1BGQmRraktoQ0hoQWstUlNBQjJGOHJaa3ZjRzhxV3NYOTM5aWgzTnV5c2MzUFh1aEhFYVpHV0pwbHFKc2c?oc=5",
+      "summary_ko": [
+        "Nvidia의 주가가 9% 하락하며 AI 관련 랠리가 둔화되고 있다.",
+        "시장 전반에 미치는 영향이 우려된다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 및 AI 관련 업종의 반응을 살펴볼 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9ce52f19",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "2027년 실적 전망, 연준의 결정에 달려",
+      "preview_ko": "2027년 실적 전망이 연준의 결정에 달려있다.",
+      "published_at": "2026-11-24T17:41:54Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSWRkbE8tRFBpVXJpVTBDWU5oN3hoajRwejNvSUd2MFIwTXVlYVFqQTR1RHRMWGVieHVNdWVPMngzT3JvTUNXMzVULTZDWFlIbEVzSmZvNG1HUnBtUHdjVnBlSHhGcnluY1o4dl95cE5uNzRmQ1Yxdlk3bXh2cTczd3pmOFJJaGozRHdmRUxMV3BPZlVMSzhPckFheHR1UW5QcVluYlh4TWJ2dXBJRzFWZFIzVExZMk4xR3NsZ2xDUmZUOWtlMExJRC10aVFBTHNiVWRyQmVBanFWT1p2Q0RJ?oc=5",
+      "summary_ko": [
+        "2027년 실적 전망이 연준의 결정에 따라 달라질 수 있다.",
+        "시장 참여자들의 우려가 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 경제 지표와 연준의 결정에 대한 주목이 필요하다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_cd32ec89",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "S&P 500, 곧 약세장 진입할까?",
+      "preview_ko": "S&P 500이 약세장에 진입할 가능성을 논의한다.",
+      "published_at": "2026-11-24T17:38:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEFzUVV4QVJyWmJfNUtJWWhmQk9HNG5kbWdkaUJIczNfYU05ekJCQzVzMlhnT180ZnpfX0ZrTTRSdlFibzhROEJaRDQzWG5GekRKMW9VQ1ZFNVdGeGJVa0U1b08yVnRFVUdJWUxJOE1KbGdOMEpITHZoR1ZDZFhvU0JGUmN4RlFRcjBsb3VIXzhMZw?oc=5",
+      "summary_ko": [
+        "S&P 500이 곧 약세장에 진입할 가능성에 대한 논의가 진행되고 있다.",
+        "시장 전망에 대한 불확실성이 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 주식 시장의 전반적인 흐름을 주목할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_89aacd7e",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 거래, 열기 잃었지만 펀더멘털은 변하지 않아",
+      "preview_ko": "AI 거래의 열기가 사라졌지만 펀더멘털은 여전하다.",
+      "published_at": "2026-11-24T17:37:39Z",
+      "source": "Institutional Investor",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcHN6QmE5UGVJeWFhUDVYVGcwdmlQZV9yMkpkcUc2MUNBcFBseEFXMG9aSW1Weml3VW5hR1NkaGd3WW5KTUs5ek0ycFBmMkxfYWwzblhPdXRjdGZJVlpfVUJTQkpmSC1KT0tuNjBKRkoyYkdQV1ozc3Bfd09POWVYWEVXR1E0NmZSUlhrWXRXZldjR3YxTC1VcG9mWTZQWXNtN2RGUm80elNsaFVfclFfVnh6X1NPcEk?oc=5",
+      "summary_ko": [
+        "AI 거래의 열기가 사라졌지만 기본적인 펀더멘털은 여전히 건재하다.",
+        "시장에 대한 신뢰가 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 펀더멘털을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b854d591",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "Nvidia, Anthropic, Micron 등 주식 시장 설명",
+      "preview_ko": "Nvidia, Anthropic, Micron 등이 주식 시장에 영향을 미친다.",
+      "published_at": "2026-11-24T17:37:00Z",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZRTRaZW5hTGIxY0lPci1LcHZIa09rUW9WZDktay0yVG4zMlBVSVdLZy1TN3RjNFdtci1nVk5rb2tuTkVCbS1SQldkNm9EMS1BZ3daRUVDY2c1Zk5XVzR2dWxQR0w?oc=5",
+      "summary_ko": [
+        "Nvidia, Anthropic, Micron 등의 주식이 시장에 미치는 영향을 분석한다.",
+        "AI 관련 주식의 동향이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 및 AI 관련 업종의 반응을 살펴볼 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA",
+        "ANTH",
+        "MU"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b9549a79",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주가, CEO 복귀 후 하락",
+      "preview_ko": "엔비디아 주가가 하락세를 보이고 있다.",
+      "published_at": "2026-11-24T17:11:23Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ2VuMWM0TmxDX1JHckNONUktS3M3eFVSbDVJeWQ0bWZsUFlhWTZ6dkZWSi1lUTlZUjVnamk5OTQ4bTBBc2ViWHJzekF0cTlWSlo0blR1ZkU2RDNYVU5QbnJOaDcwZVlmWlljTHEwRV9wQ2pfdG9nNG1icTZvcnBwalZFZGRCa3Q0dTNvQ2dWcVdzTnlGcHZEajN4ME5URDNTTV9RODhxSWQzdlBTZUZDZTF1ZkExektQMVhibk5PdFoyMEJfMmtIYnZR?oc=5",
+      "summary_ko": [
+        "엔비디아 주가는 CEO 젠슨 황의 복귀 이후 하락했다.",
+        "주가는 최근 급등세를 보였으나 현재 조정 중이다.",
+        "투자자들은 향후 전망에 대한 우려를 나타내고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 하락에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_34f9454c",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "마이크론 주가 급락 원인",
+      "preview_ko": "마이크론 주가가 급락한 이유를 분석한다.",
+      "published_at": "2026-11-24T16:47:52Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1pXeVliMG9QY3ZzQnYycmdHZHlLNjVhLWVvVlA2MDZRZWlrRjVidGpuczBXQ0VvZXhRN01RLXpfV0E1T3BNRnBvRmJBYUhkeUlRWHdvNmN4T1pDWVQ5SXY5a2RWbHJWZjBqbWI0UzJWWURzTGp4M2E2XzFWSkszREZTemFNSzJuSlB1TDF3cGFORnN0c1VB?oc=5",
+      "summary_ko": [
+        "마이크론 주가가 급락했다.",
+        "주가 하락의 구체적인 원인은 기사에 명시되지 않았다.",
+        "투자자들은 향후 전망을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "MU"
+      ],
+      "moves_ko": [
+        "MU −11.01%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_d1915a22",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "앤트로픽 주가 IPO 가격 아래로 하락",
+      "preview_ko": "앤트로픽 주가가 IPO 가격 아래로 하락했다.",
+      "published_at": "2026-11-24T16:34:56Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdF9semMwVkFDQkVHWEd3QVVjT2NGTjBHcDJWTTJBZlhsS3FsVmU3S2p4dDBGVktPV3dBUlBQc2p3OERudGJyWHgtU1lWNWlxOFhDVHNfREZzMDNIeDdPODc5Y3VtSGR0dmY5a0x6dlRWM0FqeFpRVGlZT0JCSEVIQXJ3cEE2Vi1sZjN0bGR2TUpmUlpHTnVpd293dXNMRUhhTV9zd1UxSU9Sc3BxSWFZaW9JeTAxTFpQSzVZLVhn?oc=5",
+      "summary_ko": [
+        "앤트로픽 주가가 IPO 가격인 83달러 아래로 떨어졌다.",
+        "첫날 상승세가 사라졌다.",
+        "투자자들은 향후 주가 흐름을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "ANTH"
+      ],
+      "moves_ko": [],
+      "coverage": 3
+    },
+    {
+      "id": "n_38e8fe6f",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "반도체 주식, 3조 달러 복귀",
+      "preview_ko": "반도체 주식이 3조 달러 규모로 복귀했다.",
+      "published_at": "2026-11-24T16:32:37Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2pTa01WeG1iMWlXeVNEczZzaHFYOVlwZFhsZ2dLQi1XanVpWS1DcWVFRC1zWWhJLUkzelc0RUVxSDhVTF82NnV5T2FZNkpDazB3Y0g5eF9wVm43TnRWWVl1a1dnZE9TaUxhdUJQVlNmNjBPWmNmbWtQR2djNXBXeUZCeFh6SlVQMnBnc0dLeWdacjFIenlJQ2s1dDVsNGhGV2NzX3VHVmNnZWRxbFowT1NTUXVKOW5fa2ZzX3JrQ0hJekJEb1MyNnY0RFdfSU92QV92bmI2cEhFT0xNVWRtNHI5U1dFdw?oc=5",
+      "summary_ko": [
+        "반도체 주식이 3조 달러 규모로 복귀했다.",
+        "이후의 주가 흐름에 대한 기대가 커지고 있다.",
+        "투자자들은 반도체 업종의 향후 전망을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 미국 반도체 주식 상승을 따라 강세로 출발하는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "필라델피아 반도체 −7.88%",
+        "반도체 ETF −8.27%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_8585e277",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "HPE 주가, 실망스러운 마진 전망으로 하락",
+      "preview_ko": "HPE 주가가 실망스러운 마진 전망으로 하락했다.",
+      "published_at": "2026-11-24T15:26:53Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMjhjMjVlM3Z6M2lzM1o1eGtwanBFVXA5dnRFcC1RcDgwanBpRDBwTUttZVFjX0ZUMVQtUEVfR1Nzb01KQVZrckQzZ1N0NzlGS0J4UEpNWV9CNGFDZ0xlMGozTXdLVlJZYTN4UzZoNEpGNXNRSVE4Nkt4c3NoTGVjZ0RyTDcxc2pRanlCdWxOQzBna2JMQzZDNEFfVXFUWWIwOWstRklHX0I?oc=5",
+      "summary_ko": [
+        "HPE 주가가 실망스러운 마진 전망으로 하락했다.",
+        "긍정적인 가이던스에도 불구하고 주가가 하락했다.",
+        "투자자들은 향후 실적 발표를 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 IT 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "HPE"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_02305a7a",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "S&P 500의 변동성이 투자자들에게 혼란을 주고 있다",
+      "preview_ko": "S&P 500의 변동성이 커지며 투자자들이 혼란을 겪고 있다.",
+      "published_at": "2026-11-24T15:21:25Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXk4SHVGQWJ1V242UzVPdTFtY2RTRE56Vnp1dkhOU3RucjdrYXJzWVBqWGEzR2Nid3U4anZIdGc0YjV0c09MV3hDTFZGT2VlNS1RdTBzY2lPbm5sX2VLUldueDlxTDFBU1ZGaVRXenVIdWxsQ2U4OTNpM3RHZF9CN0hCQUN5OHBWRm9lQnUzMW1KVTd0cXRRWUZ1cDVrZWM4Q2VDNm9NSHZzemJxMHZGbjJB?oc=5",
+      "summary_ko": [
+        "S&P 500의 변동성이 커지면서 투자자들이 어려움을 겪고 있다.",
+        "시장 타이밍을 맞추기 어려운 상황이 지속되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ce15f10d",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Is the Stock Market in the Early Stages of a Crash?",
+      "preview_ko": "",
+      "published_at": "2026-11-24T15:06:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGg1d0VuWVNOS01BbWZJRHg3X1ZlWnMxWE1lRHc4LUtFeDNTMS1YdE5IeDdpQmVmaGNFUHpOTTRUOENWTTlxSWhPUXI3TnplUTFVei05U3lPVXpRemhWa1B1Y0Y5MDdyWW10enpmZVYteEs4TFF4WnkyRGlQTG5USE02WlN2RG1qdkViNDFOYV9SZDEwZ3drZmNEYWc?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_accb7fde",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stock market prediction: the BAE share price will storm higher in 2027",
+      "preview_ko": "",
+      "published_at": "2026-11-24T14:33:15Z",
+      "source": "Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmNidjRRMkxPckVjQ0tqZVltS2dLUEU4N1lCR3JkX2pzTkFJRG9fc0FlZHpENTE3MktnbWZ4QW1nUVM2TktlSHFSczBSYWltQ1ZoaDl5SUpkRW9KdjBGM2lhVkFDc2lYaTQ0N2JkVGlSMHdWVFVsRTJGSjZSYkR2ZW1yZGNySlNscVE?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_bcff468c",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장의 버블 우려가 여전하다",
+      "preview_ko": "주식 시장에서 버블 우려가 계속되고 있다.",
+      "published_at": "2026-11-24T14:30:00Z",
+      "source": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQUVncWdDbmkyb3ZfR0hYcXRia2ZhVW1kSVF3X1hPZVhmekFnWlRDQ1FRdlk1M0UxSkI4UG9ZcUNLWldvUXdzTUFFTUpNSjBzbXlleEtnWFNCR3poZTdmRXNvazltd2dXeTR3YlNQTG5QS252amtPTG54akFXUldONzlybTNPV0NDVnBjTnNCZkpCaXRST0FuOGFDdEhuWXF0NHp6ckFSUQ?oc=5",
+      "summary_ko": [
+        "주식 시장의 변동성이 커지면서 버블 우려가 지속되고 있다.",
+        "투자자들은 시장의 방향성을 예측하기 어려운 상황이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_bcedadb3",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "Jim Cramer의 비상 시 5종목 포트폴리오 추천",
+      "preview_ko": "Jim Cramer가 비상 시 추천하는 5종목을 소개했다.",
+      "published_at": "2026-11-24T14:22:22Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzdKNXoxY3JCdVNvQnZiUW9xd2IxSU5aWXZmcUQ4ZTlzWk5UTk1wcnFUOHJ0UUQzRkxpTUc0VWg1QXhfMlQ1cEc2UHJ3VlI4SFVhdHVsNFVfMVlPLWpYaUFGb2lQV2N4Y0RSU0VPVHpFNTJSNjItdFpmZkJtdmRBa1ZCenNIZU5jaEsxckl5ZXY0dw?oc=5",
+      "summary_ko": [
+        "Jim Cramer가 비상 시 추천하는 5종목을 제안했다.",
+        "투자자들에게 안정적인 선택지를 제공하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_396afa3e",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stock Market Today: Jensen Huang's Comeback Sends Nvidia Up 31% and Gives the Nasdaq Its Best Day Since April 2025",
+      "preview_ko": "",
+      "published_at": "2026-11-24T14:14:36Z",
+      "source": "ChartMill",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOHJkaXpNX3hXTy02Yk0yTGhkUThueTlhNE1tSF9uZ1Vyc0Zmc0FzQVZjVXNCZEpHM2NWR295STc4Y3ctTkZiVUhkVE4xM1B2UWI3WnlPZk5aOGFpN0R1eW8zd2RWbHh6Y1pYY2FIdk1XbE5MUWluVm9XdGI3NjZhbU5qRGN1c3hqbXE0RUQ3eXNhVXNqdFJUUWw2ZENwalBaZDlKb2dfUFp0TVBXeWJ2SmFyTFJUSVBWT1pEZWZBVzZNZ1BfT0l5LUlEYW04eTJXWFpaSXdFa2hsRldmaGhhZkJB?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3ba1afeb",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장에서 주목해야 할 10가지 사항",
+      "preview_ko": "주식 시장에서 주목해야 할 10가지 사항을 정리했다.",
+      "published_at": "2026-11-24T13:53:37Z",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckhLa1BPMl9SWEVOcWxpblZDNFNIYWtYWjBzSGxrblBMUW01V3RoVklYZ3haQWFDeGk3ZnRfUHpHby13V043MUNiaW5KdTFOVHFjc1lkSTF4STFWU1o3QVlQVWduQ25KdmlqRHN4cHZJU09lbWdRZ0Q3UjNSbXg2UG1pVDJ5RjFwdGxTYXFxYkRXa3RJMDQ0b2hWWHI4eXd5V2NBWFRLakFZN3ZrM1ExWHl3bw?oc=5",
+      "summary_ko": [
+        "주식 시장에서 주목해야 할 10가지 사항이 소개되었다.",
+        "투자자들에게 유용한 정보가 될 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_a04a8fd8",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Nvidia stock: $952 billion one-day gain sets a record",
+      "preview_ko": "",
+      "published_at": "2026-11-24T13:52:03Z",
+      "source": "Opening Bell Daily",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFdGaHhfYzNzcXRVZHpCdGtFQkdzdUNRUjZFbmZlSkpQUndxMjBQMFJRZnpBNUVTMHM3ZkZETS1VbWdORFF0d1ppWFBKQVY4cTB4VjQ2Z3d3NXBRNTNvYV9KNWZ1elk3S3dxNGJVWmRZWVR3U2lncm1IX0ladzZCUVJOTTZram45MzB2Z0Y3SFJqc28w?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_940dc71d",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Jensen Huang Hoopla Fades: 8 Key Items Shaping the Stock Market Tuesday",
+      "preview_ko": "",
+      "published_at": "2026-11-24T13:46:00Z",
+      "source": "RealMoney Pro",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNU01SVpVR25ZaUk3QjJ1VFMwZkRTSVdKT1V6bW13UFE5OVdHZlVZM2RmWWR5bjJ1YldtWFllQkp0dnZKUy1CbFkyNkFsemNzc1VXUnZzOWJ4S2QyWURvSFBrMU9qYlpqSVBqRENlOTlHeFRNR2xnSnlCek85MzQ2SlJRNVA5Z3lTUmdhbm9DLXItRlpfUXltbkxuWFJ1bm1vTkV4eEJiWTBKdw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_807fa3d5",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "S&P 500 지수가 조정 구간에 진입했다",
+      "preview_ko": "S&P 500 지수가 조정 구간에 진입한 것으로 보인다.",
+      "published_at": "2026-11-24T13:34:01Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNVZ3aC16VVRjVDBscklYcHNmNERNcmcxUzBkaUd2MVdUN2tZRFhraURiUDB6RzBtaThILUlzN1BUWVN4WU9ESVVGRjNSNnNNVEt5a3o4TE9HbUNhTFVKWV90ckdQOGNtWlNoZWVEbUw5NjRPRGI4SG1uM2N5VUVWc1d2bGdPYjJPZGE2c0Q2R2xydFU?oc=5",
+      "summary_ko": [
+        "S&P 500 지수가 조정 구간에 진입하며 향후 시장에 미칠 영향이 주목받고 있다.",
+        "투자자들은 시장의 향후 방향성을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c707688a",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이란 사안으로 다우지수 및 S&P 500 하락",
+      "preview_ko": "이란 관련 뉴스가 미국 증시에 부정적 영향을 미쳤다.",
+      "published_at": "2026-11-24T13:22:00Z",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeTI2NXZONWZrdFg0M2tMeVNDMzZXM05MS0FMVUZKWERhUkVqalBUVklCN19hYzVGMXMtOUlibWpJajRwa2FNYkhhekN2XzY0YnhjMk05NmpfN2dSOXp2RE1qQnA0VGI4eWttcWVqT3kwMGlYMTRuVnkxcmlEaG5HRDhrUFU1RDlsdDl4TTlhX3dHVUN4dkhzUzZHWEZhbXp2bFl4ZVNZdERld2tzR1pISzE2WGZUYTNMNGk5QzFOc1J1SmJZRVFoRmpuUFBzYlREODRKemg0eDNtTURkSzBLc09fXzdQY2VHeEJhaUlQYm8zLWNKQzVnbmIxaFpjUlVsdVA2WXFkN0VvRHhmXy1iWkdVdVQ2dw?oc=5",
+      "summary_ko": [
+        "이란과 관련된 새로운 소식이 전해지며 미국 증시가 하락세를 보였다.",
+        "다우지수와 S&P 500 선물이 하락했다.",
+        "이란 사안이 투자 심리에 영향을 미친 것으로 분석된다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 이란 관련 뉴스로 인해 약세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_186ad8b9",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "트럼프가 여전히 주식 시장에 영향 미친다는 분석",
+      "preview_ko": "트럼프의 영향력이 여전히 주식 시장에 남아있다는 분석이다.",
+      "published_at": "2026-11-24T12:44:35Z",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEWkU1djBuOW5JeXF4NDJWcFg0QWljV0tDRHJOU2dHVHNfYjY0QjNZVUN5UGRXOXhrT1c1aWNpckg2ODFUUDNFWFo3ajNpdEVSTjNrRjE4TXRQbFBNYmtaTnhhSjlObzBGUkE?oc=5",
+      "summary_ko": [
+        "트럼프 전 대통령이 여전히 미국 주식 시장에 영향을 미치고 있다는 분석이 나왔다.",
+        "그의 정책과 발언이 시장에 미치는 영향이 크다는 점이 강조되었다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_db45fcc2",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Jensen Huang’s return was worth nearly $950 billion to Nvidia. How much of the stock market should ride on one man?",
+      "preview_ko": "",
+      "published_at": "2026-11-24T12:21:00Z",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORTAyR2VJdTRNaXpOLVNCSGJ4SjlaZkJub2lzWFFyaXZ5WEhmSUtTR3JPWGRoWlQ3U1RDT3BQUE1TQTdrTjQwWFNpMnp0Y25UdGRDdHhuWm05MzBMMGVMM0U2WFhhSnkzdW5JbWlWcFhleGJJajNnb0xrMFZ5YmloTmFFUVlZMUY2WEkwOE84REg4MHljUjZZbzVxNVl4NE1kbWU3bTJ3cDhsQ0JKb09lN0xINEVMamVYalRTV0ZJaG1wQnpteEJrTElpZEFyNlprSXV6eWVBOEQ5aUtMSjhOTDBVaDQwYTB6Z0E?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_fb562fa7",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "Jim Cramer, 미국 주식 시장의 약세 경고",
+      "preview_ko": "Jim Cramer가 미국 주식 시장의 약세를 경고했다.",
+      "published_at": "2026-11-24T12:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmpBWG9nUUlWVWJlYkFheHZtVnRQMmNnSzR5RVNvX21ZNmxQc1Z6Rl9uUjRlUl82d1dtbGl3anRIYVdGQzg5Tl9iY3VJRG03cldBUlJLQzlTMkdEYVluc3dpTms1cnJTNjNOTnFzT2hGS2d3OER6V0RJSGx1Q2NRbThGMFZrT1JhblJMY2ZWLU5FekoxNzloQzA3NA?oc=5",
+      "summary_ko": [
+        "Jim Cramer가 현재 미국 주식 시장이 '구르는 약세장'에 있다고 경고했다.",
+        "투자자들에게 주의할 것을 당부했다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_efea4513",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "트럼프의 주식 시장 개입에 대한 논의",
+      "preview_ko": "트럼프의 주식 시장 개입에 대한 논의가 이어지고 있다.",
+      "published_at": "2026-11-24T11:42:20Z",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObU1rZUFDVS1ZUDc3OWdUWE51VjZfdzJ4NjZCWWl0aTdLdS11eXNLUzVfUzhBUGEyZHNES0JicmdLdlZDNWU3ZTVYRkVLX19FNm13Mk0yNWZsMnVNWklzam1kanc5T0J3T3JLajRwNV83VlBWalBPTnhSR0lJcmZVM0ROT1RpUmR4MndWV1VUdEptaUE1T2JzbjlKUjI5N0kwOTJVRkM2eFltTUlhLTFHaUhKSDgzNTg?oc=5",
+      "summary_ko": [
+        "트럼프 전 대통령의 주식 시장 개입에 대한 논의가 진행되고 있다.",
+        "그의 영향력이 여전히 크다는 점이 강조되었다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ae23fb65",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장 매도세 속에서 매수 기회 분석",
+      "preview_ko": "주식 시장 매도세 속에서 매수 기회를 분석하고 있다.",
+      "published_at": "2026-11-24T11:15:02Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHlEZ0tjcTJfTzVvUkJqYkNNNTdfa1VjYkZ6U19iUWhhTmsyZmNFWk1KVmpfZ29fa2hfdXpNdmxtUy1BWjkzVWFuWUhMN0JVRFBPVTh1aE1YTHVfSW41djNsRFpHdDNUUzRfeGhnWnRvNVpXNmxzdEw3a1RQRkFnSzlhcVBOS0FNd3JtVDZRQk1adWlzZHNLX183emJOaTZEYXI5SWlCSFQ1SFZ6b3NwVUVhdzNXVUlPSUp4dw?oc=5",
+      "summary_ko": [
+        "현재 주식 시장의 매도세 속에서 매수할 만한 종목을 분석하고 있다.",
+        "적절한 가격에 매수할 수 있는 기회를 찾고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_211c43b2",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장의 변동성 경고 신호 분석",
+      "preview_ko": "주식 시장의 변동성에 대한 경고 신호가 분석되었다.",
+      "published_at": "2026-11-24T11:10:00Z",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnM2YjNnajctZnkydzdDaGZtUkpDVXBpdkZDYkhnMkpkNnpsR09jU2xiaUhNTDhRSWx3cnZXYWE5V0tGUldYMkZQUjYtUElJSnJpbWN2dGtzR016TTA3cjJqLWdUV1kxUGRuQWVGMHpqdW1HVFpfdzBQZ2FtTllBUDIxRDRxTTdYa0JKb1FFaDFqb2R4V19KSHJtTHlpMEYza3c?oc=5",
+      "summary_ko": [
+        "주식 시장의 변동성을 경고하는 기술적 지표들이 분석되었다.",
+        "투자자들에게 주의가 필요하다는 메시지가 담겨 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_444e3c93",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "모건 스탠리, 주식 시장의 반등 예상",
+      "preview_ko": "모건 스탠리가 주식 시장의 반등을 예상하고 있다.",
+      "published_at": "2026-11-24T10:45:00Z",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXRfTEhHY0xsejVvOGFnaEtwM0RlcjMxVVpzQU82blExYWFmU1RZaDFjT0pxS29pb3RGZkRUblk3UVhJYnY4SU9wY19WaW8xYkJpVkx4bXVGWXRnRS1WM0VVMEZRU29RelR1WmRuTUlNX0VsS21SaHhmSXlyU2dUZlNMcnkwWDdGOXRlQXBPRFRLenpfY0E?oc=5",
+      "summary_ko": [
+        "모건 스탠리가 주식 시장의 반등이 올 것이라고 전망하고 있다.",
+        "투자자들에게 주목할 만한 분야를 제시하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1c8690da",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "젠슨 황 구제 금융에 대한 논의",
+      "preview_ko": "젠슨 황 구제 금융에 대한 논의가 이어지고 있다.",
+      "published_at": "2026-11-24T10:30:00Z",
+      "source": "The American Prospect",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLVExBU2ZncFFIclNWY2h6UHJ6bVZyU2V5aHZIdS1qaXJIN1NHM0Z5TWlubTVTQllMVHllUUtldEhPMDlubEdqaGpPWENBTVVBVFZsc1M5dmVpWjFWN1p6cm9RVXdEV19HdDExSnZ6TVZsLU11LUcwZEFwWjVvdw?oc=5",
+      "summary_ko": [
+        "젠슨 황 CEO의 구제 금융에 대한 논의가 진행되고 있다.",
+        "그의 복귀가 주식 시장에 미친 영향이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_cf4c9e51",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장이 조정기에 접어들었다는 분석",
+      "preview_ko": "주식 시장이 조정기에 접어들었다는 분석이 나왔다.",
+      "published_at": "2026-11-24T08:20:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0l4eVNKU1dVeDNqRWgzbnRNQUJmb3ZnNFNKVVpxUkswbkk3andVNnMxSEZDQnZ3SFJrQ3k1MTBrclVhTHF6ZGE3NDNkU1VSMFdOLWlaLTQwekwyTVhqQjZ3MUdYd1ozc1lybmx4bHRwWmFDWU84OUNFSFYwdUZOc2RuRWNXZFJoRURzUHRPOE5JZUpBekxxTnZSOW9nNGU4NVhj?oc=5",
+      "summary_ko": [
+        "주식 시장이 조정기에 접어들었다는 분석이 제기되었다.",
+        "투자자들은 현재의 시장 상황을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_cbd5db13",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Trump made up to $15m on Nvidia stock after Huang’s return",
+      "preview_ko": "",
+      "published_at": "2026-11-24T08:18:00Z",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUF3TVZCQlVITFBZeEFsTjRHODhTQ3p5cXBUT0FQRUhNaUg0NmxqTEh1MThHY3RLTXREZmtVZ01TVzM5SUptSnNNZlNJOVNnNXJsOGVHUmZMNkRvT09GaERueHk4NjR0bDJYUUY5Y2hZODA0QzJXQmV6dU9sSW1nbXBZNkFIcDlsdThzWFI5RWY4LXhSN2pTdFdTLVpweV9aeGJuOA?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3b746190",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "젠슨 황 CEO 복귀로 주가 급등",
+      "preview_ko": "Nvidia 주가가 젠슨 황의 복귀로 급등했다.",
+      "published_at": "2026-11-24T05:31:15Z",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXRXMlFUQkJfcnJPMGVlaWZRejZzSnVuRWJiV1E3TUM3c3pkWkxSSGZJaGtCcEc0Uzdja0xzbFFNcWRIZEtZNlFHMHNDclAzVzJqUHU2Z2lFRE51V3AwSWV1cnRoamFsbDVleTdVUFVhSElYMEhXTlhiNkhQNWtSZlRGT1FYQURPeE9RTA?oc=5",
+      "summary_ko": [
+        "젠슨 황이 Nvidia CEO로 복귀하면서 주가가 급등했다.",
+        "이로 인해 기술주 전반에 긍정적인 영향을 미쳤다.",
+        "투자자들은 Nvidia의 향후 성장 가능성에 기대를 걸고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 Nvidia의 상승세를 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b994af2b",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "다우 선물: 기술주, 엔비디아 급등에 반등",
+      "preview_ko": "다우 선물이 엔비디아의 급등에 반등했다.",
+      "published_at": "2026-11-24T03:27:00Z",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd1IzaXRYZ1Zmel9FV1BGMUVhdlVxcHhJZTR1aVZNSEFjMXUyUDdZMlhKME5qRHRYdjRmWlE2Rm1WR2s2N0RzcWpVQUdaNVREQlBzTWxCWHRha2FqZUZMYk5GcklEcE84MmlXNUwyb3pQSGVoSlB5QVNEbUFXMWZyVkVZNGRCbF8wYVM5cUZBbDBYcTNNTi1OLUEzQ0VIN3VYak02Nk14Qmx0M3J6aF85YWlQZHpEWU5uUkV1MTQ2d3o1R01nMWdwQWktQTA?oc=5",
+      "summary_ko": [
+        "다우 선물이 기술주와 엔비디아의 반등으로 상승했다.",
+        "투자자들은 기술주에 대한 긍정적인 전망을 보이고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 엔비디아의 상승세를 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_936863e0",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "아마존 주가 하락, 인플레이션 상승과 연준 신호",
+      "preview_ko": "아마존 주가가 하락하고 있다.",
+      "published_at": "2026-11-24T20:25:31Z",
+      "source": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdWwxTW5IUFNRc01yMjBHeldQeDhUeUJjUC1idHF0bVJmWE04UkJkbWJyT1hiZmppWUd1NGpua1kzZl85bXRIMTFOZVh3VEZaMWl5cktCS1M3VEF3UXpFbjI5b21TWjMyOVZoZUlfQkVSU0tDTGlJNmVHOXRmLXA2clN4eXE?oc=5",
+      "summary_ko": [
+        "아마존 주가가 하락하면서 인플레이션 상승과 연준의 신호가 영향을 미쳤다.",
+        "이는 기술주 전반에 부정적인 영향을 줄 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 기술주가 아마존의 하락세를 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "AMZN"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4caff3fc",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금, 달러 약세에도 하락",
+      "preview_ko": "금 가격이 하락하는 이유를 다룬 기사입니다.",
+      "published_at": "2026-11-24T17:48:18Z",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTJBZ2IxMXZjaVpPUXZjS2lSVDh6Rk16OS03VUh5czRBU0FxSml6VC1LVVVCalFyOXVMV2Q3clhLWjdmT3FtQzdiSWR2WkpmVS1qZ1ppU0tyWFBEQVk2UHowcG11eU1TblE2Z1hodjFxUVFaV1NidS02N3pxQkJ5cFRjYmtJdzVVdFJReHJ1UmtJdE1wS2pyeGNaVHdiSGZVaHM3RGhUQlE?oc=5",
+      "summary_ko": [
+        "금 가격이 하락하고 있으며, 이는 연준의 금리 인상 우려 때문입니다.",
+        "달러가 약세를 보이는데도 금 가격이 하락하는 상황입니다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금 관련 주식의 약세 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_35c10858",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "10년물 국채 수익률 역사적 변화",
+      "preview_ko": "10년물 국채 수익률의 변화가 주식 투자자에게 미치는 영향.",
+      "published_at": "2026-11-24T17:43:01Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnRNVUFYU09rSHMtZ2FWajM5eU1ZYnVIa2s5QjZ1bTUxdVU4aE1sWS1HNmdKQS1wLVFjdmtfMUlUV1Z6SXBLNUZIWXZ3SHpLRjRucXFhXzQtQ3lfSXdmVTdVT1NtcGtTN25NbTZfd2VuTk9sMFFGYnhOYXlueGIxTEZldTcteGozbFhtN2JVcEY1R191a1E?oc=5",
+      "summary_ko": [
+        "10년물 국채 수익률이 2007년 이후 처음으로 중요한 변화를 보였습니다.",
+        "이 변화는 주식 투자자에게 경고 메시지를 전달하고 있습니다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장의 반응 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f077c734",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금리 기대 반영한 수익률 곡선 평탄화",
+      "preview_ko": "수익률 곡선 평탄화가 연준 금리 기대를 반영합니다.",
+      "published_at": "2026-11-24T17:31:28Z",
+      "source": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSm5BYmtHam9RWXB5YmpKTTdOdG41cFdLcHN0OEJXa2ZaRzVkaUNjMUpRd0oyNXdodXpVdFV5SDEtOFExVzVNVlBlVzZQckF5VjBRdWpsd3FqZm9hcUptMFJBcHFsVWhtMnB3RFF2dVR0T2JzQnFidG50OUszTGxCUnZCTE0wMjhJaU95b1pLOVIzaDJtc09DVFFKSFE?oc=5",
+      "summary_ko": [
+        "수익률 곡선의 평탄화가 연준의 금리 기대를 반영하고 있습니다.",
+        "이는 향후 금리 정책에 대한 시장의 우려를 나타냅니다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리 관련 주식의 반응 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_10781b26",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "52주물 국채 경매 결과",
+      "preview_ko": "52주물 국채 경매 결과에 대한 기사입니다.",
+      "published_at": "2026-11-24T16:58:00Z",
+      "source": "Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYnd1UHV4c1lHVXJIdjVFNWFWVXZOZnZseXEzbmdxbGpIcUhFamFydnI2bG5HcXdTNUFwRFJUcEhPZ0g1OHBGUGhZdXBTLVJyQUlrT0VLTVhkYm1XdTFWa0pyalZCNllxRlNWT3NmQXd3RUJ3UFlvNDlwMm5JZzFnMWZRa0JwZ3hqcml4cEhNU1BOS3owYThib0JVb0dRbThnbzhGeU53NmkwcVg2bkRub01NSHFhVUM3MUxXd2VUeVdhcEhHMGVxOFRYMWpwUQ?oc=5",
+      "summary_ko": [
+        "52주물 국채 경매가 4.365%로 마감되었습니다.",
+        "입찰-커버 비율이 3.04로 감소했습니다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e0771e0d",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금 및 은 가격 하락",
+      "preview_ko": "금과 은 가격이 하락하는 이유를 다룬 기사입니다.",
+      "published_at": "2026-11-24T16:45:46Z",
+      "source": "Zee Business",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNnFKbWVJeTdwQlZEbnRTN0ZmSTZzZDhwT0R6bVdvbDVUblhIZmxFRXV6OXUwTDctTzJGUE1Id1NSOUF0Yk03WmpfTnotNkxwUU5LRHFyN2xkUktyaVdhcEhaTFNObERmUXo4TXo5SDFmS19TZ0ZQQ1lwa0gtOEppWGItQlhzUERSUUhHTGZjM0RrLXVLdDBqYWJaOHFXbHFOU0o4VUFQSFk3NFkyRW44VzFFeENMaVJlMzBzREhfdEtxdzJiX1RBQTQ1TDY3WGZCWGdDd3h2Z3JkZl9N?oc=5",
+      "summary_ko": [
+        "MCX 금 가격이 3,671루피 하락했습니다.",
+        "은 가격은 6% 급락했습니다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금속 관련 주식의 약세 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_586e238d",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Fed bids for 52-week Treasury bills reach $4.1 billion as investors watch US debt demand",
+      "preview_ko": "",
+      "published_at": "2026-11-24T16:30:00Z",
+      "source": "Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTXNnVkl2N256LVRhb3hTSVVQNXhjNU1wMnFDTldHUWdnckE0QzZBSnNCNDBGcTRJVlV6RkpGSUpxb3Fsb05SYm5VYTR0MU5LMzRsanNmc01jMnlaYVhZaHJtM1pFRGJwOGRJdGIxV05tSU5qUWhBOERGbEdNbFBBOXBZWkl2MjdfcnZCNU1pVGxKLUxlQ3JZZExsMngxTEhuTGN5c3dsSjBZaklienRaT3o4WnlnUWFlNllCQkIxX3BjdEtxV2NEMlN2RjY1R3dZcmtpZUlybw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1fd8de21",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "연준의 정책 실수 경고",
+      "preview_ko": "연준의 금리 인상에 대한 경고를 다룬 기사입니다.",
+      "published_at": "2026-11-24T16:07:00Z",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2NxOUJueUJ5Tks3SHJQQ0pSQjdvSEc0TE95SHRhT2Rlb0JOZ3FmU2JBbkEyMXVESkY5V2loOFlXaGRHYmdYS1NJRk5xNWM5UWxlaUlsaGZrUjRseW9CTnBzVHpwVXRTRHJ1OFc0RzRIRTZNS2lvbXhlNzZFNHkwMEpEb0lFRHFnSTlKZnllb3ZhS1BJUlp3aTAza3ZqeVEtZHhaYng5aDE2OS1IdnF3ZEQzUlB5OHlVSWc?oc=5",
+      "summary_ko": [
+        "Bessent가 연준이 과도한 긴축을 할 경우 정책 실수를 범할 수 있다고 경고했습니다.",
+        "이는 향후 금리 정책에 대한 우려를 나타냅니다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0caf43e9",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금, 실질 수익률 상승 압박",
+      "preview_ko": "금 가격이 실질 수익률 상승으로 압박받고 있습니다.",
+      "published_at": "2026-11-24T15:47:26Z",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2R3d3BBOFhlOFZ3NU1MSk9HcG1RR3hwVjMwRGhtY0Etb1VsSFhKelFEWHVLeEFOdlptREdxcTRqRzJOemxHLVVFNllIcllBam9qaHJwM19Jc2dYZ1hLYVNuTGYwUGtlUVRLdFNidXM0RTZldE5xS0hIcFpRVkhEWmtUS0hsSDlsZ0lWbVVsZHNIeWR2UVBmTllqU0tOREE0YmFXUlpERXFobWg4Tk01WFRyTU04czU2ZGFDQUxORl9kNXRB?oc=5",
+      "summary_ko": [
+        "금이 상승하는 실질 수익률로부터 압박을 받고 있습니다.",
+        "이는 금 가격에 부정적인 영향을 미치고 있습니다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금 관련 주식의 약세 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    }
+  ],
+  "calendar_actuals": [
+    {
+      "event": "CB Consumer Confidence",
+      "actual": "103.3",
+      "evidence_id": "n_3bbd4827"
+    }
+  ],
+  "total_batches": 15,
+  "failed_batches": 0,
+  "picked": [
+    "n_da8c8bce",
+    "n_2ad59461",
+    "n_38e8fe6f",
+    "n_34f9454c",
+    "n_f248c226",
+    "n_ff4b89aa",
+    "n_d1915a22",
+    "n_8585e277"
+  ],
+  "notes": [
+    "8 summaries replaced by titles: numbers not in article"
+  ],
+  "llm_usage": {
+    "gpt-4o-mini": 55664,
+    "gpt-5.5": 11942
+  }
+}

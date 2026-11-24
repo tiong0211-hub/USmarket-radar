@@ -1,0 +1,218 @@
+{
+  "run_date": "2026-11-25",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 26214.17,
+      "unit": null,
+      "change_pct": -1.99,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 26231.0,
+      "unit": null,
+      "change_pct": -2.15,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7201.09,
+      "unit": null,
+      "change_pct": -0.5,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7207.5,
+      "unit": null,
+      "change_pct": -0.65,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 26.35,
+      "unit": null,
+      "change_pct": -1.01,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 4.9,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": -1
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1340.65,
+      "unit": "원",
+      "change_pct": -0.27,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 8832.5,
+      "unit": null,
+      "change_pct": -7.88,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 5,
+    "label": "극도의 공포",
+    "vix": 26.35
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [
+    {
+      "event_ko": "근원 PCE 물가(전월비)",
+      "time_kst": "22:30",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "event_ko": "GDP 잠정치(전분기비)",
+      "time_kst": "22:30",
+      "forecast": "3.5%",
+      "previous": "3.4%"
+    }
+  ],
+  "top_news": [
+    {
+      "title_ko": "AI 주식 하락으로 미국 시장 다시 하락",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 −1.99%",
+        "S&P 500 −0.50%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 주식의 하락 여부를 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "주식 하락으로 채권 숏 포지션 청산",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 −1bp"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장의 안전 자산 선호 현상 관찰."
+      }
+    },
+    {
+      "title_ko": "반도체 주식, 3조 달러 복귀",
+      "category": "theme_earnings",
+      "importance": 4,
+      "moves_ko": [
+        "필라델피아 반도체 −7.88%",
+        "반도체 ETF −8.27%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 미국 반도체 주식 상승을 따라 강세로 출발하는지 확인."
+      }
+    },
+    {
+      "title_ko": "마이크론 주가 급락 원인",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "MU −11.01%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "AMD 주가, 황 회장 복귀 후 시장 혼란",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "AMD −8.86%"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "엔비디아 주가 하락, 규제 문제 여전",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종의 엔비디아 주가 하락 영향을 확인."
+      }
+    },
+    {
+      "title_ko": "앤트로픽 주가 IPO 가격 아래로 하락",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 주식의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "HPE 주가, 실망스러운 마진 전망으로 하락",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 IT 관련 주식의 반응을 확인할 필요가 있다."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "LLY",
+      "change_pct": 3.15,
+      "theme": "바이오 · 비만치료제"
+    },
+    {
+      "us_ticker": "NVO",
+      "change_pct": 2.99,
+      "theme": "바이오 · 비만치료제"
+    },
+    {
+      "us_ticker": "AAPL",
+      "change_pct": 1.43,
+      "theme": "스마트폰 부품"
+    },
+    {
+      "us_ticker": "BA",
+      "change_pct": 0.74,
+      "theme": "항공 · 방산"
+    }
+  ],
+  "outlook": {
+    "direction": "gap_down",
+    "strong": true
+  }
+}
