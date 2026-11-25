@@ -1,0 +1,209 @@
+{
+  "run_date": "2026-11-26",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 26046.9,
+      "unit": null,
+      "change_pct": -0.64,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 26091.25,
+      "unit": null,
+      "change_pct": -0.7,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7182.78,
+      "unit": null,
+      "change_pct": -0.25,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7198.25,
+      "unit": null,
+      "change_pct": -0.27,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 27.99,
+      "unit": null,
+      "change_pct": 6.18,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 4.85,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": -6
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1343.1,
+      "unit": "원",
+      "change_pct": 0.16,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 8774.86,
+      "unit": null,
+      "change_pct": -0.65,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 2,
+    "label": "극도의 공포",
+    "vix": 27.99
+  },
+  "calendar_released": [
+    {
+      "event_ko": "근원 PCE 물가(전월비)",
+      "actual": null,
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "event_ko": "GDP 잠정치(전분기비)",
+      "actual": null,
+      "forecast": "3.5%",
+      "previous": "3.4%"
+    }
+  ],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "AI 신용 우려로 나스닥 2.5% 하락",
+      "category": "macro_rates",
+      "importance": 5,
+      "moves_ko": [
+        "나스닥100 −0.64%",
+        "S&P 500 −0.25%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 IT 대형주가 나스닥 하락을 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "AI 하락세 재개로 선물 급락, 엔비디아 주가 하락",
+      "category": "theme_earnings",
+      "importance": 4,
+      "moves_ko": [
+        "NVDA −3.91%",
+        "필라델피아 반도체 −0.65%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 하락을 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "10년물 국채 수익률 하락, 인플레이션 데이터 영향",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 −6bp"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 채권 시장의 반응을 확인."
+      }
+    },
+    {
+      "title_ko": "앤트로픽, IPO 이후 주가 하락",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 주식의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "트럼프 관세로 세계 주식 하락",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장이 세계적인 하락세를 반영해 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "미국 소비자, 연휴 계획 축소 중",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 소비 관련 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "엔비디아 CEO 후계 계획 필요 없다는 발언",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 반응을 관찰."
+      }
+    },
+    {
+      "title_ko": "마이클 버리, 추수감사절 이후 주식 시장 회복에 베팅",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 대한 직접적인 연결 고리 약함"
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "META",
+      "change_pct": 3.4,
+      "theme": "디지털 광고 · 플랫폼"
+    },
+    {
+      "us_ticker": "NVO",
+      "change_pct": 1.64,
+      "theme": "바이오 · 비만치료제"
+    },
+    {
+      "us_ticker": "ALB",
+      "change_pct": 1.08,
+      "theme": "리튬 · 2차전지 소재"
+    }
+  ],
+  "outlook": {
+    "direction": "flat",
+    "strong": false
+  }
+}

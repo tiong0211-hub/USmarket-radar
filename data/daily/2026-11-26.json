@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.1",
+  "run_date": "2026-11-26",
+  "weekday_ko": "목",
+  "us_session": "2026-11-25",
+  "us_market_closed": false,
+  "generated_at": "2026-11-25T21:22:45Z",
+  "run_status": "OK",
+  "banner": null,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "symbol": "^NDX",
+      "group": "index",
+      "required": true,
+      "value": 26046.9,
+      "unit": null,
+      "change": -167.27,
+      "change_pct": -0.64,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        26517.05,
+        25028.98,
+        26746.1,
+        26214.17,
+        26046.9
+      ],
+      "as_of": "2026-11-25T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형 비금융 기업 100개의 흐름을 보는 지수입니다. 국내 기술주와의 연결을 살펴보는 관찰 지표입니다."
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "symbol": "NQ=F",
+      "group": "futures",
+      "required": true,
+      "value": 26091.25,
+      "unit": null,
+      "change": -184.5,
+      "change_pct": -0.7,
+      "change_bp": null,
+      "contract": "2026-12",
+      "spark": [
+        26600.25,
+        25126.5,
+        26808.0,
+        26275.75,
+        26091.25
+      ],
+      "as_of": "2026-11-25T21:10:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "나스닥100 근월물 선물입니다. 미국장 마감 이후 분위기 변화를 보여주며, 현물과 기준 시각이 다를 수 있습니다."
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "symbol": "^GSPC",
+      "group": "index",
+      "required": true,
+      "value": 7182.78,
+      "unit": null,
+      "change": -18.31,
+      "change_pct": -0.25,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78
+      ],
+      "as_of": "2026-11-25T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형주 시장 전반의 흐름을 확인하는 지수입니다."
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "symbol": "ES=F",
+      "group": "futures",
+      "required": true,
+      "value": 7198.25,
+      "unit": null,
+      "change": -19.25,
+      "change_pct": -0.27,
+      "change_bp": null,
+      "contract": "2026-12",
+      "spark": [
+        7197.25,
+        6935.0,
+        7254.5,
+        7217.5,
+        7198.25
+      ],
+      "as_of": "2026-11-25T21:10:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 근월물 선물입니다. 미국장 마감 이후에도 달라지는 시장 분위기를 볼 수 있습니다."
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "symbol": "^VIX",
+      "group": "volatility",
+      "required": true,
+      "value": 27.99,
+      "unit": null,
+      "change": 1.63,
+      "change_pct": 6.18,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        28.44,
+        35.89,
+        26.62,
+        26.36,
+        27.99
+      ],
+      "as_of": "2026-11-25T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 옵션 가격으로 계산한 시장의 예상 변동성입니다. 하락이 국내장 상승을 보장하지는 않습니다."
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "symbol": "^TNX",
+      "group": "rates",
+      "required": true,
+      "value": 4.85,
+      "unit": "%",
+      "change": -0.056,
+      "change_pct": null,
+      "change_bp": -6,
+      "contract": null,
+      "spark": [
+        5.05,
+        4.91,
+        4.92,
+        4.9,
+        4.85
+      ],
+      "as_of": "2026-11-25T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 10년 만기 국채 수익률입니다. 변화는 bp로 표시하며, 3bp는 0.03%포인트입니다."
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "symbol": "KRW=X",
+      "group": "fx",
+      "required": true,
+      "value": 1343.1,
+      "unit": "원",
+      "change": 2.08,
+      "change_pct": 0.16,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        1330.4,
+        1334.79,
+        1344.31,
+        1341.02,
+        1343.1
+      ],
+      "as_of": "2026-11-25T21:20:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "1달러당 원화 가격입니다. 값이 오르면 원화 약세를 뜻합니다. 역외 시세 기준이며 기준 시각을 함께 표시합니다."
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "symbol": "^SOX",
+      "group": "sector",
+      "required": false,
+      "value": 8774.86,
+      "unit": null,
+      "change": -57.64,
+      "change_pct": -0.65,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        9419.72,
+        8408.59,
+        9588.05,
+        8832.5,
+        8774.86
+      ],
+      "as_of": "2026-11-25T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 반도체 업종 지수입니다. 국내 반도체 업종과의 연결을 관찰하는 데 초점을 둡니다."
+    }
+  ],
+  "sentiment": {
+    "source": "VIX",
+    "vix": 27.99,
+    "score": 2,
+    "label": "극도의 공포",
+    "label_en": "EXTREME FEAR",
+    "method": "vix_percentile_252d_v0",
+    "note_ko": "VIX 기반 자체 산출 · CNN Fear & Greed 아님"
+  },
+  "outlook": {
+    "direction": "flat",
+    "strong": false,
+    "basis_ko": "반도체(SOX) −0.65% · 한국 ETF(EWY) −1.16% · VIX +6.18%",
+    "hit_rate": null,
+    "test_days": 0,
+    "calibrated": "2026-11-09",
+    "method": "sox_ewy_vix_ols_v1",
+    "note_ko": "시가 이후 장중 흐름은 밤사이 지표로 예측하기 어렵습니다."
+  },
+  "calendar": {
+    "released": [
+      {
+        "time_utc": "2026-11-25T13:30:00Z",
+        "event": "Core PCE Price Index m/m",
+        "event_ko": "근원 PCE 물가(전월비)",
+        "importance": "high",
+        "forecast": "0.3%",
+        "previous": "0.3%",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "물가"
+      },
+      {
+        "time_utc": "2026-11-25T13:30:00Z",
+        "event": "Prelim GDP Price Index q/q",
+        "event_ko": "Prelim GDP Price Index q/q",
+        "importance": "medium",
+        "forecast": "2.3%",
+        "previous": "2.3%",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": null
+      },
+      {
+        "time_utc": "2026-11-25T13:30:00Z",
+        "event": "Prelim GDP q/q",
+        "event_ko": "GDP 잠정치(전분기비)",
+        "importance": "high",
+        "forecast": "3.5%",
+        "previous": "3.4%",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "경기"
+      },
+      {
+        "time_utc": "2026-11-25T13:30:00Z",
+        "event": "Unemployment Claims",
+        "event_ko": "신규 실업수당 청구건수",
+        "importance": "medium",
+        "forecast": "201K",
+        "previous": "203K",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "고용"
+      }
+    ],
+    "upcoming": [],
+    "status": "ok"
+  },
+  "news": [
+    {
+      "id": "n_3b30178e",
+      "category": "macro_rates",
+      "importance": 5,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "AI 신용 우려로 나스닥 2.5% 하락",
+      "preview_ko": "AI 신용 우려로 나스닥이 급락했습니다.",
+      "published_at": "2026-11-25T17:57:14Z",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN0x2RXFpWTUwd3pGNG1yNHFad3QxVy1tYzkwWXFSdUsyVGRLYVBidTZCSENObDVzNV9IWklqSTM0QVhxdUg5eHpmYWJQVGY1NWFvYy0yaC12aEFYc3pfTHZoR1FGOWRjb25ESmNPejJ6UVE1bXplU0hmbENuOGZWVHNJR0JOcEdRbzFNVWNMRk1rNDJnSllDS0huV1Rzb3IyQ2I4YWlwOEJJU2FFQWUxeXdZNWc5amFwU19tdkxzcEk1dW9PS0tV?oc=5",
+      "summary_ko": [
+        "AI 신용 우려로 나스닥 100 지수가 2.5% 하락했다.",
+        "엔비디아 주가는 7% 급락했다.",
+        "전체 시장에 부정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 IT 대형주가 나스닥 하락을 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [
+        "나스닥100 −0.64%",
+        "S&P 500 −0.25%"
+      ],
+      "coverage": 9
+    },
+    {
+      "id": "n_b5dddfa4",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "AI 하락세 재개로 선물 급락, 엔비디아 주가 하락",
+      "preview_ko": "AI 관련 주식의 하락세가 재개되었다.",
+      "published_at": "2026-11-25T13:32:40Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHVsSVotWThneUpwWlloa2hDZmZlalJwMktXaTV6NjdNYVZRRWQyNDFIcVNyZzM1Z21ZNnhKX2phNDQ0eDk4Q0VZQlVxOFdTclRyY2ZVR05sOHVyelB3VlBOSl9jUmJYVW5tU3BCX3ZtLUdNajBYS2oyWlVCdy1iUVN3NXlHaFJpOUVRY05pUDJ2bXFWU085NlZmREtHM28?oc=5",
+      "summary_ko": [
+        "AI 관련 주식의 하락세가 다시 시작되면서 선물 시장이 급락했다.",
+        "특히 엔비디아 주식이 큰 타격을 받았다.",
+        "이로 인해 기술주 전반에 부정적인 영향이 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 하락을 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [
+        "NVDA −3.91%",
+        "필라델피아 반도체 −0.65%"
+      ],
+      "coverage": 3
+    },
+    {
+      "id": "n_a1cb4567",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "10년물 국채 수익률 하락, 인플레이션 데이터 영향",
+      "preview_ko": "투자자들이 안전 자산으로 이동하며 국채 수익률이 하락했다.",
+      "published_at": "2026-11-25T21:02:05Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/25/treasury-yields-bonds-inflation.html",
+      "summary_ko": [
+        "투자자들이 인플레이션 데이터에 반응하여 국채로 이동했다.",
+        "10년물 국채 수익률이 하락세를 보였다.",
+        "이는 금리에 대한 시장의 우려를 반영한다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 채권 시장의 반응을 확인."
+      },
+      "us_tickers": [
+        "TLT"
+      ],
+      "moves_ko": [
+        "미국 10년물 −6bp"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "n_94a48083",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "앤트로픽, IPO 이후 주가 하락",
+      "preview_ko": "앤트로픽의 주가는 IPO 가격 아래에서 거래되고 있다.",
+      "published_at": "2026-11-25T16:05:25Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html",
+      "summary_ko": [
+        "앤트로픽의 주가는 IPO 가격 아래에서 거래되고 있다.",
+        "AI 관련 주식에 부정적인 영향을 미칠 수 있다.",
+        "시장 전반에 미치는 영향이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "ANTH"
+      ],
+      "moves_ko": [],
+      "coverage": 3
+    },
+    {
+      "id": "n_328d26fe",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "트럼프 관세로 세계 주식 하락",
+      "preview_ko": "트럼프 관세가 시장에 충격을 주고 있다.",
+      "published_at": "2026-11-25T01:50:00Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFVsTjFROGtER0loSkZOcnF2NDRLUWFmcjBHZ01ybE51N19idjFFMXI1dnFqZ21JYS1HVVpicTJ1V1RfVU4zd3pkVEZMWHdqMUJWRENOQWJ2VjFqT1Y3WS0xYTV3bzd2RnRraFhtOVpzVE9yYThzdV9tdWxJbUpjNzFraw?oc=5",
+      "summary_ko": [
+        "트럼프의 새로운 관세 정책이 세계 주식 시장에 부정적인 영향을 미치고 있다.",
+        "AI 관련 주식의 상승세가 둔화되고 있다.",
+        "전반적인 시장 불안감이 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장이 세계적인 하락세를 반영해 약세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_35460b7c",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 소비자, 연휴 계획 축소 중",
+      "preview_ko": "미국 소비자들이 연휴 계획을 축소하고 있다.",
+      "published_at": "2026-11-25T16:17:13Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+      "summary_ko": [
+        "미국 소비자들이 높은 물가로 인해 연휴 계획을 축소하고 있다.",
+        "식품, 여행, 선물 비용이 증가하고 있다.",
+        "소비자 심리에 미치는 영향이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 소비 관련 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_0e1dbd84",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 CEO 후계 계획 필요 없다는 발언",
+      "preview_ko": "엔비디아 CEO가 후계 계획이 필요 없다고 밝혔다.",
+      "published_at": "2026-11-25T14:29:50Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+      "summary_ko": [
+        "엔비디아 CEO가 후계 계획이 필요 없다고 직원들에게 전했다.",
+        "CEO의 사퇴와 관련된 논란이 계속되고 있다.",
+        "이로 인해 엔비디아 주가에 영향을 줄 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 반응을 관찰."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_3eea063b",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "마이클 버리, 추수감사절 이후 주식 시장 회복에 베팅",
+      "preview_ko": "마이클 버리가 주식 시장 회복을 예상하고 있다.",
+      "published_at": "2026-11-25T15:00:00Z",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT3FQbW5LQmJxUXFOcU4yeDk5Q2JPTFFTWmt2aXYxdDhwRTFvQ1FPd1VxM253LUZ5aktMWUNDR01VV3BBYXJITjNhX1FZSXlOVjhrRUtVaW92SjlGVDBmM2JGOExrQ1FhQWc3VVZodjZiQnRtSnd2UUpSd2Y1SDVqOEViaW8?oc=5",
+      "summary_ko": [
+        "마이클 버리가 추수감사절 이후 주식 시장의 회복을 예상하고 있다.",
+        "그의 베팅은 시장의 반등 가능성을 시사한다.",
+        "투자자들은 그의 의견에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 대한 직접적인 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "META",
+      "name": "Meta Platforms",
+      "change_pct": 3.4,
+      "theme": "디지털 광고 · 플랫폼",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-11-10"
+    },
+    {
+      "us_ticker": "NVO",
+      "name": "Novo Nordisk ADR",
+      "change_pct": 1.64,
+      "theme": "바이오 · 비만치료제",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "128940",
+          "name": "한미약품",
+          "link": "same_theme",
+          "relation_ko": "비만치료제 테마"
+        },
+        {
+          "code": "087010",
+          "name": "펩트론",
+          "link": "same_theme",
+          "relation_ko": "비만치료제 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "ALB",
+      "name": "Albemarle",
+      "change_pct": 1.08,
+      "theme": "리튬 · 2차전지 소재",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "link": "same_theme",
+          "relation_ko": "양극재"
+        },
+        {
+          "code": "247540",
+          "name": "에코프로비엠",
+          "link": "same_theme",
+          "relation_ko": "양극재"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    }
+  ],
+  "themes_rule_ko": "S&P 500(−0.25%)보다 1%p 이상 오른 종목만",
+  "briefing": {
+    "direction": "flat",
+    "direction_ko": "보합 우세",
+    "confidence": "low",
+    "headline_ko": [
+      "미 기술주 하락,",
+      "반도체 먼저 확인"
+    ],
+    "headline_emphasis": "반도체",
+    "points": [
+      {
+        "title_ko": "위험회피",
+        "text_ko": "나스닥100과 S&P 500이 동반 약세였습니다."
+      },
+      {
+        "title_ko": "금리환율",
+        "text_ko": "미국 10년물은 −6bp, 원 / 달러는 올랐습니다."
+      },
+      {
+        "title_ko": "국내연결",
+        "text_ko": "엔비디아 약세 뒤 반도체 반응을 관찰합니다."
+      }
+    ],
+    "focus_chips": [
+      {
+        "label": "반도체",
+        "anchor": "#news"
+      },
+      {
+        "label": "디지털 광고 · 플랫폼",
+        "anchor": "#themes"
+      }
+    ],
+    "risks_ko": [
+      "VIX 상승과 AI 신용 우려가 장중 변수입니다."
+    ],
+    "source": "gpt-5.5",
+    "label": "참고용"
+  },
+  "sources": [
+    {
+      "name": "yfinance",
+      "items": [
+        "NDX",
+        "NQ",
+        "SPX",
+        "ES",
+        "VIX",
+        "US10Y",
+        "USDKRW",
+        "SOX",
+        "themes"
+      ]
+    },
+    {
+      "name": "KRX 상장 목록(FinanceDataReader)",
+      "items": [
+        "themes"
+      ]
+    },
+    {
+      "name": "Forex Factory",
+      "items": [
+        "calendar"
+      ]
+    },
+    {
+      "name": "CNBC Top News RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "CNBC Markets RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "MarketWatch Top Stories RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - US stocks RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - Fed / rates RSS",
+      "items": [
+        "news"
+      ]
+    }
+  ],
+  "warnings": []
+}
