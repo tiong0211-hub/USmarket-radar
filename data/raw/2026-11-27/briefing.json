@@ -1,0 +1,39 @@
+{
+  "direction": "flat",
+  "direction_ko": "보합 우세",
+  "confidence": "medium",
+  "headline_ko": [
+    "미 증시 휴장,",
+    "반도체 관찰."
+  ],
+  "headline_emphasis": "반도체",
+  "points": [
+    {
+      "title_ko": "휴장 변수",
+      "text_ko": "미장 휴장으로 국장은 자체 수급을 확인."
+    },
+    {
+      "title_ko": "심리 부담",
+      "text_ko": "VIX와 극도의 공포가 위험 회피를 시사."
+    },
+    {
+      "title_ko": "국내 연결",
+      "text_ko": "반도체와 수출 관련 업종 반응을 관찰."
+    }
+  ],
+  "focus_chips": [
+    {
+      "label": "반도체",
+      "anchor": "#news"
+    },
+    {
+      "label": "수출 관련 업종",
+      "anchor": "#news"
+    }
+  ],
+  "risks_ko": [
+    "관세 계획과 AI 칩 규제 관련 반응을 확인."
+  ],
+  "source": "gpt-5.5",
+  "label": "참고용"
+}
