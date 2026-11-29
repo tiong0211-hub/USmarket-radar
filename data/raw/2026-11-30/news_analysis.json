@@ -1,0 +1,610 @@
+{
+  "news": [
+    {
+      "id": "n_20860b44",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이스라엘, 가자 지구에 국제 안정군 투입 승인",
+      "preview_ko": "이스라엘 정부가 가자 지구에 안정군 투입을 승인했다.",
+      "published_at": "2026-11-29T20:51:15Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+      "summary_ko": [
+        "이스라엘 내각이 가자 지구에 국제 안정군의 초기 파일럿 투입을 승인했다.",
+        "이 조치는 팔레스타인 무장단체 하마스를 무장 해제하기 위한 것이다.",
+        "안정군의 투입은 지역의 긴장을 완화할 수 있는 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 정치적 긴장과 관련된 영향 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_56e3abc6",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 CEO, AI 거래에 중요한 발언 예고",
+      "preview_ko": "엔비디아 CEO가 AI 관련 중요한 발언을 할 예정이다.",
+      "published_at": "2026-11-29T20:22:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+      "summary_ko": [
+        "엔비디아 CEO인 젠슨 황이 워싱턴으로 향하고 있다.",
+        "그의 발언은 AI 거래에 중대한 영향을 미칠 것으로 예상된다.",
+        "투자자들은 그의 발언을 주의 깊게 지켜볼 것이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 기업의 반응을 주목할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_749fea28",
+      "category": "geopolitics_commodities",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "OPEC+, 2027년 결정에 대한 진전 없음",
+      "preview_ko": "OPEC+가 2027년 결정에 대한 진전을 이루지 못했다.",
+      "published_at": "2026-11-29T20:09:11Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+      "summary_ko": [
+        "OPEC+가 2027년 주요 결정에 대한 진전을 이루지 못하고 있다.",
+        "이란 전쟁과 생산 능력에 대한 이견이 문제로 지적되고 있다.",
+        "미국의 시장 점유율 증가가 OPEC+에 어려움을 주고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 에너지 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_69ed4b5a",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "넷플릭스, 게임 전략 성숙 중",
+      "preview_ko": "넷플릭스가 게임 전략을 성숙시키고 있다.",
+      "published_at": "2026-11-29T13:00:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "summary_ko": [
+        "넷플릭스가 게임 전략을 네 가지 분야로 좁히고 있다.",
+        "더 강한 참여와 유지, 명확한 수익을 추구하고 있다.",
+        "게임에서의 성과가 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 게임 관련 기업의 반응을 주목할 필요가 있다."
+      },
+      "us_tickers": [
+        "NFLX"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_396f4fda",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stocks have struggled in November. History shows these names could do well in December",
+      "preview_ko": "",
+      "published_at": "2026-11-29T12:28:36Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c4b8e0c2",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "미국 최대 은행 파산, 유나이티드 피델리티 뱅크 압수",
+      "preview_ko": "유나이티드 피델리티 뱅크가 압수됐다.",
+      "published_at": "2026-11-28T22:28:03Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+      "summary_ko": [
+        "유나이티드 피델리티 뱅크가 2024년 이후 최대의 미국 은행 파산으로 압수됐다.",
+        "연방예금보험공사(FDIC)가 모든 예금과 자산을 인수한다고 발표했다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금융주가 미국 은행 파산 여파로 약세로 출발하는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_4313ae38",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 데이터 센터 건설 붐이 미치는 영향",
+      "preview_ko": "AI 데이터 센터 건설이 지역 경제에 미치는 영향",
+      "published_at": "2026-11-28T14:00:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "summary_ko": [
+        "AI 데이터 센터 건설 붐이 미국 전역에서 진행 중.",
+        "이로 인해 지역 경제에 긍정적, 부정적 영향이 발생하고 있음.",
+        "특히 텍사스의 사례를 통해 그 영향을 살펴봄."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_c9111fc0",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+      "preview_ko": "",
+      "published_at": "2026-11-28T13:46:46Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_89a758bd",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "사우디, 비전 2030 지출 조정",
+      "preview_ko": "사우디 경제 및 안보 압박에 따른 지출 조정",
+      "published_at": "2026-11-28T06:00:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+      "summary_ko": [
+        "사우디 아라비아가 비전 2030 지출 방식을 조정.",
+        "경제부 장관이 '올바른 비용'으로의 전환을 언급.",
+        "지출 및 전달 방식의 변화가 강조됨."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ffc7af8c",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "소비자, 가치 추구로 블랙프라이데이 기대",
+      "preview_ko": "소비자들이 블랙프라이데이에 기대하는 이유",
+      "published_at": "2026-11-27T22:00:57Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "summary_ko": [
+        "소비자들이 인플레이션 속에서도 가치를 찾고 있음.",
+        "소매업체들은 블랙프라이데이와 연말 쇼핑에 대한 기대감을 높임.",
+        "경제적 어려움 속에서도 강한 소비가 예상됨."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 소매업체의 연말 소비 동향 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_60d3ee50",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "S&P 500, 조정 국면 진입",
+      "preview_ko": "S&P 500 지수 조정에 대한 분석",
+      "published_at": "2026-11-27T13:21:56Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+      "summary_ko": [
+        "S&P 500이 조정 국면에 진입했다고 보도됨.",
+        "역사적으로 조정이 반드시 약세장이나 경기침체로 이어지지 않음.",
+        "현재 시장 상황에 대한 경각심을 일깨움."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장의 조정 여부 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "S&P 500 +1.60%"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "n_35460b7c",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 소비자, 연휴 계획 축소 중",
+      "preview_ko": "미국 소비자들이 연휴 예산을 줄이고 있다.",
+      "published_at": "2026-11-27T21:45:41Z",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+      "summary_ko": [
+        "미국 소비자들이 인플레이션과 에너지 충격으로 연휴 비용을 줄이고 있다.",
+        "식품, 여행, 선물 비용이 상승하고 있다.",
+        "2026년 연휴 예산에 압박이 가해지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 소비 관련 업종의 수요 감소 여부 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_165274b9",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "세일즈포스 실적 발표, 소프트웨어 주식 영향 분석",
+      "preview_ko": "세일즈포스 실적이 소프트웨어 주식에 미칠 영향을 분석한다.",
+      "published_at": "2026-11-29T12:26:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+      "summary_ko": [
+        "세일즈포스의 실적 발표가 소프트웨어 주식에 중요한 지표가 될 것이다.",
+        "애널리스트는 기술 부문이 AI에 국한되지 않음을 보여줄 수 있다고 언급했다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 소프트웨어 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "CRM"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_94dc9fb1",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "고용 데이터가 연준 금리 인상 경로에 미치는 영향",
+      "preview_ko": "고용 데이터가 연준 금리 인상 경로에 대한 기사입니다.",
+      "published_at": "2026-11-29T20:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2Q3blJORENUTVFrWG0wb1dySVJOVWYxOWJabGhXTERDdmJtS1EwallVcjM3NWJ6c1VDempSRFlIMTVsb2FlenRLTXBsazVSXzQzWDFtN080LU9XdDFqWjQ1d29BbXY1UG40N0U0SlYxWi1TSUZ1SUtXVmZKc0lEVkdkNEoxMEZnaURRTVc2VmR0cTFJQjNz?oc=5",
+      "summary_ko": [
+        "고용 데이터가 연준 금리 인상 경로에 대한 기사입니다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 금리 동향 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 +9bp"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_28467f1d",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주식 매수 이유 분석",
+      "preview_ko": "엔비디아 주식 매수의 기회에 대한 분석.",
+      "published_at": "2026-11-29T17:02:02Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUW9ZZXdvU0tDbmhjSFlMOVpxTEU0X1FnNE95Sl91RTdjWlVZSWp5al9WS2dnMWtzOTk2SUpwMmlsQTU3OGFsUXFSYm9QVDZNaTF3UE1zdmhHWWFMeWowdUFmOHQ3UkxsdFBpcTB2YUFuTkRuTnVtY0xwT1E1MnBqU2VUZEJONkFUZ1dTSjNxMlBxbU9DeExkNXBhNjJUQzJIOEYwejRTRlVZM2ZCQTlIRUpORHNyWlE?oc=5",
+      "summary_ko": [
+        "엔비디아 주식 매수에 대한 기회가 언급됐다.",
+        "매수 이유는 세대에 한 번 있는 기회로 설명된다.",
+        "주식 시장에서의 엔비디아의 위치가 강조된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 긍정적 흐름을 따르는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6c6f41ab",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주가 변동 분석",
+      "preview_ko": "엔비디아 주가의 급등락에 대한 분석.",
+      "published_at": "2026-11-29T16:43:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUN2TWNqM0s1X1dpVkpYbnVlS2EzTGZzQ0p4c2thZmdiSkhnMU4xaFpxR3hJdG55aHgtdWV6LU15NnR0cDlnVTQ4VEdZcWlEaEhHeVdjMDJHTi1TZEZveEU2dGFrMmpSQmxfYjEzQzJDbTFRME5Va0M3emk3amRwelNvMTVpdFhfWkVaal9IbWtLbzYxa3J3?oc=5",
+      "summary_ko": [
+        "엔비디아 주가가 33% 하락한 후 35% 상승했다.",
+        "CEO 잔슨 황의 부재와 복귀가 주가에 영향을 미쳤다.",
+        "주가 변동의 원인에 대한 분석이 이루어진다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 주가 흐름을 따르는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_98fd7b22",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "주식시장 안정화 기금 40조 원으로 확대 가능성",
+      "preview_ko": "주식시장 안정화 기금이 확대될 가능성이 있다.",
+      "published_at": "2026-11-29T15:35:59Z",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVkNibkdPd191MldYTV9JTVhmZUJ3azNIYkRwU092Q2s0c3ZfbkQzNmk5N2VnXy1LWW93U0V4RnZwVU1Nby1NanNBSW1BRFNydjRTNGQ3eWE5OWRDMVEwZ2l3TzYxYkl3R1k0V2d4bE9KZUVlNTlPVFhkbjBXT2pXRDY2U3kyWWZ5NlN2QzB3?oc=5",
+      "summary_ko": [
+        "주식시장 안정화 기금이 40조 원으로 확대될 수 있다는 보도가 나왔다.",
+        "이 기금은 시장의 변동성을 줄이는 데 기여할 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 증시 안정화 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_950e8242",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "코스트코 주식, 주주에게 또 다른 강한 해를 선사할 가능성",
+      "preview_ko": "코스트코 주식이 주주에게 긍정적인 전망을 제시하고 있다.",
+      "published_at": "2026-11-29T14:43:42Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbEdJU2xaUkJCU0sxT2NPZm1rRVZXT2dmUzRzVVdWeHNzQTZuRnptb1NfYWYwWm9YakpXWVViTXJFSFBwOHlIWFcySUREVGVKRGprUXZrRTlTYmVGNUpac0ZmREZmYzhxaEhpLURIT3hMbjhpWmJnYVhwS1otT082RGptaUduVFdVeGZyUzliLWJGV2FYTnI3YnpRa3RQaDgy?oc=5",
+      "summary_ko": [
+        "코스트코 주식이 또 다른 강한 해를 예고하고 있다.",
+        "주주들에게 긍정적인 수익을 기대할 수 있는 상황이다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 유통업체 주식의 긍정적 출발 여부 확인"
+      },
+      "us_tickers": [
+        "COST"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ed9d9519",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "변동성이 큰 주식 시장, 고용 데이터와 금리 전망이 다음 시험대",
+      "preview_ko": "주식 시장의 변동성이 고용 데이터와 금리 전망에 직면하고 있다.",
+      "published_at": "2026-11-29T14:09:05Z",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzRPWGlHdlBRdndoYkFFMHZFNWRWUjhzc0cyMUF6SW1aalJrMHQ5WjNFS0R3eExJNXpoUmoyNmZqd18tNXZRck52MDlPTWtLalBFcFU1azgxOUhSanprODl0OUR0OUV5dlpEcW5tYjNmZExGT0ZmdkpxbVlaRW80LWVaNWNMNm9ZdGZRckJuQ21xSnd3Tkd6RlJyR3d3WmF5UzBwRk5mNllZMHlpck45QmFTSko5TXdy?oc=5",
+      "summary_ko": [
+        "주식 시장이 고용 데이터와 금리 전망을 앞두고 변동성을 보이고 있다.",
+        "이 두 가지 요소가 시장에 중요한 시험대가 될 것이다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장의 변동성 확대 여부 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "CBOE VIX −11.16%"
+      ],
+      "coverage": 3
+    },
+    {
+      "id": "n_fe27210c",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "메르카도리브레 주식, 브라질 정책 소식으로 49% 저평가 가능성",
+      "preview_ko": "메르카도리브레 주식이 긍정적인 소식으로 저평가 가능성이 제기됐다.",
+      "published_at": "2026-11-29T14:06:48Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNlZsQlE4Y0ZWbWVSOFVwak90ZVZBa1B5dm9SM0VnSWdyaGdLRURxa0RNVlhEQzVaYVpjX0V5aXNYaUtMMW8wZVh3dW1XZUpCTlFpeW1YX3dFQlltREpEa2RUYjhSd2NQLU1TNGQyMUNkelh1Y05hQnFUTkl1bDZfRVJsd28xTXJyNmFhWjI2OEVsajdQY202dEdzQzFqdw?oc=5",
+      "summary_ko": [
+        "메르카도리브레 주식이 브라질 정책 소식으로 49% 저평가될 수 있다는 분석이 나왔다.",
+        "이로 인해 투자자들의 관심이 집중되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 전자상거래 관련 주식의 반응 여부 확인"
+      },
+      "us_tickers": [
+        "MELI"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_35e05679",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "골드만삭스, 헤지펀드의 주목을 받는 25개 주식 경고",
+      "preview_ko": "골드만삭스가 헤지펀드의 주목을 받는 주식 목록을 공개했다.",
+      "published_at": "2026-11-29T14:03:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3NqUk5JN2tPWFlUOC0wUlBHbndpNTNQZjhxc2ZtUDNpZ0J6RWE3bkVPMGhUclFaQ0xqX0llU25JbHpuN3AyVUpGb2hsVVkzQnM3bTl6ZDNiZmNkOXJHUDBrS2YwaTRWbzkweU82MFZ3RWdTT3otRzFZQUFVNUtmZnMtX002UGtsbldjUkFRc0o0bVp2UGRYelNn?oc=5",
+      "summary_ko": [
+        "골드만삭스가 헤지펀드가 주목하는 25개 주식을 경고했다.",
+        "이 주식들이 시장에서 어떤 영향을 미칠지 주목된다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_656f1c53",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "최근 주식 시장 변동의 배경과 향후 전망",
+      "preview_ko": "주식 시장의 최근 변동성과 향후 전망에 대한 분석이 이어지고 있다.",
+      "published_at": "2026-11-29T13:31:17Z",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmtYYWEzWGdMaFpIMHVZaXEzYUVyOVFSTDZCYjN0RFFBNEdmbF9wOFJyWENSc1duLVlvcFhpTTN4OW1LMlIzTG44T2djN05fbnhNUHg2N0dXdEVxd0NzRXhWNGVXclQ1cVRJSEI1MmctZnpMUXBXMlE1MlZKOEEtTnc4cTRVc1BoYUp4MkhqOUdqZ3p1WDRnQUNWQmJGWlJib1kyNjFPY2NPeWNLVVpB?oc=5",
+      "summary_ko": [
+        "최근 주식 시장의 변동성에 대한 분석이 진행되고 있다.",
+        "향후 시장 전망에 대한 의견이 다양하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_840ece39",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "S&P 500 조정을 예측한 전문가의 다음 전망",
+      "preview_ko": "S&P 500 조정 이후의 전망에 대한 전문가 의견이 제시됐다.",
+      "published_at": "2026-11-29T12:51:02Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ25qWDBWWEJPcmV6T1N2MXY3azZKQmZNMGYzaW5KNFFnRjhvLVpHUHU1dGRzZ3d4VUxRT0Zhc3N1UUdId2l6RXU2LUVCQ053M2FVUXVmd3JPZUFHNkxLMGIxLS15cnNDbHQ1b1o4SHlVTWtxZHFWX3FNSXR0ZWVKU1VWRGZUUEtWa0FGYWtpRkRvRWliTDRJOHlMUWt5Sk00TzFubU5KSjlWZw?oc=5",
+      "summary_ko": [
+        "S&P 500 조정을 예측한 전문가가 다음 전망을 제시했다.",
+        "향후 시장의 방향성에 대한 의견이 포함되어 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ebe536fb",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장 공포 지수가 투자자에게 명확한 신호를 보낸다",
+      "preview_ko": "주식 시장 공포 지수가 투자자에게 신호를 보내고 있다.",
+      "published_at": "2026-11-29T12:50:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT29ld0NUbjlaZWExWWVGT2NINU0wUGJkQnhxb29OM0lzUmRkd2dRQUFBZDBXRmxWYjZwdUd3Z1Z6a2toVWVpWEhpWl8zTC1OTEc2bzBzNU9FX1pNbVZmU3NnbzZ6YzNQbEhwMnB1MWVCd0FmVkh6MEFLaUdUTnE0cEljektnSnpTSVBQTV9xQzFmR2U0dHBtNF8ydUw?oc=5",
+      "summary_ko": [
+        "주식 시장 공포 지수가 투자자에게 명확한 신호를 보내고 있다.",
+        "이 신호는 시장의 향후 방향성에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_56479604",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "실트로닉 주식, 59% 하락에도 여전히 비싸 보인다",
+      "preview_ko": "실트로닉 주식이 큰 하락에도 불구하고 여전히 비싸다는 분석이 있다.",
+      "published_at": "2026-11-29T12:13:12Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZEt5QjlqMF9Kc3RhdjhwTnVSZEExUjZkOWhrRDlYNnZTMUR0TW9XYW84ZjdOdHBDVG56b3l2T3JKRmZNRjdJdVJheDZJTHl3MmVhNlQ3ckYxU2RQdnc0a01kekVLcTlURFpjaFVlb2t6TWVGTFdQWHdMa2JJbTNoVllINlBZcGppcmpTaGltTWVwMldLMWVMbmhTUQ?oc=5",
+      "summary_ko": [
+        "실트로닉 주식이 59% 하락했지만 여전히 비싸 보인다는 분석이 나왔다.",
+        "이로 인해 투자자들의 주의가 필요할 것으로 보인다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "WAF"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e176bcfe",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Federal Reserve Nears December Meeting With Rate Increase Almost Fully Priced",
+      "preview_ko": "",
+      "published_at": "2026-11-29T17:04:00Z",
+      "source": "kalkine.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWRrVUdGaWhDdGVXUVgtV0FJQl9aRi12QVkwYVFLN3ZYc05DMk9EYWR2VEZHei05bHJhcnVkRlVqbDhodXNxZV9yYlBFUnhTa1pnbU5sYVRqLUUtYUhKTEstRTZZS1poOUdIa1p3bU5jRTBhd01aMXQzMW85aVhjNC1XWEt6YjdrdEkyUGtSWXM5QWdGTFRpdkZOTlVGTTIwYWhsX2NKNEQwSlJ1OHRMbVgzQTU2UQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    }
+  ],
+  "calendar_actuals": [],
+  "total_batches": 15,
+  "failed_batches": 0,
+  "picked": [
+    "n_ed9d9519",
+    "n_60d3ee50",
+    "n_94dc9fb1",
+    "n_749fea28",
+    "n_c4b8e0c2",
+    "n_20860b44",
+    "n_56e3abc6",
+    "n_4313ae38"
+  ],
+  "notes": [
+    "3 summaries replaced by titles: numbers not in article"
+  ],
+  "llm_usage": {
+    "gpt-4o-mini": 56472,
+    "gpt-5.5": 3976
+  }
+}

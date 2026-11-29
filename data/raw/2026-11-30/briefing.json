@@ -1,0 +1,39 @@
+{
+  "direction": "gap_up",
+  "direction_ko": "갭상승 우세",
+  "confidence": "high",
+  "headline_ko": [
+    "미 기술주 반등,",
+    "메모리 반도체 확인."
+  ],
+  "headline_emphasis": "메모리 반도체",
+  "points": [
+    {
+      "title_ko": "위험선호",
+      "text_ko": "미 성장주와 반도체가 동반 상승했다."
+    },
+    {
+      "title_ko": "금리환율",
+      "text_ko": "미국 10년물 +9bp, 원/달러는 하락했다."
+    },
+    {
+      "title_ko": "국내연결",
+      "text_ko": "메모리와 AI 반도체 반응을 관찰한다."
+    }
+  ],
+  "focus_chips": [
+    {
+      "label": "메모리 반도체",
+      "anchor": "#themes"
+    },
+    {
+      "label": "AI 반도체 · HBM",
+      "anchor": "#themes"
+    }
+  ],
+  "risks_ko": [
+    "고용 데이터와 금리 전망이 변동성 변수로 남아 있다."
+  ],
+  "source": "gpt-5.5",
+  "label": "참고용"
+}
