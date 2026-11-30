@@ -1,0 +1,39 @@
+{
+  "direction": "gap_up",
+  "direction_ko": "갭상승 우세",
+  "confidence": "high",
+  "headline_ko": [
+    "미 기술주 반등,",
+    "반도체 먼저 확인"
+  ],
+  "headline_emphasis": "반도체",
+  "points": [
+    {
+      "title_ko": "위험선호",
+      "text_ko": "미 증시 상승, 위험 선호 회복을 관찰."
+    },
+    {
+      "title_ko": "금리환율",
+      "text_ko": "미국 10년물 −1bp, 원 / 달러 하락도 확인."
+    },
+    {
+      "title_ko": "국내연결",
+      "text_ko": "반도체와 IT 업종의 동반 반응을 관찰."
+    }
+  ],
+  "focus_chips": [
+    {
+      "label": "반도체",
+      "anchor": "#news"
+    },
+    {
+      "label": "인터넷 플랫폼 · 클라우드",
+      "anchor": "#themes"
+    }
+  ],
+  "risks_ko": [
+    "ASML 수출 규제 경고는 반도체 부담 변수."
+  ],
+  "source": "gpt-5.5",
+  "label": "참고용"
+}

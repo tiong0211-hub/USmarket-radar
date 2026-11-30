@@ -1,0 +1,214 @@
+{
+  "run_date": "2026-12-01",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 27065.43,
+      "unit": null,
+      "change_pct": 1.27,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 27072.25,
+      "unit": null,
+      "change_pct": 1.15,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7344.73,
+      "unit": null,
+      "change_pct": 0.65,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7354.25,
+      "unit": null,
+      "change_pct": 0.63,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 22.02,
+      "unit": null,
+      "change_pct": -7.52,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 4.92,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": -1
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1325.44,
+      "unit": "원",
+      "change_pct": -1.35,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 9438.71,
+      "unit": null,
+      "change_pct": 2.74,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 15,
+    "label": "극도의 공포",
+    "vix": 22.02
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "주식 상승, 기술 기업 회복 지속",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 +1.27%",
+        "S&P 500 +0.65%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 미국 시장의 상승세를 따라가는지 확인."
+      }
+    },
+    {
+      "title_ko": "채권 구매자, 10년 만기 국채 수익률 하락 유도",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [
+        "미국 10년물 −1bp"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "구글 주식, 검색 기능 개선 소식에 급등",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "GOOGL +7.35%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "월가, 사이버 먼데이 칩주 쇼핑",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "필라델피아 반도체 +2.74%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 미국 시장의 영향을 받는지 확인."
+      }
+    },
+    {
+      "title_ko": "마이크론 주식 상승 이유",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "MU +6.73%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 마이크론의 상승을 따라가는지 확인."
+      }
+    },
+    {
+      "title_ko": "Summit, 폐암 치료제 임상 결과로 주가 70% 급등",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 제약/바이오 업종의 동반 강세 여부 관찰"
+      }
+    },
+    {
+      "title_ko": "블랙 프라이데이, 소매업체에 긍정적 신호",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 소매업체의 연말 판매 실적을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "ASML, 미국 수출 규제로 2028년 매출 10% 손실 경고",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종의 영향 여부 확인."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "GOOGL",
+      "change_pct": 7.35,
+      "theme": "인터넷 플랫폼 · 클라우드"
+    },
+    {
+      "us_ticker": "MU",
+      "change_pct": 6.73,
+      "theme": "메모리 반도체"
+    },
+    {
+      "us_ticker": "GEV",
+      "change_pct": 5.57,
+      "theme": "데이터센터 · 전력 인프라"
+    },
+    {
+      "us_ticker": "VRT",
+      "change_pct": 5.05,
+      "theme": "데이터센터 · 전력 인프라"
+    },
+    {
+      "us_ticker": "AVGO",
+      "change_pct": 3.83,
+      "theme": "AI 반도체 · HBM"
+    },
+    {
+      "us_ticker": "VST",
+      "change_pct": 3.44,
+      "theme": "원전 · 전력"
+    }
+  ],
+  "outlook": {
+    "direction": "gap_up",
+    "strong": true
+  }
+}
