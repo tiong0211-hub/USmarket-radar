@@ -1,0 +1,211 @@
+{
+  "run_date": "2026-12-02",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 27523.77,
+      "unit": null,
+      "change_pct": 1.69,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 27540.25,
+      "unit": null,
+      "change_pct": 1.62,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7404.2,
+      "unit": null,
+      "change_pct": 0.81,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7416.5,
+      "unit": null,
+      "change_pct": 0.89,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 19.18,
+      "unit": null,
+      "change_pct": -12.66,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 5.05,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": 13
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1326.83,
+      "unit": "원",
+      "change_pct": -0.35,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 9883.19,
+      "unit": null,
+      "change_pct": 4.71,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 27,
+    "label": "공포",
+    "vix": 19.18
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "10년물 국채 수익률 5% 돌파",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [
+        "미국 10년물 +13bp"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 채권 시장의 금리 상승 여부 확인."
+      }
+    },
+    {
+      "title_ko": "엔비디아 등 AI 주식 상승으로 월가 회복",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 +1.69%",
+        "S&P 500 +0.81%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아 상승을 따라 강세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "Nvidia 주식, 기술 섹터 상승 이끌다",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "필라델피아 반도체 +4.71%",
+        "나스닥100 +1.69%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 Nvidia의 상승세를 따라가는지 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "Cerebras, NVIDIA와 파트너십 체결 후 15% 상승",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 및 AI 관련 주식의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "블랙프라이데이와 사이버먼데이 소비 강세",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 소비재 업종의 소비 동향을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "아마존, 오픈 웨이트 AI 모델 출시",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 IT 업종의 AI 기술 발전을 주목할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "옥타, 3분기 실적 호조에도 가이던스 부진",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 사이버 보안 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "중국, 주식 시장 폭락 후 자금에 대한 경고",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 관련 업종의 중국 경제 의존도를 확인할 필요가 있다."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "AMD",
+      "change_pct": 8.4,
+      "theme": "AI 반도체 · HBM"
+    },
+    {
+      "us_ticker": "VRT",
+      "change_pct": 7.94,
+      "theme": "데이터센터 · 전력 인프라"
+    },
+    {
+      "us_ticker": "ETN",
+      "change_pct": 6.32,
+      "theme": "데이터센터 · 전력 인프라"
+    },
+    {
+      "us_ticker": "MU",
+      "change_pct": 5.96,
+      "theme": "메모리 반도체"
+    },
+    {
+      "us_ticker": "CEG",
+      "change_pct": 5.73,
+      "theme": "원전 · 전력"
+    },
+    {
+      "us_ticker": "INTC",
+      "change_pct": 5.64,
+      "theme": "파운드리 · 첨단 공정"
+    }
+  ],
+  "outlook": {
+    "direction": "gap_up",
+    "strong": true
+  }
+}
