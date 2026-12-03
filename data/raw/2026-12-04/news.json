@@ -1,0 +1,1362 @@
+{
+  "articles": [
+    {
+      "id": "n_d730864f",
+      "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares: Live updates",
+      "link": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "summary": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T21:02:00Z"
+    },
+    {
+      "id": "n_02fe27a1",
+      "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+      "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+      "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T20:59:41Z"
+    },
+    {
+      "id": "n_35a12239",
+      "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+      "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T20:55:47Z"
+    },
+    {
+      "id": "n_0eb56a34",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T20:49:14Z"
+    },
+    {
+      "id": "n_fbc1b23c",
+      "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T20:37:42Z"
+    },
+    {
+      "id": "n_a99dc40f",
+      "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+      "link": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+      "summary": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T20:31:42Z"
+    },
+    {
+      "id": "n_48f778ee",
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T20:11:59Z"
+    },
+    {
+      "id": "n_a614f574",
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T20:04:53Z"
+    },
+    {
+      "id": "n_f600e791",
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T19:55:57Z"
+    },
+    {
+      "id": "n_08ae5f4a",
+      "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+      "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+      "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T19:22:42Z"
+    },
+    {
+      "id": "n_4e6aa87c",
+      "title": "Bitcoin drops 13% as quantum security worries grow",
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T19:20:48Z"
+    },
+    {
+      "id": "n_9ba80fca",
+      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+      "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T19:08:31Z"
+    },
+    {
+      "id": "n_618f2c8b",
+      "title": "Billionaire family offices bet on robotics startups outside the U.S.",
+      "link": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
+      "summary": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T18:33:23Z"
+    },
+    {
+      "id": "n_ec42b5bc",
+      "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
+      "link": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
+      "summary": "IBM's security software, enterprise ties and quantum investments could position it to benefit as post-quantum cryptography adoption accelerates.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T18:06:39Z"
+    },
+    {
+      "id": "n_5c9635a6",
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T18:01:31Z"
+    },
+    {
+      "id": "n_74f85d2a",
+      "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+      "link": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+      "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T17:52:46Z"
+    },
+    {
+      "id": "n_c3491ba2",
+      "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+      "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+      "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T17:12:30Z"
+    },
+    {
+      "id": "n_ad2987c9",
+      "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+      "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "summary": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T16:44:25Z"
+    },
+    {
+      "id": "n_b2d86cab",
+      "title": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
+      "link": "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html",
+      "summary": "Josh Brown and Sean Russo examine Berkshire Hathaway after Warren Buffett's death, including Q3 results, buybacks and key technical risk levels.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T16:13:23Z"
+    },
+    {
+      "id": "n_23a16f17",
+      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+      "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T16:13:18Z"
+    },
+    {
+      "id": "n_a8b0a675",
+      "title": "Victoria’s Secret to wind down operations of Adore Me brand",
+      "link": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
+      "summary": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T16:03:07Z"
+    },
+    {
+      "id": "n_465b67aa",
+      "title": "AI, quantum computing and encryption security explained",
+      "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T15:59:54Z"
+    },
+    {
+      "id": "n_55d89c5f",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T15:00:11Z"
+    },
+    {
+      "id": "n_b17a01c7",
+      "title": "Tech companies give markets a scare about encryption. What investors need to know",
+      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T14:13:57Z"
+    },
+    {
+      "id": "n_8d669c74",
+      "title": "Buffett's best advice for most individual investors",
+      "link": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+      "summary": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T13:46:23Z"
+    },
+    {
+      "id": "n_1a088fc3",
+      "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+      "link": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+      "summary": "Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T13:40:08Z"
+    },
+    {
+      "id": "n_c357a047",
+      "title": "What will happen to Warren Buffett’s $158 billion fortune?",
+      "link": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
+      "summary": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T12:59:57Z"
+    },
+    {
+      "id": "n_432c8809",
+      "title": "Hershey to buy protein-bar maker Built for $2.8 billion",
+      "link": "https://www.cnbc.com/2026/12/03/hershey-to-buy-protein-bar-maker-built-for-2point8-billion.html",
+      "summary": "Hershey has agreed to buy protein-bar maker Built for $2.8 billion in cash, the chocolate and candy giant said on Thursday.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T12:58:27Z"
+    },
+    {
+      "id": "n_51d76c34",
+      "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+      "link": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+      "summary": "Norway has ousted the chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, in an unprecedented move.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-03T12:09:32Z"
+    },
+    {
+      "id": "n_9c5b7cb2",
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+      "source": "CNBC Markets",
+      "feed": "CNBC Markets",
+      "published_at": "2026-12-03T02:44:30Z"
+    },
+    {
+      "id": "n_66c83808",
+      "title": "How Warren Buffett’s stock-selection strategy can live forever",
+      "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+      "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T20:36:00Z"
+    },
+    {
+      "id": "n_f8e573b6",
+      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
+      "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+      "summary": "Tech giants are sounding the alarm on cybersecurity. Here’s what consumers should do — and not do.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T20:32:00Z"
+    },
+    {
+      "id": "n_54647cfe",
+      "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
+      "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+      "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T19:57:00Z"
+    },
+    {
+      "id": "n_b9363b3d",
+      "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T19:57:00Z"
+    },
+    {
+      "id": "n_b28a1dd9",
+      "title": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+      "link": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
+      "summary": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T19:44:00Z"
+    },
+    {
+      "id": "n_3ca2589e",
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T19:30:00Z"
+    },
+    {
+      "id": "n_f3cebf9b",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T19:30:00Z"
+    },
+    {
+      "id": "n_ba435ed7",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T19:15:00Z"
+    },
+    {
+      "id": "n_73a7ce61",
+      "title": "How to invest your retirement account like Warren Buffett",
+      "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+      "summary": "These three principles don’t have much to do with stock picking or market timing.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T18:54:00Z"
+    },
+    {
+      "id": "n_00880023",
+      "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+      "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+      "summary": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-03T18:01:00Z"
+    },
+    {
+      "id": "n_7840108a",
+      "title": "MP Materials Insiders Just Spent Millions Buying the Dip. Peter Lynch Knew What That Means.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMDJaZjhxRmdwZzBnTnlEcDNqejJIaVlIbnFVTkxqWFppV1BoOWJDQnlrYlZ3cWNFYzUzekdsVV95REROQmdIajd2UkFmMWFMYUFBNG8wZ0JMcGZnaDBYWVZWaFJpenVKUzdwemxiTVR1MDl2YnJtV1BhQzhBVXhrcS1keXNBb2d5bGZBd3NCVXhNaGxuVVNWcTV1dFZ5Zw?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:41:01Z"
+    },
+    {
+      "id": "n_4c1b3c52",
+      "title": "Why Netskope Stock Is Rocketing Higher Today",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0pUUzJwaC1XZ2xHRi1lcFVodmEzOUxDbi02ZUxXTkR3a3U1TEJlYVdrRGdvR2tiajlwc3F4TGtfM1F2OVNIekZhSG9sMHJ2Ti1JS1BzM3hxMlVYb3Q2NjZsN3dHSkpOY19wMVpXOUh0WmlYX0RsTU1nb0lJUHFWM0FNSnNJcDlCck03MmhkUkltZWtnUWxkY05CbnhRcHFGbHc?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:39:15Z"
+    },
+    {
+      "id": "n_3ca59cde",
+      "title": "The Fed Meets Dec. 8-9. Here's the 1 Thing Long-Term Investors Should Ignore.",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcnJ6Y3dPMWtmVnQ3dW1lZ0plSG9UVUNKOEprMnBEWURKdWZXUzJtX2RmeURwRHcxUzk0N3Axa2hvN1RJUDU0enZTWk5GUmdPRWhDNWZuQlRKYmlkVjJ5TUt4a0hBUW1MZlpVUlVuZURkeThVbERiTnJPblUyYVNRSTBPTWRoeVc5a1E?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:38:15Z"
+    },
+    {
+      "id": "n_dfae49d5",
+      "title": "Sony Group Corporation Announces Status of Repurchase of Shares of Common Stock",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdjg0OTcwekg4dlRZODlyMXRSR1FXWXJ3a3BYbHNxWlptSkliU0s1Z0RoSXRlU3kzLWxDTlZzOFB3RVNXd0l5ajRoajVPbHhzaDczZHBWeEVpTUltOEM4ODFrbDdhVzdfRlNxZVJVRFprdUx1ZGNXbm1FNXJiLTBJUUlTM3VwZU9qQlhzMHdYUEtUXy0yaEpreVN6R01PTkh6SGtHaw?oc=5",
+      "summary": "",
+      "source": "Nasdaq",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:38:00Z"
+    },
+    {
+      "id": "n_718cdc04",
+      "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGYwU1JmeDRGNFBnUjg0UUpYaElzUjFmel9HTEN5N3UxNlZwaTdpZV9GT2NueFlXSG00NzZ4RVg2anpXU3lIMkl6aERXZXY3Sy1fM3B6MFUxX2Njb2Q4aWh4TTl3eV9tYzZpS29SQ2dWZnBfOFhiOHZyT0xqeVdISS0tSGlQeXk1Q0l2aHpHcVhpNXF5MGNFczVvNmZ2Sk5wam14Uy1qQzNoSWdzdGxVT2Z5cGlkWTFnREFoUXdtOUhrQzdVUzgxQzZQSEljQVEzejdQS2ZIaldiQzAtaEdNZ2h3SkZrZjRzM2FORmh0R2JkVWNoUktmRXBDQnBBYUZB?oc=5",
+      "summary": "",
+      "source": "The Globe and Mail",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:37:18Z"
+    },
+    {
+      "id": "n_3485d180",
+      "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWxiS00zV05JV1Zwcml1Q09vVEw0NXctR2ZESWVoOXpVbVpHYW85cU9udmdKaFVkUHF0bkFxX2xERGxKa0NTa2VqeC1aTUE3WGxUdFlHUHNBUGlEM3VPYjJwNFJuTk1hOGx6N2tSNUxHaG1XeFh1bmVjLVdfUmVESS1LUTRSWHJjWW1XRWdpVlFhYklRNHlwTFc4RzdqT3FWTzlZN1FDeGFSdGxGbjRvc25ISVBZVkpRVTVNY0Zn?oc=5",
+      "summary": "",
+      "source": "The Motley Fool",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:30:02Z"
+    },
+    {
+      "id": "n_86ba7adf",
+      "title": "Buffett death marks end of singular figure in US capitalism",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGFsaG5VQmc1cUd2VjBYb05naFRoQ19lR3U5R2NBczJablVKN2ZkakxFMDhCYjN1cFlobmU3X1lLSVRVZDZjYkFybkR3ZU95NHNBUnV5MGlnZTF3VTQ2UDV1TUxFVGJHSnhEUnVyRzFxbXB1aEVGSVFLbUZxWXZDODJ3?oc=5",
+      "summary": "",
+      "source": "AFP.com",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:28:34Z"
+    },
+    {
+      "id": "n_d33efc23",
+      "title": "West Fraser: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDVtMklVOHl5dFpQaElKQ2h2b01QdnY4a3hCa0dCQ0ROeVRqb2ROMEVmUHZaTHJnLUM4Q2Q0THNGcTkzdUVCNW0tLXBVZW01bGJfR0VUSGxweWtEa0JjX19mM0lwUW02UXVZZGtFcXRpRVBPZDc3eEUwa2dxekU3QklOMjlfV05yWGFEc19zVHVhRGlYT0JJ?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:25:07Z"
+    },
+    {
+      "id": "n_ed723b6b",
+      "title": "Macy's: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHBIenB1cFl3OVdhTUZ1MlNsUEJ0S2N2UjFCVXplZ0htN1hvWE45Vk5lNnFVSGpWTWJYZGJrTGl2M1FueDl0dUdzS3FpUmhBUThFZWhMUk9VVzc1NFpZYTlSVzhCVXZFU2x1V1JIUHMwMkN0VDhhTk5rdm5yTkJXN1h2V1RFMjRwbjVraWFWMzd3WWZZNXc?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:21:25Z"
+    },
+    {
+      "id": "n_a7fed97c",
+      "title": "Netskope stock soars to new record on AI cybersecurity fears, solid earnings",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSXRXZGZqWXhRM0hjSnpPeWQ0S25NTzk2X1ZFbTEzbjVHNDljWUl6bzAwUkF0MnJuMmZlQzFvbXRvWHJHaE9SZ0JmN1kwRUh4dHVjY05KM0J1Ym9DMnZEaDdPRmxZYkJPNVhmYjVpazBtejhCTUtTMWdKanpJWmFISGdxWThMRERoYjc3QVlyUkltbEtkU1Bsbnk1ZUNRSjJaLWxGRko0WVBiaW5MM2xMQVcwYnlfaFhQT01jX1ZfcVBoWmk3QmxoX0JhemtMTkdy?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:19:15Z"
+    },
+    {
+      "id": "n_753d94b9",
+      "title": "Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHBTOC1sYlR0OEs4WUlGSnBuZXp4MEpBNWpYNWZaZHVHSDlteDR4VVpteHpWNEtldjdhN2F1VEJpQjNfVndXaW12ajh1ODJZYkxZQmlZek5PVWFfTkdYak9FUXROR2tLMmdMUlJ5anZyWVJtWlpDNmFwbE8tMENJd2ZXTXNac01taVBrY1hiZ1FSck5rTTVNcw?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:16:37Z"
+    },
+    {
+      "id": "n_cce6ec7a",
+      "title": "Investment AB Latour (OM:LATO B) Stock Looks Overvalued On Earnings",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQnE2VWlkc1FpR1p5SHlqd3M1MFJJMlZLQm9jeHQ2ZkNQdHlIT2RabUZxdGFYMkdyZHdyTXFfWndTUXZsYkJnZ0R2M2NNdzdUbWlqM2ZkU2tQRmJpSjgtMUxnZVp0R2N2TXBaanFLZWVJV2ExdjhDd2FPNVpiaVowT1hCYnZRR25hS202bTVoRkVNbTRiZXdiaA?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:15:48Z"
+    },
+    {
+      "id": "n_024158e2",
+      "title": "RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEQya3FyUU81Z2pxLVUzWlZtb3laVjJDXzdCYktxLXl5UGJpSEJJaWhjUEwxZ0N6dXUwM3ZLM2ZfNFVYZTdnTUN4OVl2dGt5ZXV3Z21nSzltTWxkYVpJYmh6ZDdhbnNMMHk1YjNJcnR6cTU4U3NWUHR3M3NKZ1k2dlV4V3FXbzFHZ2RkMDlxYVpFVVNES2JSRU5n?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:14:03Z"
+    },
+    {
+      "id": "n_faf6d9d5",
+      "title": "Rio Tinto (LSE:RIO) Stock Looks Stretched Against Its Cash Flow Outlook",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUItRTdreTFsdjBqSXFyT2piX250TkZSOTlTY3U4ck1BQVFBMlBTVGhlQ0ZNdVBXT0dZY29kajBlRjJhYnAwNFBKOXFXVUtlQjJkOUNpMERvZ20yNlNtcTJoalFkOXhLdXJVQ09qNUVJNmZ2RUxxOUx3ODdFblBlSVVZakpGVXR3OTZVYS0tNGNWZw?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:12:18Z"
+    },
+    {
+      "id": "n_0b464cdb",
+      "title": "Tesla and SpaceX could merge by Christmas: Report",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNMVzE1TkppcFF0T05DVE05R2VTRnFzY2Y5cXYzNkZ6QkdOWUs1cmtuUVV3MmdnTTBIb2NYNTNZaGhyeW5YTGZqQzNaanR1SDBDb3NWSGJiZmlhdjVuLUh3SXJfclNrSE94YWczd1ViQ2pQblZVR3dlaXdqV3VRUXFHNGRBN2dDUGN1UjJCLTZOVGZEak11YnhXVzNzMllRYXZVTkIxQ2h0QS1Y?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:08:17Z"
+    },
+    {
+      "id": "n_0e98b135",
+      "title": "Cybersecurity Stocks Surge After NSA Issues AI Encryption Warning",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSDc2MkJaaTE2RlhpdWhjdW9jaHg1MFcydkVLUnByZU1mX1lxWXU0YUtHYndVLTItbzJlb09TSi03TlExOW9adnlyampBOGVaX3ktWVNFSDlIbEQ2anZOTzJkLVozM29fd1lYYXlEU1dXUHFHSTVvbnlWNWhJTEx0Zk5uUmNnczVTYUpIWGEyYkRDbE5md1BncEdIVQ?oc=5",
+      "summary": "",
+      "source": "MarketWise",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T20:00:00Z"
+    },
+    {
+      "id": "n_792d7bd5",
+      "title": "Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback?",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeHhFU18yWk1QZEp5c0R6eXRJV3lOWUhQQlFOQ2pRUF9QRHJCTmtuelV1amJSYmU1THByMm5pdEFFZnlHNVRxc2g1aVJSMXJJQUFRWFZqb3l6TEZrY3Y5UlZQUGVBVGRiNW13UDBRZzdxQXNyc2dzWERVUUtzLTBSNkxoeEZJTVRNcF9CVFRCZURsemRkZGdOTHJQSkhHSjg?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:42:02Z"
+    },
+    {
+      "id": "n_314cee2a",
+      "title": "Got $4,200? This Dividend Stock Could Pay for Your Amazon Prime Membership Each Year.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUFdVYTVIWGkwUUZZY2ZDa2FjV2JfN25kV1JOb0hrTHU2R1MxYzhHeUczdmVVcDF3TThQbUpyS09Gb19ma2pLZURsVmdlX1lMOU1UaHp3ZzdLdHZNZkxhQzNZanJYaUdJLUJ6RF82WmtZMWNjeDdnR0dEQ09kVkN0anI5eWJkVEFSVDUxRy01LTExa1U?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:36:02Z"
+    },
+    {
+      "id": "n_5d19f080",
+      "title": "Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmJJUWVJSWZ3R05UTldWb0s1ZDNfUTNZMHFJMVpVZWxyQWJHWXd6bnRPSGxKbHhXSlhSeElfMHUwZVVCMVdnWjJYQ0FPbkd6NzRGZVFWSEFMaG1KZW9QMERHUGIxVHRHUTBpY1Q1d0dlSTJtdThzTWpTcFNOWkFPVDlRQ3NMd1VoTDM4RFFsbWRIU0VVUmI3ZnNXaVA4R0F0bUxVYmN3?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:33:25Z"
+    },
+    {
+      "id": "n_ba807e62",
+      "title": "Wall Street mixed after senators grill Nvidia CEO",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+      "summary": "",
+      "source": "Reuters",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:30:09Z"
+    },
+    {
+      "id": "n_6eb41d20",
+      "title": "Do Retirees Have Too Much Money in the Stock Market?",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1RYVVNYUUxpSEQ0dnFpR19FZThvYkV6UWoyTW5DWThRZUNtSWxTMVh0c2lzdGVmVGttOXRXc2NDdmN0MXZNU2x1UGJvNXJLZzRGWGlIc2pFMUJCVzVtZHdKT2V5dzFweF95Q19rNktzV0FsdWM0bXo3QU01c2lrbUtaSW1fM0tRM2c3b2wxclBSbHJwODNjVA?oc=5",
+      "summary": "",
+      "source": "A Wealth of Common Sense",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:28:12Z"
+    },
+    {
+      "id": "n_2e510d0c",
+      "title": "IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONEx0ZTVSUFpuMHhPNDJuRWZBOVVLMXdnQ0dfRldnTDlCVWJZMFo5alVVMnQ3eVV0Z3RMZ19Lc2R2STJjUXBPazJCNWg2SzRUdm1YdEdfOE1lUGQ1RWU0aTJjUWVHdnBRMm4xUFhXLUFGREJlRFJOZjBnLV9nc0JWOWk1QlRLcGxJNXlhUWZVeFNBUQ?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:25:55Z"
+    },
+    {
+      "id": "n_1db8beca",
+      "title": "1 Glaring Reason to Own SpaceX Stock in 2027",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczdELTVqY1VtRjVPaFJwRVhmRmtXS3NTZmdDUEJDREU4bXFSTmg0aVItV2dQdW1lNnBaY0ZtWm92Rkxsc0RQano4VVVpOGZFYU5xTzd1anFJaGx6aXBBUjNXanlseTYxMm8wTkRPdWt3VVYyX2JPQjdfVXZ5WFhqZ0JCYXFfMXhjaHFBaEF1dTdsc3dOcjFJ?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:25:02Z"
+    },
+    {
+      "id": "n_f787f206",
+      "title": "Dan Ives Remains Cautious On VFS Stock, Says VinFast Adding EV Capacity Before Proving Economics",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTdIcHl6amNhUW1McEdSY191MjJEQUJmb1JUZWdyY3Z5SlRfNXhGa3NjbDZPMGluNWp4LUdwWGxBekNzTDJzSVoxa3Zlc3dIa05SSWhFZ3BFSmJWbGtrelBJdF80YlVmYmlUcTl4cjZkUmMtY3NJWXFUY1poWlRzWUtyamF6OFA2dHpyRTU3bkpWUlVBRzRmenp3?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:19:05Z"
+    },
+    {
+      "id": "n_da01e97a",
+      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkM3SFktelJqSlJzNFlJU240eVFvdU1pTUprRmczbUhQMmVHYVNwSW5td053X2lYNnhITE5QSUE0a0x1TmduVi1xeElWVG13TzhxaXdIN1MwdlRZa3IxRTdPVWZMbG9LREJUTUR5elRjZ0R5blo1ZUJ1TnNxVXJibS1zczNfVVJxUFNxQ2NUSFA1dXNFVjc1MU9uRFc0Sk0?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:12:44Z"
+    },
+    {
+      "id": "n_de5b9ad3",
+      "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZYVWNhR1VrUGJpNFpMSVJaWkFaR0RfTkctRHR3TnczclVnNXE2UzRpb01ZZ2JSQUFOUXFCUmMtSk4wdnhranV2d0VldFFJU08wU0J3R1BMaS1mN2dkS1N2TEl4S012UlFOUnJzWFBOYXp1WGNHc1oyR1VrUGVuRndQYzUxX3YtSTBmNTlIS1UxVDJL?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:08:25Z"
+    },
+    {
+      "id": "n_cbae58ec",
+      "title": "Fortune Brands (FBIN) Stock Looks Fully Priced Following Its 41% Slide",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdldvUDJKN1M4cVRvTTl6SVZTTGVuOUFNT3F4ZUd2S3NDd2x1Nl9xaXhfZVMxemhOUlpnQngxSHhRR0pNazctemwwMDFYbjN2eWp4czl6NkdUUm92SHhieUFzWXlLaldqNlFyU1F2UWJNcVV0bHBfTGFXdnc5VTQ3MUtwdmFQbmRPVE82NVF6M1dEeEpqSW5TZTkzdUg?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:06:50Z"
+    },
+    {
+      "id": "n_b4c371e6",
+      "title": "Blackstone (BX) Stock Looks Fully Priced After Recent Deal Activity",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1Jsal9sdFpZZGRqNmppT0NoZUxCdm1VTHIxMWtnWW9nTUZxX0Z0SFpSZDBxVU5tZmpRWGdsTzhBWlg2bGttT09JcVBHdW5oM1lESWFEWjI2RUN4Rlk4MlVaMlAwS1I4UjNobEMzcWV4S05CV2FseWg2Z1RoTzBva0l5NU9qX0hoZGpXVWFuVkI0U2FYRzJra0g2NjA?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:06:43Z"
+    },
+    {
+      "id": "n_99a0adc1",
+      "title": "Anthropic stock surges over $500 billion to a record high, and its average investor is finally profitable",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmdqeFRlZ0NGZnE5ZHhUQTdpbm9xbTdMakt3SmlTdER3Z3dQeDhmREVnNF9ZazctZ3FOdjcwZURhRkZ1aGNKWG0zWFlQUnRsZU1TNzhjTEtvS2FqNHMtU0N0c0hobHRRaEZpeF81NW15UGQ4ZWRLTGJRTl9KbUFrZkM5LWMtSFFaQ3h4bm10cnBrc2VXZzBycG1FbllmMFZkd21KYy1ybkFkZ3lzcmFvcFFROVhGT1Y0M21JWXBTZ1lYTGoxWHJmN21ZQ2hhekpUSEVUekZVLWRaSEQzRkZrYVJtZjl4Zk93bE5yZHp3bXlGZw?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:03:52Z"
+    },
+    {
+      "id": "n_dde14e7c",
+      "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tc0F5SGhseGdpTFdDbTA4bk1zWE5zcjc1QV9sckNxUnVoT2pLOW1XSEsxck96c0k3OURNY1RNZ0RmM1J5VGRfMlh3X0J0OXpmSDkzZFRreEFjMWRnU2g0bzVOWlVRUUJKZmY4MFZ1NzNsZ013?oc=5",
+      "summary": "",
+      "source": "WSJ",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T19:00:00Z"
+    },
+    {
+      "id": "n_b0567d98",
+      "title": "Warren Buffett, the king of value investing, died the year value beat growth by the most since 2000",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3Z1aFozalFLOC1haXgtanNucng3SDlGWGI1QUxaLVBCV0Y5aHhmYWdFZ2tGLWM3X3VsdG9tU3g0QkpkeFNlMzY3bWtNT0lOWVlnU3lWT0hITmFTQWhSRjdNaW9Gb09Wc0VaLXpocndSVEZpa0tPazBJVG5FYnRkSjZEQkRjV00wY291U19PVGNkSlVMTWRnV1FaLU43RlNwVW90OHBBdmFtVjV0Z3l0UzlOc2RhbWQ5WVM4elpmaFR1Qjg?oc=5",
+      "summary": "",
+      "source": "Fortune",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:56:00Z"
+    },
+    {
+      "id": "n_2d320400",
+      "title": "Is Altria a No-Brainer Dividend Stock Buy Right Now?",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcl9ZT253RzN2YlF2OGNYQXVJMWQ2NmFxWlpyVW5Lekpvd0xXd1YwcmdqZWk1UG1VN3Nya3Z1M08xOWtUd3JJbWx5Q09KdzR5OE95Y2lmZDdtVFVuODZsYXVHUlJyMzNXZWhudU93N01EWEhRSXMtbVdyeHpoSk9RemI2UUw?oc=5",
+      "summary": "",
+      "source": "Nasdaq",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:37:00Z"
+    },
+    {
+      "id": "n_7a43bcae",
+      "title": "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXd2YjVZYTNKNzBrNXdWNzFUU3lnRlAwa2FTWkM4MXpXYTc4cEJFM1B4bi12M29laWRydUpXSnVKV1lhZ20xdUdEaFpKWldJYnZNSUNpNTFIOTlMMS1WMEtEYU0tT2RxTEFKUVlKejhCLXpGSmRickxEQ3Q5elk3YXZrRXhseDFsYUFnWHhBZjNGWVBoOXJHWTlkbEJWYVAxQWc?oc=5",
+      "summary": "",
+      "source": "Beinsure",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:35:11Z"
+    },
+    {
+      "id": "n_4c605924",
+      "title": "Why Anthropic Stock Is Soaring Again",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk9VdUdsRHJpT29IVzBoTGhQUlYxQndadG13b2lmUmU1VFM3V2RFRi16ZnFWM0lfZEN1UkE3bzRULWl3d2x5WVo3NEptZXlZZ2w3aFp6a0VValVvX2ozYUNkczJSWTNYeUc4SGZHNVZHTzgxTUZ4QTA0QkFZU19uV3VRR2diZVZIQ3dWWTd1akVBbHZqWlJyM29HY3MxNXM?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:35:02Z"
+    },
+    {
+      "id": "n_ba660122",
+      "title": "Prediction: Anthropic Stock Will Be Worth This Much by Year-End 2027",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2xjTGxQYjB2ZERpdGJrRkNTS2NMZldmYWVOUnBYS0x3ZzJJZGpCaUhlZ0pzNHlSdTZRNEM0ajJnWW1UbWJmeDlIWEl5cVBBMUlrTTJQYktiWWc3R0pZRG1sbnh2T2h0MXl5Q1hSdlBjSC1OX3YyQ0pnQ2gxNDhFUWg0Y295ZC1kaTdQWnZEcnZjXzZjTFhGbUlqVVhsZ2gtUnlsZg?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:35:02Z"
+    },
+    {
+      "id": "n_a8f60cfa",
+      "title": "Ghana overtakes Nigeria in stock market rankings as Africa’s richest man’s refinery sheds $9.4 billion in value within two days of its debut",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelgyT0s3M1ZiVFBtR0NpVEYwVFBIaEhFRmVVdEQxSzBOd3hXWWFfSGU0VVpXelVaZ2Z0UGViNW4xeVFoc09nY29jOV9hVUNqWlA2d2lDVzhoNXJSNF9tY0hSX1JzU2tOM09YY0NSZG55Ym14UEU2bEZJb0JaS2ZnVHBDZGloZElweV9YOGluSkVnTjVYSlp1UDZrOVlnSk5aRkloTVFFWVIxc1BIZUV2R05zb3R2Rndpc2dqVGs3Yl8zMDFfMFdVN2FnMTdkQVBiRWFSMA?oc=5",
+      "summary": "",
+      "source": "Business Insider Africa",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:32:03Z"
+    },
+    {
+      "id": "n_c5db6d56",
+      "title": "Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036?",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeU9GN1Vvb05ZVzEzS2hGRjJ2OEM1ZnBBbU5aVGh4NEJXM0dPTmdqeENsUGg1c1RpR010My1LVVlGQkhlcVdILUQ3dU5IRmVjZFNKX0pZUC00a1VMSUNpbExCQk55MmxSc2hiQkM2ZDF6aXZ3OVdJb3pzVEpxRnRIS1FmZlVLZnhWOWVmU0tSY200OTR3RkE?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:24:02Z"
+    },
+    {
+      "id": "n_34cbb40d",
+      "title": "Why Victoria's Secret Stock Crashed Today",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWJIR3VMckQyd01aNzRDSFphVFhkb0VoOXF1OG05VGRmWHJSZU1WYy1yNml4QjRvQm1HNU5OWHhSMUZwV25iQ3NwNk5IQ0pJeEhmMVJtWFFjNmNTSXRyWi1kTXVuTjhpeVN2cFhEQWltN01VVERGdXBtd05NRXcwVjdxVjRTczZETmFkZ0NpcUpJUFJ2TWs4Q1RpU3ZlRlph?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:15:35Z"
+    },
+    {
+      "id": "n_726920c1",
+      "title": "I'm Not Worried About a Bear Market in 2027. Here's Why.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY3E2NDdmLUFULVRMQS1RRkJBWUJFS3Vqd09pOWQwVmpPMDI1TW8tNVRZUTBZb3NMWnFsV19vVHZURWwxWHVlSHltS3ViX1hKWWxkcVNKTnJmUUFfbDJGU0FPSE83QjhRVHM2cWlFUFBfUmdZOXQwV01qOEhuZ19UUE9ZVm5aOUU5T2FkQmptTTlRWGRxa1E?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:05:02Z"
+    },
+    {
+      "id": "n_7b20ce9c",
+      "title": "Warren Buffett's net worth was $157 billion —here's where his fortune goes now",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTjNsdHMyWUpZcG5oSTVSX09VSGpSRjRTWWhzWm9FRVB1N1pjSFQ1bXBncmFkZUNOUmljbXkxV1dpczZ5ZVhndDE3djk1dDh0bF91OTB1LWFDWUE1dkpFYWlfNk9jOHdOTWxPNjlqRzI3UzhPQy1kRHZtSW84TFhDSUVkQjF6bm50V2tEMmZsQW1jcTRWTWNEWncwRHhpZm02LVdWNDNvTUZLUjVwMzFlcG1CZ0djRjZGX2FJbkY3QVBkMnh5c1Z5bEFGQQ?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T18:01:08Z"
+    },
+    {
+      "id": "n_987ceb90",
+      "title": "Stock Market Today: Anthropic Hits Record High as Cyber Stocks Soar, Bitcoin Slides",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd1EzaldfcTZtRTJ6b2ZyV3ZfUldTaEpPTVNKSkl4Z2R2TjVnZzdLaEhpUWw2X0FfX1FrR2FlQ0RLdkY3c0NIWGZNcUxMS29vdEMzUlFmTnNway1VREhYR2pfQmpVVENORUVyRm1hbFVaSzdERW5ENXcxd1JSN244Nm1lekdzWkxQUDNzNnVha3pTazhaYnBTekFCaVFnRjdxS0p2SWRIZlA1UzRxRXR5bW05WUx0NFBidWpVam42SVVMc2tHQkZtOThmRzBrZw?oc=5",
+      "summary": "",
+      "source": "Benzinga",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:58:09Z"
+    },
+    {
+      "id": "n_5fa7f347",
+      "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0NwZGdvMy1PR1BKa215QVBOeTZOUXg1emlXeEEzem9lYWExRVU0dDRiREp6T3NmbmlCLUdUbEY5dXh4OWJKNENqdVlxcWlCdlEwYkdlZzlLQUs3cThCVW9BQ19MVzkzSXQ1Y1poMmoxV3otQU0xVG9pVU1Db3BRak5JSEdYR1RicVFza3ItcFVwWGxqRWhBQkNUejhQM19LS2UtRUJZWnJGeVd1ZEN3VDZFdnVuUQ?oc=5",
+      "summary": "",
+      "source": "MarketWatch",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:55:00Z"
+    },
+    {
+      "id": "n_d4bacb0e",
+      "title": "Yorkville Ives Initiates Coverage Of RKLB Stock – Highlights Market’s Recognition Of Generational Shift In US Military, Space Technology",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDFURXU1MEY5eFRtWVJrOFI4NHcwVzNBMHg3Y3BmazFJMjlQQllURWJkdlFmWVc5TVF3cFA0c2hqNVFIMzNTbkpXWkJ4ck5iaFZFSlJGdWlXTEVSX01acV9Mci1UOG1wVUhtd2ZhVHh4Rlh0aktQR0k0NjQ0UmRNdXZWZTNKN2FLZ0pOQi1oVklJN1FTMGliYVN5QUVkaU1BTWJqLTRR?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:47:20Z"
+    },
+    {
+      "id": "n_6179cb00",
+      "title": "An Offer CEOs Can’t Refuse? Texas Stock Exchange Hopes It Has One",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN09YNWFyd3gzSGtSdW9aNXZMM05XMVliS1FSZXpndjFpMGpMdG5uWHRPMUVpV0pmZ1dzbUVwV3VrQkxpbGdBMERvLXdDQ3QwY2NFdnZYSHdxc2U1ekY2REtxQmdvaVRTSVdLYmxaMGRQSkJ1dnVwcWdfdFNBVzdKbFJtTHBwcVdNTk9GU2ozengwNEhWT0kyelVveDdZNTZFTXo3S0ZBUGktU1FQNVhUYWhxWjFhZDZPd2FnRFNsLUFNdw?oc=5",
+      "summary": "",
+      "source": "Bloomberg.com",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:42:06Z"
+    },
+    {
+      "id": "n_0acdb1f3",
+      "title": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDJJdlh5V21najRTOFRySVRrVFZsa25aMkhyWExPSDRCNi1aRjJpb0xMU0hVZDhsV2JKYXhNWGlkRWZKYk1pQmswTmUyMGlsQzY3am9FMlNHYmJKd2N0emJxS1A3S2dXNk5oTDJVNGtCenhEcGpEM0NpZVVjbWcwMllKQVdXcXZqcm9iem5UM1dOUFBLdGQxS05GSUV1akVrVWhodUJwNVZqOFdwb3Vydnd1U0tqbWpjWG9Zbw?oc=5",
+      "summary": "",
+      "source": "Nasdaq",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:42:00Z"
+    },
+    {
+      "id": "n_ef6a308c",
+      "title": "Why Is the US Stock Market Falling Today? Dow Drops 420 Points as Salesforce and Nvidia Slide",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xU3BrQVpRZWV1WHI0RVNRejFJMF9YekhoRnVEUE9HRzNRNW9ORHhCNFdqM1hhaWFPOXpOWkZuR0UyS1BiMjZCbGRhMFBjQVlJSlpnUnRGelZNM015N09TUUs4TjB4LTFNM2hJV3N3MEVGVjhCSW9SNWlsZ21sUQ?oc=5",
+      "summary": "",
+      "source": "Stocks Down Under",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:38:34Z"
+    },
+    {
+      "id": "n_86177d32",
+      "title": "FTSE 100 ends flat at record high as industrial gains offset banks, energy drag",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanVWekt2Ml8ySUZ1NEhTZWVBcXlFdHloVlU0NnJBVkpSRzVIY242NUhxa05QQXF5R3BDZGh6aHdoRUxmX0JvQXplQ2lBZlNhaEhUWXdBc18xLXNmVEVFLU5sV3RYUmF4RTdEc20yLXdnZlA0QW5iOFBocFJwbDNUcU5TR3owempWVlROMGl5eXJqWmlKZEl3TnNEYmw1RFFiUDA0aFA2RmwtdE9yTmNOXzJFakE1dDQ?oc=5",
+      "summary": "",
+      "source": "Reuters",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:35:29Z"
+    },
+    {
+      "id": "n_d85b394c",
+      "title": "Warren Buffett’s Best Advice: Don’t Try to Be Warren Buffett",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nSlYxOWtEX1hFZ3ZGNG9oeVBXeUJQMFdZd240eE9XakdiNW93TXFnUEotRzk1R29aaHVVQU5veWVjNUJid3FIQno3RHhJZkh3UU5pWGhMZ29QMkdmNXJmRzhVa3UwQ0YwemxrSzZFQzZXbERNQjg1ZlJqdk9idw?oc=5",
+      "summary": "",
+      "source": "Slate",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:26:00Z"
+    },
+    {
+      "id": "n_0121e00f",
+      "title": "Market Sell-Off: 1 Reason to Buy Arista Networks Stock",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWx0Z055NFczRlViQmVLRHJkSm5RdXJBemtOUlJjZkh4ekh5a1VlTGY5bTdkejRsb3VfV1M4U0xsRWZNa0g3MWgwZHRkLWNhN2R5SWdVUmdkaWh2SE5QQ1BfbVpONTFRMG5rQTJGSnQwWU5FMk5RdUZqYkJlTDliNk1uUFdpMU5JRmV5MEFmRDRmeDg?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:05:32Z"
+    },
+    {
+      "id": "n_5627cf75",
+      "title": "SEC Enables Naked Short Selling to Facilitate 24/7 Stock Trading",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnJ0Rk5HZG9MZVZ3dmFhTmlyQV9MNDNjUENORHhjVzZVMEo5NWR2VG1QUHdUN1ZXNW1CSnpKRDM3SnRscmx4TTByUVJDcnM1VXVuZDNxbmhfZU5GeUtpS2dfVFB3VDNRMU9RaWcyd1JpNUhhN0dfVkgyeUtwSjJ4WlhvemQzdjdVZUd0R0ZuUE5oQUdlRUdGeERlaGVFNy1kU3c?oc=5",
+      "summary": "",
+      "source": "Better Markets",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:04:37Z"
+    },
+    {
+      "id": "n_36c82aa4",
+      "title": "The SEC is So Desperate to Have Stock Exchanges Mirror 24/7 Crypto Exchanges That It is Enabling Naked Short Selling",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRm1HemR2anlTdnZ4cGI5TUZIOUVtdURYQkJ3SHNtOXQ5anpUM1JmdVhIa2N1b1puYU4xMzl1YVRCS2dEUEVoai1VN2FJRkwtQU1MdmNIR2ZpdmNYNzJwdjJsUDFJX0RsV3pSMldYY1dqVFpmM2c0N2phbWo4SEN0YmY4WFhzaEVzM2dYM0hTVUJGTUtFZ2ZacXNVa2QwRldsZ0lrSlVURkd0NVNwRV9ua3VVeU9DY01UVzRIZVU5cHRQM29ZajBVUFZINzdzZFJlaVlSRDhpa2NnR3FJTTYtT3phdzlkN0U?oc=5",
+      "summary": "",
+      "source": "Better Markets",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:04:37Z"
+    },
+    {
+      "id": "n_7082f8bf",
+      "title": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5",
+      "summary": "",
+      "source": "Beinsure",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T17:00:10Z"
+    },
+    {
+      "id": "n_f937e373",
+      "title": "C3.ai stock plummets after AI software maker pulls revenue guidance",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdE1ZR3JqR2dqNDUwZVBPai1zNm5tR1hMVFJBUFA4VHhiREpYbVFDQ1JkRERiRnV3V2dKU2NkREhyV1JNMU03bE95WmpxYjhGU1ZrcE90bE4zWFo5ZzJxb19MS1lrTF9DUGhsQ2J6SGlEenFnb2FndEpsM1JGYXY3d2tkSU9pUlZwbmVMOVBHLWFrYWpwVGdZd1VkMjhkdGRkc21iT1JPTVpBMnlhaG9aTl9QR0NKUzluZlEyRks4VmU2V2xhNDVNaThn?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T16:56:06Z"
+    },
+    {
+      "id": "n_eedec9a3",
+      "title": "S&P 500 stock market today: Wall Street sees $100 bn in systematic selling",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajJfc0o3ejFtN0RpUHlSSE1Fc0FpYldxQi1oQm9YWFIwY1oxdHlod0pKbWQycmN6TS1oQ0RnOFB6YnRtRWd4MHB2dmd6aFdsTWxZSmRHeFRFYUJfRlluT29xbzNyZ3Nqbnp0UHNWMTZpNnUzVlUwaURHNzBBZDJ1UmhHcFE1M2wtUTRpOXZuQ3MzZzV6RnZyYzc2S2U?oc=5",
+      "summary": "",
+      "source": "Beinsure",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T16:45:25Z"
+    },
+    {
+      "id": "n_7d5c5ad2",
+      "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtRdGxpbkVEc250THVCMnk1QTlKXzVuQ04yd3U1ZTc0MmExd2NXR0ZlNDNoenlxdTk3dHdOeWx2YTJJc1RvWll0Wm8tVmp0V3NvU09PRmVZWXNDRjExbDdMN0VRWW9KWnoxY2ZiUDhHcEh2R3RBdF9nYi1tWWcxaEd1Zmk0MllSVVlxaTFzOEw3SDJaeVVn?oc=5",
+      "summary": "",
+      "source": "Beinsure",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T16:20:10Z"
+    },
+    {
+      "id": "n_838ccc54",
+      "title": "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IVW4wUnl0eDVuZnMwSDF4ZU5rX3IweGdySF95SjViTEZnTFAtaTc3NkZHeUhSVDZTUk1saTV0WDJlUW9waC1LMHlmV1E4R29tRVlXbE1YcUFpd05UTWN5OFY1MVNPUDJMMFFiYlVaZTFkZ1daZDlkb1N3?oc=5",
+      "summary": "",
+      "source": "Barron's",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T16:15:00Z"
+    },
+    {
+      "id": "n_e5ec39d1",
+      "title": "Jim Cramer Just Weighed In on Warren Buffett’s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM204S2o5UmtnSk03V2hpaUZOLWc0UG01eWRvN0p4NVFhSVBNbUtfeWNCcGg4RkNKcEpGVWZzb3pocFhGXzVHOWp6OENOeVpHV2FMVUJiUGJMWWk0NnhienBHZ0F6d3R1bDFfejRmMVdoZGkzQmpWeEhDTllCR00zRHdWTHVzTEp6bGVoX1ZqTmkwWHBUVmtFSUltRQ?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T16:09:20Z"
+    },
+    {
+      "id": "n_4d50036b",
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1F6aENWdmhMdDBPbUZRMlBXbWtWbXp3YVBtRkJCYV9mT1VvT3FPbjZvTUhYY0lidzdHYXYxWm1UQVAwaUJzbWJfVno4UnFrbnZTLWpQaUVnd21VTFA2X1BIak94WmNJcEQ0c1NqbGFxU3dQNlNSOWtHNEJKMW5WTVVuZVp2RkJwT0U5Nm5zNlppZG90enR3aXczMnQxX2psSG1udDVBTDFYSmR1NFg4WHpB?oc=5",
+      "summary": "",
+      "source": "24/7 Wall St.",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T15:49:00Z"
+    },
+    {
+      "id": "n_c4bb456e",
+      "title": "A Wall Street bull says the collapse in the stock market’s fear gauge points to a major rally ahead",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVJzZVVOSWl5Z2tjOWFHM1hSdXJGUFhZNURJRjMtcnhSaTgydkFfZC1ua1dqd20tOVJGblhQWWkxTmdRaURkMi0zYm9yRl9PcHhOQ0ZWLW5yYm9nS1l6Vlc0V3Y1UENlR0tkLUdyZUJvTkFPN3lOcjlXdHBtWE5ZaFg3V0hDX0RBUnVRQlBGZUVjdDN4?oc=5",
+      "summary": "",
+      "source": "Business Insider",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T15:40:00Z"
+    },
+    {
+      "id": "n_9c69bc29",
+      "title": "Bitcoin is crashing, cybersecurity stocks are soaring, Jensen Huang is under fire — and Wall Street is getting spooked by a chilling warning",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUjhOMkJtX1dXQkFTVEd4LWhLN0FiaWJLU01NNUtxLWc1VloyRlJjcHBnQ0VwSE1MZjJLcnIzRmdzSExCVGpwSXpHWmUwUl9MbjdjaU5aNGx4TXN4aFRBWEJzWm95MUk4Mmg0alQ1Yk84LXBjQ2FuZk1Wa1ZXY2dBblVYaVpCUEFKVlBUb2lBR2NycXpiUmFYXzZiVTlPTTVERG1ieXUxUVdrMzJaemVpRmJpRDZmcFRxUXpPTXFtRW1CdnpnaEYxZ3N0RVliaDZ5UUs0dkdCZ3g1aDBPSlFUOHQwVnhJOHBBU1VZLW5RSlozUDFlZUVxMWhZN0l5VFI2WFJsZG1vblVmdDBiUmRpMzVHcTNpd0VjNTFRM203Yw?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T15:34:09Z"
+    },
+    {
+      "id": "n_8db3015a",
+      "title": "Democrats Retook Congress. History Says This Is What the Stock Market Does in 2027.",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQam1fa19rZnh5RjBQYy1UQ084TWx4c1dNak1keVJ0V01oSG5fTEt4YzFmMnFRZy1nS05VMUVJZ0NmaTAxaXBJa1lLZEpEQzJ3UlgwRzJ6RC1jZEc5X3hjenlnb1dNeE9pdHh6VThScllac29uOGp5eDcxQWw0LW5PZzFzN1hkREdSQmpwdEpMSXNsaHljTTVuMHFJaXNhSWRLdllha2JUWnoydVlNQXRYWmcyQ3NZYU5oRGhBcUxwbHRFUQ?oc=5",
+      "summary": "",
+      "source": "The Motley Fool",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T15:22:02Z"
+    },
+    {
+      "id": "n_19e21cc1",
+      "title": "The Stock Market Has a New AI Threat It Can’t Ignore",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONWpuNklNeWhyS3gtOXRjQXRmXzRaTXlaVFd3aU1WV0diTldxeG04NnNLbFJKU2kyOU90ZHBnQnM1LUFSR3NBM0FmaHBuYmh3WGkzRTBlVmctR2dvTTdOa3lORGZSQlJSOUJOLUI3ZVZqbTVVVTdyUnZiclFzVll6TA?oc=5",
+      "summary": "",
+      "source": "Barron's",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T15:22:00Z"
+    },
+    {
+      "id": "n_c073f8d7",
+      "title": "When the Stock Market Loses $1 Trillion, Where Does the Money Go? An Accounting Professor Explains",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWThyaGt1Uk56c0M4WS0yTjNYVklOVE9Db1c2SzZCdk9TSDRxTTJOSndweHVERU9fX09wbEktWE9JZjZ3SlRQb0RxTnJmaGdGSThFTnhGRlYwYlhLNGEzZ0s0SEJwU2N6bWFmaFdKS3pVekg2Wkt1TFRhalZkbmdCaDF0SXlmbGx2cTk3RGVqZ3h5V0NBakROT0d3?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T15:07:27Z"
+    },
+    {
+      "id": "n_d1688816",
+      "title": "A Stock Market Crash: The Quickest Route to Affordability",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVBVQlhYelpxM0dvNDlHVGVEZXRrLVdvQm9iZDZEdFN0Uk1VdkdBcVNSMXNudjV2ZElwc19JdWo0MkJXY2ZGMmpGNFNfWjRhRmI3SEFNTW85QURYblR0ZW45RVZVYTcwTEx1bFB4Wlc0NXluc1Q3ang4ZGlvSzVYM1QyOXpGRUZwYnZZY3RGa0M?oc=5",
+      "summary": "",
+      "source": "Center for Economic and Policy Research",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T15:02:47Z"
+    },
+    {
+      "id": "n_35b24680",
+      "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1o3S2FtTnAxblcxMXE5bFFmUHJrbVZuUHRBTFNHcXpCbUtuZ0JLeHlvc3l4di1GNnZhMUw0cE5NX0F2dXhFQ3lDeWhuRHRXd19TWWVTTEVoMlVYSTg0dUl5d01OdkJUZEMtdGlZZDV3U0pmLUlrZnk0WU94bmR6bXotNzRXQkZaZmExX2V5QjBJM25mb0tNdmNNcDlGMXpqRmFyS3hnaUN2N2F4cjUzRnZReWU?oc=5",
+      "summary": "",
+      "source": "24/7 Wall St.",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T15:01:00Z"
+    },
+    {
+      "id": "n_49efab49",
+      "title": "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaDFsaERyZDZzMW00cllzOGJjYWY2bm94ZTZna3ZVV3N5amxpQzJHQVNRLWNEUDNxX3NBNmtLODhTeDVUX1JNWUJBNFZpOHFZNzY1SUluVzFiSGZURjRGWnJrV3ZGUTMwV2JRQ09sdm5VNnNDazlrbjl3SmFBZTRKazJOVTRXcy13S1hUcVZVSEd0eXAwWmJkcG1KSTQyajNOS0QtX1hJdmk3NzBuZGU2ZlQ3amFsWUd5VXdZN1Izb0Jnd2pySnlDbXBWNkc1ZnducUE?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T14:47:45Z"
+    },
+    {
+      "id": "n_9319ad9a",
+      "title": "Nvidia stock falls ahead of Jensen Huang's testimony before Congress",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T14:35:42Z"
+    },
+    {
+      "id": "n_e838aa55",
+      "title": "Pistons' stock market has risers and fallers at the quarter mark of the season",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmtfYkxldGJBTVJ4YXM5U0YxZXRNNDRtbkhYSDI4OUh2T0pTSVRWVUgzTkZQUnpZWVZVX1VnaTlVbzlzWExQYUkyMGJ4WHp4eWtBaTc5Z2x6QzFwaDg2Q0k3Z1BTaTdidUEtOGN5UmY3cmxXbjhDdGw2WkpPNVNmOGpxY0FGbDZMdWVKX25DUFJjRUFNX0N0cQ?oc=5",
+      "summary": "",
+      "source": "PistonPowered",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T14:12:23Z"
+    },
+    {
+      "id": "n_d296632f",
+      "title": "Our top 10 things to watch in the stock market Thursday",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlUybWVKbmtaU09SVGlmY2M4LUpic05TZF80Mld3QVhYVUd4bDMwTjlla1RLanFhRHU2VEN0dWZrWGVkbkVSV254NE4xRk02a0FvdXQ0TGc5bG5Sc3NHanh2aWthNDY5Q2Zxa2puUHJlT2FIRzByQU9NcTJyLXdxWFN0bDlCcDNtdHNMTGlhYjc5ajBuRi1OMDMyVGpTZEd3YnRaRl9tS2xJZw?oc=5",
+      "summary": "",
+      "source": "CNBC",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T14:05:32Z"
+    },
+    {
+      "id": "n_49af9fd4",
+      "title": "Worried About a Stock Market Crash? Here Are 2 Safe Stocks to Buy Now.",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTi1aeG9zdmdfalF0Wl9WVlltMHZWekx3eGNMZXRYZGYyZlFoOU1mUlB0M0NSUDludFVmOUxhUW00UEdNRFNKMnVDZ2kyRi0tdEVGYnBEN1kweFRhRk42NlUwQTJyRmxTZUpHNmh5cEV2SXhYRE00OS1kWTgyeWU0cU0zZUo0US11RXhNX2tKTU5EYmhHaDh0U3BHNA?oc=5",
+      "summary": "",
+      "source": "Nasdaq",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T14:05:00Z"
+    },
+    {
+      "id": "n_c982f358",
+      "title": "Quantum Computing Stocks Rise Broadly in Pre-Market Trading; SEALSQ (LAES.US) Surges Over 35%",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3hqRDhMcm40MUVwRWVHVUFMWDFSQTUyZEhCVVRNdTlHZnp2QVJaYTF0LWwyN2c4YVYyblo1ZjZqQ09tZDV4T0RFdGhUTzhkY2tuaDFlY1FDY2lXUUlGRkxEUFZZZHI2cE5pUWJMNjZhQXJBd1VMcXd3aUtDNlE2Q1h0VlRYTWVvZVlncFBtd2ZmNkVJMFZncjN2dE5GdG5XelRWLWhwYTdrMV8yZ0Q0?oc=5",
+      "summary": "",
+      "source": "Moomoo",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T13:59:33Z"
+    },
+    {
+      "id": "n_2c401895",
+      "title": "The Stock Market Just Did Something for Only the 13th Time Since 1950. History Says It's Clear What Comes Next.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTdxWmozd1k2UUotWFBhaENIN0ZySkFMSnJNaU45MFFTRS0tYWhVelhQUXJHNVZCNnVraHpTZnpqaWNNZUVTbnJ3SmpLLVhBSTd5TDFJSFBod25GRVlFUnJyX3JCSDlVN1RkZ3dpUk95ZkJWWWZYWVBsTDI0OG9jaURjVlJOcmtUR25tOGlHUHMzdzhSZWZFZjNtZ1M?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T13:50:02Z"
+    },
+    {
+      "id": "n_461354f6",
+      "title": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ25tT3ZWdGstNTg0UFhsSHNtVWpXNzhHU2NuWVhmeXBEQWpzVDJaWmp5ZTVkR3lYdnFBOUNqRi16dzh3WUt2R2ZiZF9aZjM4X0drZ0YtQ3ByaDBEdU0zZ3JOejRWeTVyVE9qMDU3X2Nnem5qOHZhaHVjTVktRk9IWEV1SHFwRlM4bGg5QVVHZFF0b0pCc01sNUFNUQ?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T13:37:01Z"
+    },
+    {
+      "id": "n_49e74ad5",
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Ira",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQmliam1VclkzUTlFV05oa1l6YVJ4NE8tZk1mMkhhelNaY0had2lFRDRtVTNtcVpIb0p2OWhmTFRpc202S1Y0R0doRU0xWEhPRk1WQjlibzAtd3RkT0thdUxEQlR1TXhqYnl5bG1oTnMweW96SzZldjRCdVhRSFBOZEZwcFlyZEprY1g4a2pnRndJbEFoZThPbFg2NGk2XzdrYXFOcklXODd1REh1eTFMRm5FaEdRbXRDa09yTHgtSkVaZ185ZXRQSkduRnlzcGFlaE51dkRoU21ZVFcwX3hob1QyRkd3anFiRDFfZDA5Tk5aS1ZybHJOSk1UVjY0cEk2ZC1WNFZtcVhNdk80M2RrTjVjc1hNR2NtM21reUZzalRfbThNdVJmUTFNeFo?oc=5",
+      "summary": "",
+      "source": "Benzinga",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T13:37:00Z"
+    },
+    {
+      "id": "n_ca164566",
+      "title": "Quantum stocks surge as encryption risk fears grip crypto market",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWItMWhyZ2JuQW16c0RBZFhKaENiY2VtNXN6REdid1o3Vi1SdmJvazRfeDBid29SVUdDdnBMRTliM0hRaTN5TDFSSUM4S0xUSGFYb0tLRTFHSFI4R25hYlA3bG8zV29hcGQ5ak0wdHFpTUs4VVJ6TWlTLUgxNExTWjNrU0NRa1NxSTBmYTNvRkNPV205UDFLQ0NKQlBmOGZwNWxuR3ktUXZDVnJaejlrbXVrU0pEcHhSd2FGVWJoQWFFeDh4NGN3?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T13:30:48Z"
+    },
+    {
+      "id": "n_a04b15a1",
+      "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5",
+      "summary": "",
+      "source": "Investor's Business Daily",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T13:19:00Z"
+    },
+    {
+      "id": "n_57ee505d",
+      "title": "Why the stock market frets over 5%",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTTFkVUNsUUJQZzR4Ums2cXJ3V0J4dnBlaGp1eGZvSlhYY2pINzhYbjlYTlk4a0FmLTU0cjdVQ0tXU2oxMkFPSXE3X0JfMnpvZkw5c28yNlBuc09wOWRVYTVONUdOcGMzTkFvcUxuTDhZUQ?oc=5",
+      "summary": "",
+      "source": "Axios",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T12:31:03Z"
+    },
+    {
+      "id": "n_e933cb10",
+      "title": "Is the Options Market Predicting a Spike in Ultra Clean Stock?",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVhTlVpSmNyVzNfVmxOWjJHdmpOZEN2N3FrZ3VRT0syeTU0TURVYW01MDk2Ui0xLWlJajRsYU9LRzZ6Z0twOWRSN0owSHh6RHdWWWxZNjltOWJ6eXVaRDdqWWdzUnlvbGZpajV5akwzbU10d00zQUJhdDBINlBqSWFhYnN1YkhjM2ZVcUtCcHVfNWlHdTV0WHZUU0ltUndiUDl6bHBR?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T12:29:00Z"
+    },
+    {
+      "id": "n_11a07068",
+      "title": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZllVZFlBV0FiSVdCa1B4YUZNWlJhT1lSYXhRQnVldWU0VkJINmtzSzY0NWh0ZnpreDV2cDB2VmIwY3lScjlEX0Y0SUpnLXg0ZHZXLVlLUHdOZWlWOGlWdUxoZnhpaFlVU0NxcDE3a00xMGdrV0QtTDlfQkJ5LVMwbU9fN3J6NnVzbTJXMGhFS2hXSk5zUU00ZzhpMlVsZzBMWGlyYUpJQjUyUFZsZVJHcDJHQWMwZw?oc=5",
+      "summary": "",
+      "source": "Bloomberg",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T12:27:50Z"
+    },
+    {
+      "id": "n_7626734b",
+      "title": "Why Recent Retirees Should Fear A Steep Stock Market Decline",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM21LTjdGZm41ZEd4dko4Rkw1TzlMcS1VM2FXeG1rUU9zeENWemZXNmdxbE5ZN2d5WXN6SmwtUTZONjlPVjdSNVJpeFByWGNwQVloTUtGdldIeWZKMTVnZWNfNmc3ZXBUUk5mNWQ5NGR6QURveTVFNUdiSUVuU29EZlN6X0Qzc2tLX0hlcklzNmthMS1Gd0tub0VnZjkxdzlBYlNHMkN5NXhDb3JFVmZHVmRrNG5QSG5WbjNpRg?oc=5",
+      "summary": "",
+      "source": "Investor's Business Daily",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T12:00:00Z"
+    },
+    {
+      "id": "n_1af9707c",
+      "title": "Why Has the US Stock Market Gotten so Volatile?",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
+      "summary": "",
+      "source": "Morningstar",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T11:12:52Z"
+    },
+    {
+      "id": "n_e474947f",
+      "title": "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHBDTk8zWS1ZZVUydUxBRUR3MVNDSTY0ZWkteGRXbGE3TWpnQjhiX0NzdVAyVDZxTWo2enhLTmNhNjF4aEpKR29WOWFGbWhhcTI0bmUyUlRKdmktelY0c1FzWEFadHVYYUpiY195V1NYeGs2a2cwN3pqdnRXSEpLS3oyWTBUR1hEMjZ4eGxfUlI0X1hncTRTZl9kRDk0a3E0dkFxcGIwYTAyVUVGOWtpWE1Najk4Z09PLUNHTHJhQ2o2YVlVQ0NJSzdGazM?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T11:00:00Z"
+    },
+    {
+      "id": "n_61497339",
+      "title": "2 Fintech Stocks to Buy After Falling More Than 20% Since the Stock Market Peaked in October",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM182UkFiVDlFT3lCbVhrWFJFVVlxM0R4V3RLTXNHUUJ1b2Z3ckw0ODNaUk12SVlXU3BfdHhiWndPaEJiQ3BVWTBleVZYekU5WU9mQnJGaS00dERQeDdUWnQxZmNyaEY3UXZ4eHF6cHZnVnIzb1ZfdndXb1oxU3NsMEl4NEtqTENFbTRhb3NpZlJZeThrd0pMNVAzMzJSc0F6OFBHSVFFTTczUnlsa2FaSkg4NDdnenZuS28zMGhmb3d1TFYtdng3bEozNkQ2M3c?oc=5",
+      "summary": "",
+      "source": "The Motley Fool",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T10:50:01Z"
+    },
+    {
+      "id": "n_7b3b9403",
+      "title": "India's November stock rally spurs jump in equity fund redemptions, executives say",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTNOeDNQUnh1RXhTUThfOTVXNzl2NUFSLTR4VmMtSzgxNnFCWkZaRlBxaFJIS1V5cVp0ZU9meU90Y2dGXzNxWDMxODJFaktkZmU0XzN0YlNVX01IZENNdjFucUtxV3NMejZkTHdwc3YxUzF3aVlxU0QyOUJuZlpXa2xWRGZFVVc3ejJHckJldWp3V281ZWJBTkJHcGVyZVp4RkhFeE0ydW9wYW95U0VuQ2k5di12MjBjY3BJUFllWUdwcHc?oc=5",
+      "summary": "",
+      "source": "Reuters",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T10:18:53Z"
+    },
+    {
+      "id": "n_0ad54437",
+      "title": "US stock slide suggests rising investor wariness of earnings strength",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWFKNjJjd255a0FIT09PUTdRV3pMMDMtT2lSLWprLVBYQXlfaGRXUE5WUUx5cU5renBvWHJ1Q0ZRMWpaUjRMSl9YMXRCLTNoWWI3emZ4TmlxU1kyMVYwUThQMzBkYzg2MkNpam1Nem4tcDJaTFN4ajRtdi1telpXdmo1RkswQkItdXZnLUFGT002azNEQlhaaUNpN0tNbGlFYlNabl9qRDBjbUNfUDBuaw?oc=5",
+      "summary": "",
+      "source": "Reuters",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T10:02:53Z"
+    },
+    {
+      "id": "n_b8e2631d",
+      "title": "The Stock Market Is Repeating a Pattern That Warren Buffett Has Warned About. Here's What History Says Is Coming.",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUhQdVdNcUNBT2dRR19HMU1lQXNXSkFLWGdKdjdUMjJUMF9WalBsRE81aUJyY2Y3NnJmbXpXQW1xdDk4ampPdTRWeXZZalBGTVdtdk9qWlVIREY2VTdsZndvUnJJVFo2RlZ5d3l6Zll5UUxhX29BSFQzc3JEeDlWZ3Z6b1F1U1ZTMXhyQlM2TGg0TElOcWhNWVVzTDExNF9ueWVfXw?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T08:20:02Z"
+    },
+    {
+      "id": "n_de2e6345",
+      "title": "Stock Market News for Dec 3, 2026",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fd1FQaHY2Vms2bG1RbjhGX0o2cWphOEdUN3ZoazJKUWdhMnBJVmtFMjV5RElpZnFoNWpEVkZHSGZDelFTZlRPWEdXVTFJaTVQdnB3MGJEa3UzcEJHc2swQTlmellycUFLYVZMQw?oc=5",
+      "summary": "",
+      "source": "Nasdaq",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T08:14:00Z"
+    },
+    {
+      "id": "n_e776e8f2",
+      "title": "Warren Buffett warned of 'casino' stock market in some of his final interviews",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWx1ZmhUYUdDUmVRT2JGcHppWHpPTnRWWEMwUGFsb1J6OG1oWmNHV2xDbWVtWlpDQ3RnVnFDeWpBNFBHVFNhalRPYXRnT0dZSWR6WV9uZmhtdmt6SF9fQURvMGlBcmJEbGplTkNRbkdkNkxlWXlkOFlkTmJCNUZUWkMyRTRSYi1iVVZIYmZZenpad2M2eE9vTXp2NFc5bndXODRIMXpaNTBENlktX0hRWEowNkRfSnljc3hz?oc=5",
+      "summary": "",
+      "source": "NBC News",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-03T00:31:53Z"
+    },
+    {
+      "id": "n_74c23ee6",
+      "title": "Why are exchanges moving to 23-hour-a-day trading?",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNE9WMVJIQ2MteUVmYnhjSWQzMjltM3dteHZMTXFfWGlQOU5wLWFUSGZDdXBtVndLLWc5OUVtaFZDOUdibGItVWptbDlLdGFsdFhyTmM3TjlhamJSUUE5d1o1SEVuRnlvNktYekNVUWpIZEJGMEtrQ3REcGs1VDR6QjQ4Wk5GNHFIeGtmcWdB?oc=5",
+      "summary": "",
+      "source": "Marketplace.org",
+      "feed": "Google News - US stocks",
+      "published_at": "2026-12-02T21:45:15Z"
+    },
+    {
+      "id": "n_35e239d0",
+      "title": "Trump Calls for Lower Interest Rates",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTBGdVJSUFgxdzlVNGhfVHEydC1LdE5wMmZBYnpQai1HV2szcVlxRVhfZGY2QzBoY0ozZ283eVAwbExpR1QxelowRDlHZW1ubU5KM2hoX2VVQ2lqb2hHbVp3SmlGOXBWbjhTWW55dEZkT3pieVFOR1VNWXlidVJlVVdnbjVzRW8?oc=5",
+      "summary": "",
+      "source": "Wisevoter",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T20:59:35Z"
+    },
+    {
+      "id": "n_1161a838",
+      "title": "US real estate outlook – Edition December 2026",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNd0hUY18yQ3F0d2lPOVVxa0x4V3ZwbVlOZjFZRTFmQURkQm5xaU01VGU0c3d4VVNKTXNlSGw5blBBUnFHWWxOV1hHanV6ZzZzb0RnU2x2X2U4bHZqclZVNWE2WThiVU4xdGR1WlJYUUNNeDl1S09rRE1yQXM3SVhpcDFQakJ0T2lkRS13WnVKZzNVNVd6dTlLa3Q2THM4ZXBOSUFhcWh4U1ozTXFLTFJjSUdkQkZnRWg1N0NzeUZwXzBtOGlnQkw5dlRzX2ViOFFzVUtQaEtocUFBS0gzLXJoTUhvWXRweGpoVXk0b0NINGl4YzVZSzlDWjVFMlItTlBmR3gzcw?oc=5",
+      "summary": "",
+      "source": "UBS",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T20:18:19Z"
+    },
+    {
+      "id": "n_5cb5b18a",
+      "title": "Higher Yields, Bigger Risks: Is Longer Bond Duration Worth It?",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNGdHekhhQUhuWkM2WlptbjN2NmI5QTcxb2NxdWtWSnlTODhzN2pTb1B0ZDZwWmtkVjI0N2VZeUdhNjNWd0VScC1wNGxaYnRkWnNDN24zMHRZeUdTMllabXJRSlBfdHJOV3hhdHJhVTVsZEtMS2FXM1JiREI1dUdlY1o3MlNIWFFtdXZuZ0stT2V4YWJnVFBzR0JUdXppcnRpRFNvTUEyQ3ktQQ?oc=5",
+      "summary": "",
+      "source": "Dividend.com",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T20:18:09Z"
+    },
+    {
+      "id": "n_ec252d26",
+      "title": "Treasury Yields Stabilize at High Levels",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
+      "summary": "",
+      "source": "WSJ",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T19:52:00Z"
+    },
+    {
+      "id": "n_a21cc6f2",
+      "title": "BIS: Stablecoins strengthen the dollar but push yields the opposite way",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0bnIwMVZQOW9FQmR5MElPS0twcTZIRmc1SU0wZHhrb0F1RG9vdjJUell1T2oxOGhfbERPcEVHOHZQRndyZHk5aGlXaVUwUUdRNVN2U1E4cmdxc2tDREpOTC1Cenp2RXN2RTRmNFlFMXVkVS1pd2Q2RHBRb3E?oc=5",
+      "summary": "",
+      "source": "Cryptopolitan",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T19:50:24Z"
+    },
+    {
+      "id": "n_3b8191fc",
+      "title": "Big banks see U.S. Treasury market recovering in 2027",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3JzUWEyTER2cFhzLVNxZm80bktSUThRQTBvd3FpbVVyUGtHeWNKUTdDWU1iZ0NBQnVfQ1oyYXprSVFZVXQ4VHJNbjY3RExEc3I4QUNBM1dHWGFKQmc0cjk5UGZoZjBmeDctaG9XVC16YlRDSXJVcVB2UnRLMnJ2UTc0NzBMRkVhY0k2dUc2Q0JrVUk?oc=5",
+      "summary": "",
+      "source": "Traders Union",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T18:40:46Z"
+    },
+    {
+      "id": "n_a0193ea2",
+      "title": "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNckxQU3JfODBMRGlWdWdRN0lmMWJCa3VFVk9wMGRLTDlZWlBueHdfODd3RFk3Z3VmbXhZWklfVUYySEJWU09hMjZCdjFXTFFIYWhQaktyeFdlNXFhT09SMVF4bGtEYWZDZGNlTU9pc2ZvSGdSV09zN01IWGNiRktmeFVha0NUV3kyaWRqVFgxZG0taUxJcWl4SmJNV0Rsc2oyQWowdjNQMzBtSXlKU0RGTW5n?oc=5",
+      "summary": "",
+      "source": "Bloomberg.com",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T18:12:20Z"
+    },
+    {
+      "id": "n_8efd2213",
+      "title": "Gold jumps nearly 3% to about $3,766 as investment demand returns",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNE9PbjYyckhvYm9OUl9sSFV1eHFHOWJKUU40dXRfN0tQRERLcFNDRDFoQkUwUGp1RHF2bGNrQ0x5R2dudk9VOWtyNm95TUFSanBxVUxldXFwMUdzSVhpbEhPdmU2TW5QOTlFVWlMUmRtY3l0T0NSWEFyU09ESVNGSXVfT2FDYkpJc28w?oc=5",
+      "summary": "",
+      "source": "MLQ.ai",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T18:01:26Z"
+    },
+    {
+      "id": "n_2df178f0",
+      "title": "Treasury yields ease, with 10-year above 5%, ahead of jobs report",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWl8yVklydWJnaFdlVjhwejZvRWZPWlVzMm1FVTlaQkRndkxFZERxQjBPc1JxR2NTZWw2X2NfVUo4UnRtcFdiU3oyTW9UUnk1bmE3YU1tZ19rVjk0dl9saXVnOG9RUEVCcngzMlVEZHlpRW1TQlpCRWRucGE5aEVIWGtrOVR4b2V0eE9YT1d3?oc=5",
+      "summary": "",
+      "source": "Rich Picks Daily",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T18:00:00Z"
+    },
+    {
+      "id": "n_b9d63a9e",
+      "title": "Mortgage rates hold at 7.21% as Fed decision looms next week",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZfajNGRHgtSXFxUG50TFBQckwwNXh6NDBSSHh1WWxGSDFQcWctNDJ3OHpGR3A0WGtHQlpOVzk1RmgxeHc5eVNLTUNxU1JiMXJmd1pTRmloSHAyU2RUMFBub3ItSEhBZUpodEx4cUpjbnpnRGJSdmJ1cTJNMmdfU0tMUG51LUpKRmQ0N3d5eHp5MEhYbm9LTkRfOXhCelRXemYybm10STA4Skk1RkJMTGsxZWt0UnRVeFhrczlhVEd2Zw?oc=5",
+      "summary": "",
+      "source": "Mortgage Professional America",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T17:31:59Z"
+    },
+    {
+      "id": "n_986f10c0",
+      "title": "US Treasury Yields Stay Elevated as Markets Reprice the Federal Reserve Path",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUdOMkJOY2R0SXMxeXdSM0l0SkFjMUJ5X09tVFFaeE03cVU4bW90OG82dEFpRl82YjdsbFp2ZzE1c1pVOTBwYXZWWDlYZjZrSVhMOVUtSjlWZ1VxU1Bjcy1aRWF2bmQwamwxeERzN21mc294LVpVOGN5S1MxOE0xUGVZQ2dyMlJvWXZYTWRaU0tEcWlMNFpPQ1VRQXVTdk1JclBOU2JwT3NNY0NEdlFJZkpNdw?oc=5",
+      "summary": "",
+      "source": "kalkine.ca",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T17:06:00Z"
+    },
+    {
+      "id": "n_49ee44f6",
+      "title": "What To Expect From the November Jobs Report on Friday",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWRpT0ljekhJZklTa2dQVTNxVEVRSVFXZXE5Q2s3UUFsUGhBYkZhdmNFVVMzQzVsMl83TnVGcXJGZ2UyT1VBbWdVODFaRDBfUkFwYjZhdElaaVBabC1qVUR6SkVVUzN4LTZMQlI3clM2NU53bVpTZXNiVXBCZnJmWTVOUFJ6WnlDWnhjWFZSN0NwalB2RjRuLUxRQ2RheWozRUFCYmI1UzdsSENOQzBjRG91QQ?oc=5",
+      "summary": "",
+      "source": "Investopedia",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T17:05:49Z"
+    },
+    {
+      "id": "n_e2a55823",
+      "title": "What Treasury Yields And AI Credit Markets Can Tell Us About The Rally",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUpaNzFvQXU0VEd4ZW5NYW1UcjhsS1lrQ3ctWXFPX2hwT0NhclpXaEV4ZS00N0w4SEFkT0xRaGFEU2NVSXk3Wk82RXZOVXVXS0N0UkdLa2p4ZDVfRlB4T2tpRjQ1b3hKcmV0M2pjQlByWk95dTY5c2tia0YxRGV2R3JJRmY4SXRCU3Q3OTRUVTU1SnlaMDZWTXJNYjhoVmZPeUhfSXFIMEU1Rk83WDdkYW1vRnlkZ2lvQ09UZTNmRVFhUQ?oc=5",
+      "summary": "",
+      "source": "Forbes",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T17:00:37Z"
+    },
+    {
+      "id": "n_9402c11d",
+      "title": "US Treasury yields rise, 10-year tops 5.09%",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CdHQ2SFJWemxaa1Rubnl6ZlVFUy01Nl9rZ1hzVUVLelVCOEVsSlAwcV9iNnhjNmFDMVc3NHJFWDdYYVY2VmJvS1FiZ2E0NU5oaG9wdVp3WEczTTFkYlVmNjhxc09fT0JwejNXZUFBZDNkRUkwQlRB?oc=5",
+      "summary": "",
+      "source": "Crypto Briefing",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T16:11:17Z"
+    },
+    {
+      "id": "n_183dfa3b",
+      "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2FTSlc4NzQ0NkZGN2hPNWx6VHlpU3JPLVNQOE5aaTZFczh0bHFHd1pSNlMtOFFoLV9jdVh4UzZESGJOSkVBeUFOOEwzQ0U0aW5nZFF1RnFmOEttZmhiRk82R0hFSW1PMHJERV9GQk9OUkNUVjY1aEhIUS1zcXY4R0ZpLVBSMUdCY1NCRm1rdVo5cGJOZDNCUGhCSVhOUQ?oc=5",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T16:02:23Z"
+    },
+    {
+      "id": "n_45c87269",
+      "title": "The Average 1-Year CD Pays 1.81%, but Short-Term Treasury Funds Yield More Than Twice That",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1RHdnNEdTE4UTFUYzFRN3R2ZkNzMEU4TTZMLU1vNGJ5VHZfeXVPRzIzMUNqeTEwc0NNeWZtVVU1OFJqMURZZ2M5UlFBeEJsQWlWdmFSVWVnZndGVEh2anlXblQtTXkzQ1JGN1NJZ2lTWm5oMk5MRnBWWDl3RUFLX1pXOUs5cGtLVktPSHp0ai1xNzRzdnpJMzVLWjVGWXE5UVZDeFl4SHdtUkROOGFMVXJrajNoWGlNMHJ1UVNDSFdKa3RGTzBFOUhSQlY?oc=5",
+      "summary": "",
+      "source": "24/7 Wall St.",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T15:17:00Z"
+    },
+    {
+      "id": "n_5e86fdda",
+      "title": "Gold Price Surges Past $3,760 an Ounce Overnight as Weaker US Jobs Data Eases Rate-Hike Concerns",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YNF9GNjZHYmJ2bG1sbDNRSDRpSWhmVGJGZHF4WTB0MDBJdUMxeGk0TlVjQlE1YXJTQlhuR2xYaF9qY2lSMlRHQlBsY0xnUVc3VXVwbTJfbTZ4dmdZOG9NUS1MRDNGS0ZfcklGUndRVmpINXhkSWc?oc=5",
+      "summary": "",
+      "source": "BigGo Finance",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T15:06:00Z"
+    },
+    {
+      "id": "n_e2b75f86",
+      "title": "U.S. Initial Jobless Claims Fall to Just 181,000 Last Week, Lowest Since the 1960s",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EVHhMcnJrVGlaNC1FLW9KWHJWekZycUF3VThYLWg2S2NoRDBVRWFFS2l1MXo5eFV0a3RiNXA2Mkl0R28tRlZ6TFpRVmxXNmZVdl83cEVtRzVtZGRRVjNza3EzTWVVYXd6NU1xQlJ3RWxlb3VOTUE?oc=5",
+      "summary": "",
+      "source": "BigGo Finance",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T14:55:00Z"
+    },
+    {
+      "id": "n_c2b4cdb4",
+      "title": "US dollar reaches highest level in 21 months amid strong yields, Middle East tensions",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT1lZNVpLSk1lTUhNdkhmcnQ3Y0tfV3ZsSE9fLVBqdkk0akRhVnVPMWNRaXV3OTdqU0YxeEJyT2F2M3Exd3ozanBXNjlrTHJKNmZFSzBYVXlMQVZ0WGUxUTloR3FrYVNJZV92ZmpjWjk5NjJueTI2aXBaNXV2WkplT0x5S1k0a1lkUThUQnJnRnFkLU1OT0FWWkVPaXl0TjZwY0hWOExhZGVMM0lGRkpxTVBWMXFuWDFlTzBZa0lrYnJVYms?oc=5",
+      "summary": "",
+      "source": "Anadolu Ajansı",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T14:32:52Z"
+    },
+    {
+      "id": "n_d01b0b6c",
+      "title": "What Is the Current TSP G Fund Rate? Monthly Interest Rates for 2026",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZHRFUTVsdXFsQ0VqalVNOHpPUmNIRnVTaFNfU0F3aHVrVG5aZGFGek5wekhCN1NqdXZYLS1XTkRhWVZLQ1BEbWw4WHFzc2cyT1hYMXBkYTFuQ3NKbGFEZVlR?oc=5",
+      "summary": "",
+      "source": "www.myfederalretirement.com",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T14:32:33Z"
+    },
+    {
+      "id": "n_35e05fc6",
+      "title": "US Treasury yields fall after jobs data",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX0l1RTlBMUd4d1RZNWNVQ09Ed3dJakZLQ2gzdGhMUzZkTkRyZkdoWjhGajdFd1l1OWZqRkZSeHhQdE5HTXdZVnpmeHh4OF9MMDVwV0lBSVFJd1hpNHNQM0J0N2paLTZRbEdJTXpCUkkxdFJWNi1ZSlQ4Y29VNjQtWG9OZEtXR25sVWtn?oc=5",
+      "summary": "",
+      "source": "Breakingthenews.net",
+      "feed": "Google News - Fed / rates",
+      "published_at": "2026-12-03T13:41:00Z"
+    }
+  ],
+  "feeds_ok": [
+    "CNBC Top News",
+    "CNBC Markets",
+    "MarketWatch Top Stories",
+    "Google News - US stocks",
+    "Google News - Fed / rates"
+  ],
+  "notes": []
+}

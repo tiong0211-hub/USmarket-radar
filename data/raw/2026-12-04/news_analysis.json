@@ -1,0 +1,1297 @@
+{
+  "news": [
+    {
+      "id": "n_d730864f",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "다우, 7일 연속 상승 마감",
+      "preview_ko": "투자자들은 사이버 보안 우려를 넘어서고 있다.",
+      "published_at": "2026-12-03T21:02:00Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "summary_ko": [
+        "다우 지수가 7일 연속 상승세를 멈췄다.",
+        "투자자들은 인공지능이 사이버 보안 인프라에 위협이 될 수 있다는 우려를 무시하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 직접적인 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_02fe27a1",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "트럼프, 에너지 프로젝트 신속화 법안 서명",
+      "preview_ko": "환경 검토를 간소화하는 법안이 통과됐다.",
+      "published_at": "2026-12-03T20:59:41Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+      "summary_ko": [
+        "트럼프가 에너지 프로젝트를 신속하게 진행할 수 있는 법안에 서명했다.",
+        "이 법안은 공화당이 주도하는 의회를 통과했으며, 민주당의 상당한 지지를 받았다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 직접적인 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_35a12239",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "아마존, 블루 오리진과 위성 발사 계약 체결",
+      "preview_ko": "아마존이 120회의 위성 발사를 계약했다.",
+      "published_at": "2026-12-03T20:55:47Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "summary_ko": [
+        "아마존이 블루 오리진과 120회의 위성 발사 계약을 체결했다.",
+        "이 계약은 로켓 용량 부족 문제를 해결하기 위한 것이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 우주항공 업종과의 직접 연결 고리 약함."
+      },
+      "us_tickers": [
+        "AMZN"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0eb56a34",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI, 사이버 공격 급증의 원인으로 지목",
+      "preview_ko": "AI가 사이버 공격을 증가시키고 있다.",
+      "published_at": "2026-12-03T20:49:14Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "summary_ko": [
+        "AI가 사이버 공격의 급증을 초래하고 있다.",
+        "사이버 보안 팀들은 AI 지원 공격에 직면하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 사이버 보안 업종의 동향을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_fbc1b23c",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 CEO, 의회 청문회에서 질문 받아",
+      "preview_ko": "AI 칩 수출 통제에 대한 질문이 이어졌다.",
+      "published_at": "2026-12-03T20:37:42Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "summary_ko": [
+        "엔비디아 CEO가 AI 칩 수출 통제와 관련하여 의회에서 질문을 받았다.",
+        "이 청문회는 엔비디아 주가에 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 반응을 주목할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 3
+    },
+    {
+      "id": "n_a99dc40f",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "사이버 보안 주식, AI 우려로 급등",
+      "preview_ko": "CrowdStrike와 Palo Alto 주식이 상승세를 보였다.",
+      "published_at": "2026-12-03T20:31:42Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+      "summary_ko": [
+        "AI에 대한 우려로 사이버 보안 주식이 급등하고 있다.",
+        "이날은 사이버 보안 주식에 긍정적인 날로 평가받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 사이버 보안 관련 주식의 동향을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_48f778ee",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "AI 쇼핑 에이전트, 블랙 프라이데이 판매 저조",
+      "preview_ko": "AI 에이전트 구매가 미미했다.",
+      "published_at": "2026-12-03T20:11:59Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "summary_ko": [
+        "AI 쇼핑 에이전트의 인기가 상승했지만, 블랙 프라이데이 판매는 저조했다.",
+        "AI 에이전트 구매는 전체 판매의 일부에 불과했다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 소매업계와의 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_a614f574",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금, 비트코인 하락 속 3% 상승",
+      "preview_ko": "금 가격이 상승세를 보였다.",
+      "published_at": "2026-12-03T20:04:53Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "summary_ko": [
+        "금 가격이 비트코인 하락과 함께 거의 3% 상승했다.",
+        "투자자들은 암호화 시스템의 보안 위험에 대한 경고를 고려하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 금 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f600e791",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "테슬라와 스페이스X, 합병 발표 예정",
+      "preview_ko": "크리스마스까지 합병 합의 목표.",
+      "published_at": "2026-12-03T19:55:57Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "summary_ko": [
+        "테슬라와 스페이스X가 합병을 목표로 협상 중이다.",
+        "합병 발표는 크리스마스까지 이루어질 예정이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 직접적인 연결 고리 약함."
+      },
+      "us_tickers": [
+        "TSLA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_08ae5f4a",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "마이클 세일러의 전략, 비트코인 하락으로 타격",
+      "preview_ko": "비트코인 가격이 급락했다.",
+      "published_at": "2026-12-03T19:22:42Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+      "summary_ko": [
+        "마이클 세일러의 전략이 비트코인 가격 하락으로 큰 타격을 입었다.",
+        "투자자들은 이로 인해 경고 신호를 받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 암호화폐 관련 주식의 반응을 주목할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4e6aa87c",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "비트코인 13% 급락, 양자 보안 우려 커져",
+      "preview_ko": "비트코인이 13% 하락하며 양자 보안 우려가 커졌다.",
+      "published_at": "2026-12-03T19:20:48Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "summary_ko": [
+        "비트코인이 13% 하락했다.",
+        "암호화폐 산업은 AI와 양자 컴퓨팅의 발전에 우려하고 있다.",
+        "이러한 기술이 암호화의 안전성을 위협할 수 있다는 것이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 암호화폐 시장의 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ec42b5bc",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "IBM, 양자 보안 우려로 주가 상승",
+      "preview_ko": "IBM의 보안 소프트웨어가 주가 상승을 이끌었다.",
+      "published_at": "2026-12-03T18:06:39Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
+      "summary_ko": [
+        "IBM의 보안 소프트웨어와 양자 투자로 주가가 상승했다.",
+        "양자 암호화 채택이 가속화되면서 이익을 볼 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 보안 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "IBM"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_5c9635a6",
+      "category": "geopolitics_commodities",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "Nvidia 칩, 이란의 AI 훈련에 사용",
+      "preview_ko": "Nvidia 칩이 이란의 AI 훈련에 사용됐다.",
+      "published_at": "2026-12-03T18:01:31Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "summary_ko": [
+        "Nvidia 칩이 이란의 위성 AI 훈련에 사용되었다.",
+        "이란은 이를 통해 미국 군사 기지를 공격했다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종의 영향 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_b9363b3d",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+      "preview_ko": "",
+      "published_at": "2026-12-03T19:57:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_753d94b9",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "Zscaler 주식, 포스트 양자 암호화 긴급성으로 상승",
+      "preview_ko": "Zscaler 주식이 포스트 양자 암호화 긴급성으로 상승했다.",
+      "published_at": "2026-12-03T20:16:37Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHBTOC1sYlR0OEs4WUlGSnBuZXp4MEpBNWpYNWZaZHVHSDlteDR4VVpteHpWNEtldjdhN2F1VEJpQjNfVndXaW12ajh1ODJZYkxZQmlZek5PVWFfTkdYak9FUXROR2tLMmdMUlJ5anZyWVJtWlpDNmFwbE8tMENJd2ZXTXNac01taVBrY1hiZ1FSck5rTTVNcw?oc=5",
+      "summary_ko": [
+        "Zscaler 주식이 포스트 양자 암호화의 긴급성으로 상승세를 보였다.",
+        "사이버 보안 업종에 대한 관심이 높아지고 있다.",
+        "투자자들은 이 업종의 주식에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 사이버 보안 업종의 주가 상승 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "ZS"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_cce6ec7a",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "Investment AB Latour, 실적에 비해 주가 과대 평가",
+      "preview_ko": "Investment AB Latour의 주가가 실적에 비해 과대 평가되었다.",
+      "published_at": "2026-12-03T20:15:48Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQnE2VWlkc1FpR1p5SHlqd3M1MFJJMlZLQm9jeHQ2ZkNQdHlIT2RabUZxdGFYMkdyZHdyTXFfWndTUXZsYkJnZ0R2M2NNdzdUbWlqM2ZkU2tQRmJpSjgtMUxnZVp0R2N2TXBaanFLZWVJV2ExdjhDd2FPNVpiaVowT1hCYnZRR25hS202bTVoRkVNbTRiZXdiaA?oc=5",
+      "summary_ko": [
+        "Investment AB Latour의 주가가 실적에 비해 과대 평가되었다.",
+        "이 뉴스는 투자 심리에 영향을 줄 수 있다.",
+        "투자자들은 관련 주식의 반응을 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 투자 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "LATO B"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_024158e2",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "RTX 주식, 테슬라 스페이스X 합병 논의 후 강세",
+      "preview_ko": "RTX 주식이 테슬라 스페이스X 합병 논의 후 강세를 보였다.",
+      "published_at": "2026-12-03T20:14:03Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEQya3FyUU81Z2pxLVUzWlZtb3laVjJDXzdCYktxLXl5UGJpSEJJaWhjUEwxZ0N6dXUwM3ZLM2ZfNFVYZTdnTUN4OVl2dGt5ZXV3Z21nSzltTWxkYVpJYmh6ZDdhbnNMMHk1YjNJcnR6cTU4U3NWUHR3M3NKZ1k2dlV4V3FXbzFHZ2RkMDlxYVpFVVNES2JSRU5n?oc=5",
+      "summary_ko": [
+        "RTX 주식이 테슬라와 스페이스X의 합병 논의로 강세를 보였다.",
+        "방산 업종의 주가가 상승세를 타고 있다.",
+        "투자자들은 방산 관련 주식에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 방산 업종의 주가 상승 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "RTX"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_faf6d9d5",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "리오 틴토, 현금 흐름 전망에 비해 주가 과대 평가",
+      "preview_ko": "리오 틴토의 주가가 현금 흐름 전망에 비해 과대 평가되었다.",
+      "published_at": "2026-12-03T20:12:18Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUItRTdreTFsdjBqSXFyT2piX250TkZSOTlTY3U4ck1BQVFBMlBTVGhlQ0ZNdVBXT0dZY29kajBlRjJhYnAwNFBKOXFXVUtlQjJkOUNpMERvZ20yNlNtcTJoalFkOXhLdXJVQ09qNUVJNmZ2RUxxOUx3ODdFblBlSVVZakpGVXR3OTZVYS0tNGNWZw?oc=5",
+      "summary_ko": [
+        "리오 틴토의 주가가 현금 흐름 전망에 비해 과대 평가되었다.",
+        "이 뉴스는 원자재 시장에 영향을 미칠 수 있다.",
+        "투자자들은 원자재 관련 주식의 반응을 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 원자재 업종의 주가 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "RIO"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0b464cdb",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "테슬라와 스페이스X, 크리스마스에 합병 가능성 보도",
+      "preview_ko": "테슬라와 스페이스X의 합병 가능성이 보도되었다.",
+      "published_at": "2026-12-03T20:08:17Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNMVzE1TkppcFF0T05DVE05R2VTRnFzY2Y5cXYzNkZ6QkdOWUs1cmtuUVV3MmdnTTBIb2NYNTNZaGhyeW5YTGZqQzNaanR1SDBDb3NWSGJiZmlhdjVuLUh3SXJfclNrSE94YWczd1ViQ2pQblZVR3dlaXdqV3VRUXFHNGRBN2dDUGN1UjJCLTZOVGZEak11YnhXVzNzMllRYXZVTkIxQ2h0QS1Y?oc=5",
+      "summary_ko": [
+        "테슬라와 스페이스X의 합병 가능성이 제기되었다.",
+        "이 뉴스는 우주 산업과 전기차 시장에 영향을 미칠 수 있다.",
+        "투자자들은 관련 주식의 반응을 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 전기차 및 우주 산업 관련 주식의 반응을 관찰할 필요가 있다."
+      },
+      "us_tickers": [
+        "TSLA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0e98b135",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "NSA, AI 암호화 경고 후 사이버 보안 주식 급등",
+      "preview_ko": "NSA의 AI 암호화 경고로 사이버 보안 주식이 급등했다.",
+      "published_at": "2026-12-03T20:00:00Z",
+      "source": "MarketWise",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSDc2MkJaaTE2RlhpdWhjdW9jaHg1MFcydkVLUnByZU1mX1lxWXU0YUtHYndVLTItbzJlb09TSi03TlExOW9adnlyampBOGVaX3ktWVNFSDlIbEQ2anZOTzJkLVozM29fd1lYYXlEU1dXUHFHSTVvbnlWNWhJTEx0Zk5uUmNnczVTYUpIWGEyYkRDbE5md1BncEdIVQ?oc=5",
+      "summary_ko": [
+        "NSA가 AI 암호화에 대한 경고를 발표했다.",
+        "이로 인해 사이버 보안 관련 주식들이 급등세를 보였다.",
+        "투자자들은 사이버 보안 업종에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 사이버 보안 업종의 주가 상승 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "ZS"
+      ],
+      "moves_ko": [],
+      "coverage": 5
+    },
+    {
+      "id": "n_792d7bd5",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback?",
+      "preview_ko": "",
+      "published_at": "2026-12-03T19:42:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeHhFU18yWk1QZEp5c0R6eXRJV3lOWUhQQlFOQ2pRUF9QRHJCTmtuelV1amJSYmU1THByMm5pdEFFZnlHNVRxc2g1aVJSMXJJQUFRWFZqb3l6TEZrY3Y5UlZQUGVBVGRiNW13UDBRZzdxQXNyc2dzWERVUUtzLTBSNkxoeEZJTVRNcF9CVFRCZURsemRkZGdOTHJQSkhHSjg?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_314cee2a",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Got $4,200? This Dividend Stock Could Pay for Your Amazon Prime Membership Each Year.",
+      "preview_ko": "",
+      "published_at": "2026-12-03T19:36:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUFdVYTVIWGkwUUZZY2ZDa2FjV2JfN25kV1JOb0hrTHU2R1MxYzhHeUczdmVVcDF3TThQbUpyS09Gb19ma2pLZURsVmdlX1lMOU1UaHp3ZzdLdHZNZkxhQzNZanJYaUdJLUJ6RF82WmtZMWNjeDdnR0dEQ09kVkN0anI5eWJkVEFSVDUxRy01LTExa1U?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_5d19f080",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
+      "preview_ko": "",
+      "published_at": "2026-12-03T19:33:25Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmJJUWVJSWZ3R05UTldWb0s1ZDNfUTNZMHFJMVpVZWxyQWJHWXd6bnRPSGxKbHhXSlhSeElfMHUwZVVCMVdnWjJYQ0FPbkd6NzRGZVFWSEFMaG1KZW9QMERHUGIxVHRHUTBpY1Q1d0dlSTJtdThzTWpTcFNOWkFPVDlRQ3NMd1VoTDM4RFFsbWRIU0VVUmI3ZnNXaVA4R0F0bUxVYmN3?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ba807e62",
+      "category": "macro_rates",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "Nvidia CEO, 상원 청문회에서 질의받아",
+      "preview_ko": "Nvidia CEO가 상원 청문회에서 질의를 받았다.",
+      "published_at": "2026-12-03T19:30:09Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+      "summary_ko": [
+        "Nvidia CEO가 상원에서 질의를 받으며 시장에 영향을 미쳤다.",
+        "이 사건은 기술주에 대한 투자 심리에 영향을 줄 수 있다.",
+        "특히 반도체 업종에 주목할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 Nvidia의 청문회 결과에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_987ceb90",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "사이버 보안 주식 급등, 앤트로픽 사상 최고치",
+      "preview_ko": "사이버 보안 주식이 급등하며 앤트로픽이 사상 최고치를 기록했다.",
+      "published_at": "2026-12-03T17:58:09Z",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd1EzaldfcTZtRTJ6b2ZyV3ZfUldTaEpPTVNKSkl4Z2R2TjVnZzdLaEhpUWw2X0FfX1FrR2FlQ0RLdkY3c0NIWGZNcUxMS29vdEMzUlFmTnNway1VREhYR2pfQmpVVENORUVyRm1hbFVaSzdERW5ENXcxd1JSN244Nm1lekdzWkxQUDNzNnVha3pTazhaYnBTekFCaVFnRjdxS0p2SWRIZlA1UzRxRXR5bW05WUx0NFBidWpVam42SVVMc2tHQkZtOThmRzBrZw?oc=5",
+      "summary_ko": [
+        "사이버 보안 주식이 급등하며 앤트로픽이 사상 최고치를 기록했다.",
+        "비트코인은 하락세를 보였다.",
+        "전반적인 시장 분위기는 긍정적이지 않았다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 사이버 보안 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "ANTH"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d4bacb0e",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "RKLB 주식에 대한 커버리지 시작, 군사 및 우주 기술 변화 강조",
+      "preview_ko": "RKLB 주식에 대한 커버리지가 시작되며 시장의 인식 변화가 강조됐다.",
+      "published_at": "2026-12-03T17:47:20Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDFURXU1MEY5eFRtWVJrOFI4NHcwVzNBMHg3Y3BmazFJMjlQQllURWJkdlFmWVc5TVF3cFA0c2hqNVFIMzNTbkpXWkJ4ck5iaFZFSlJGdWlXTEVSX01acV9Mci1UOG1wVUhtd2ZhVHh4Rlh0aktQR0k0NjQ0UmRNdXZWZTNKN2FLZ0pOQi1oVklJN1FTMGliYVN5QUVkaU1BTWJqLTRR?oc=5",
+      "summary_ko": [
+        "RKLB 주식에 대한 커버리지가 시작되었다.",
+        "미국 군사 및 우주 기술의 세대적 변화가 강조되었다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 우주 및 방산 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "RKLB"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0acdb1f3",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 거래가 변곡점을 맞이하며 사이버 보안 주식 급등",
+      "preview_ko": "AI 거래가 변곡점을 맞이하며 사이버 보안 주식이 급등했다.",
+      "published_at": "2026-12-03T17:42:00Z",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDJJdlh5V21najRTOFRySVRrVFZsa25aMkhyWExPSDRCNi1aRjJpb0xMU0hVZDhsV2JKYXhNWGlkRWZKYk1pQmswTmUyMGlsQzY3am9FMlNHYmJKd2N0emJxS1A3S2dXNk5oTDJVNGtCenhEcGpEM0NpZVVjbWcwMllKQVdXcXZqcm9iem5UM1dOUFBLdGQxS05GSUV1akVrVWhodUJwNVZqOFdwb3Vydnd1U0tqbWpjWG9Zbw?oc=5",
+      "summary_ko": [
+        "AI 거래가 변곡점을 맞이하며 사이버 보안 주식이 급등했다.",
+        "Nvidia CEO가 의회에 출석했다.",
+        "전반적인 시장은 하락세를 보였다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 및 반도체 업종의 하락 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ef6a308c",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "미국 주식 시장 하락, 다우 지수 420포인트 하락",
+      "preview_ko": "다우 지수가 420포인트 하락하며 시장이 부진하다.",
+      "published_at": "2026-12-03T17:38:34Z",
+      "source": "Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xU3BrQVpRZWV1WHI0RVNRejFJMF9YekhoRnVEUE9HRzNRNW9ORHhCNFdqM1hhaWFPOXpOWkZuR0UyS1BiMjZCbGRhMFBjQVlJSlpnUnRGelZNM015N09TUUs4TjB4LTFNM2hJV3N3MEVGVjhCSW9SNWlsZ21sUQ?oc=5",
+      "summary_ko": [
+        "다우 지수가 420포인트 하락하며 시장이 부진하다.",
+        "Salesforce와 Nvidia 주가가 하락했다.",
+        "전반적인 투자 심리가 위축되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 대형주가 미국 시장 하락을 따라 약세로 출발하는지 확인."
+      },
+      "us_tickers": [
+        "CRM",
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 5
+    },
+    {
+      "id": "n_0121e00f",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "시장 매도세: 아리스타 네트웍스 주식 매수 이유",
+      "preview_ko": "아리스타 네트웍스 주식 매수 이유에 대한 논의가 이루어졌다.",
+      "published_at": "2026-12-03T17:05:32Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWx0Z055NFczRlViQmVLRHJkSm5RdXJBemtOUlJjZkh4ekh5a1VlTGY5bTdkejRsb3VfV1M4U0xsRWZNa0g3MWgwZHRkLWNhN2R5SWdVUmdkaWh2SE5QQ1BfbVpONTFRMG5rQTJGSnQwWU5FMk5RdUZqYkJlTDliNk1uUFdpMU5JRmV5MEFmRDRmeDg?oc=5",
+      "summary_ko": [
+        "아리스타 네트웍스 주식 매수 이유에 대한 논의가 이루어졌다.",
+        "시장 매도세 속에서도 긍정적인 전망이 제시되었다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 IT 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "ANET"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7082f8bf",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "나스닥, 반도체 AI 주식의 차별화로 하락",
+      "preview_ko": "나스닥이 반도체 AI 주식의 차별화로 하락하고 있다.",
+      "published_at": "2026-12-03T17:00:10Z",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5",
+      "summary_ko": [
+        "나스닥이 반도체 AI 주식의 차별화로 하락하고 있다.",
+        "이로 인해 시장에 부정적인 영향을 미칠 수 있다.",
+        "투자 심리에 부정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 관련 주식의 반응 여부를 확인."
+      },
+      "us_tickers": [
+        "IXIC"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f937e373",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "C3.ai, 매출 가이던스 철회로 주가 급락",
+      "preview_ko": "C3.ai의 주가가 급락하며 시장에 충격을 주었다.",
+      "published_at": "2026-12-03T16:56:06Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdE1ZR3JqR2dqNDUwZVBPai1zNm5tR1hMVFJBUFA4VHhiREpYbVFDQ1JkRERiRnV3V2dKU2NkREhyV1JNMU03bE95WmpxYjhGU1ZrcE90bE4zWFo5ZzJxb19MS1lrTF9DUGhsQ2J6SGlEenFnb2FndEpsM1JGYXY3d2tkSU9pUlZwbmVMOVBHLWFrYWpwVGdZd1VkMjhkdGRkc21iT1JPTVpBMnlhaG9aTl9QR0NKUzluZlEyRks4VmU2V2xhNDVNaThn?oc=5",
+      "summary_ko": [
+        "C3.ai가 매출 가이던스를 철회했다.",
+        "이로 인해 주가가 급락했다.",
+        "AI 소프트웨어 분야에 부정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 기업의 주가 반응 여부를 확인."
+      },
+      "us_tickers": [
+        "AI"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_eedec9a3",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "S&P 500 stock market today: Wall Street sees $100 bn in systematic selling",
+      "preview_ko": "",
+      "published_at": "2026-12-03T16:45:25Z",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajJfc0o3ejFtN0RpUHlSSE1Fc0FpYldxQi1oQm9YWFIwY1oxdHlod0pKbWQycmN6TS1oQ0RnOFB6YnRtRWd4MHB2dmd6aFdsTWxZSmRHeFRFYUJfRlluT29xbzNyZ3Nqbnp0UHNWMTZpNnUzVlUwaURHNzBBZDJ1UmhHcFE1M2wtUTRpOXZuQ3MzZzV6RnZyYzc2S2U?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7d5c5ad2",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 증시, 다우·S&P 500·나스닥 하락",
+      "preview_ko": "미국 주요 지수가 하락세를 보이고 있다.",
+      "published_at": "2026-12-03T16:20:10Z",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtRdGxpbkVEc250THVCMnk1QTlKXzVuQ04yd3U1ZTc0MmExd2NXR0ZlNDNoenlxdTk3dHdOeWx2YTJJc1RvWll0Wm8tVmp0V3NvU09PRmVZWXNDRjExbDdMN0VRWW9KWnoxY2ZiUDhHcEh2R3RBdF9nYi1tWWcxaEd1Zmk0MllSVVlxaTFzOEw3SDJaeVVn?oc=5",
+      "summary_ko": [
+        "미국 증시가 하락세를 보이고 있다.",
+        "다우, S&P 500, 나스닥 모두 하락했다.",
+        "투자 심리에 부정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 미국 증시 하락을 반영해 약세로 출발할지 확인."
+      },
+      "us_tickers": [
+        "DJI",
+        "SPY",
+        "IXIC"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4d50036b",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 증시, 아침 거래에서 다우·S&P 500·나스닥 주목",
+      "preview_ko": "미국 주요 지수에 대한 관심이 집중되고 있다.",
+      "published_at": "2026-12-03T15:49:00Z",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1F6aENWdmhMdDBPbUZRMlBXbWtWbXp3YVBtRkJCYV9mT1VvT3FPbjZvTUhYY0lidzdHYXYxWm1UQVAwaUJzbWJfVno4UnFrbnZTLWpQaUVnd21VTFA2X1BIak94WmNJcEQ0c1NqbGFxU3dQNlNSOWtHNEJKMW5WTVVuZVp2RkJwT0U5Nm5zNlppZG90enR3aXczMnQxX2psSG1udDVBTDFYSmR1NFg4WHpB?oc=5",
+      "summary_ko": [
+        "미국 증시에서 다우, S&P 500, 나스닥이 주목받고 있다.",
+        "아침 거래에서 이들 지수의 움직임이 중요하다.",
+        "투자 심리에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 미국 주요 지수의 영향을 받을지 확인."
+      },
+      "us_tickers": [
+        "DJI",
+        "SPY",
+        "IXIC"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c4bb456e",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "월가의 공포 지수 하락, 주요 랠리 예고",
+      "preview_ko": "공포 지수가 하락하며 랠리 가능성이 제기되고 있다.",
+      "published_at": "2026-12-03T15:40:00Z",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVJzZVVOSWl5Z2tjOWFHM1hSdXJGUFhZNURJRjMtcnhSaTgydkFfZC1ua1dqd20tOVJGblhQWWkxTmdRaURkMi0zYm9yRl9PcHhOQ0ZWLW5yYm9nS1l6Vlc0V3Y1UENlR0tkLUdyZUJvTkFPN3lOcjlXdHBtWE5ZaFg3V0hDX0RBUnVRQlBGZUVjdDN4?oc=5",
+      "summary_ko": [
+        "월가의 공포 지수가 하락하고 있다.",
+        "이는 주요 랠리를 예고하는 신호로 해석된다.",
+        "투자자들의 심리에 긍정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 증시에서 투자 심리 회복 여부를 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9c69bc29",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "비트코인 급락, 사이버 보안 주식 상승",
+      "preview_ko": "비트코인이 급락하며 시장에 영향을 미치고 있다.",
+      "published_at": "2026-12-03T15:34:09Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUjhOMkJtX1dXQkFTVEd4LWhLN0FiaWJLU01NNUtxLWc1VloyRlJjcHBnQ0VwSE1MZjJLcnIzRmdzSExCVGpwSXpHWmUwUl9MbjdjaU5aNGx4TXN4aFRBWEJzWm95MUk4Mmg0alQ1Yk84LXBjQ2FuZk1Wa1ZXY2dBblVYaVpCUEFKVlBUb2lBR2NycXpiUmFYXzZiVTlPTTVERG1ieXUxUVdrMzJaemVpRmJpRDZmcFRxUXpPTXFtRW1CdnpnaEYxZ3N0RVliaDZ5UUs0dkdCZ3g1aDBPSlFUOHQwVnhJOHBBU1VZLW5RSlozUDFlZUVxMWhZN0l5VFI2WFJsZG1vblVmdDBiUmRpMzVHcTNpd0VjNTFRM203Yw?oc=5",
+      "summary_ko": [
+        "비트코인이 급락하고 있다.",
+        "사이버 보안 관련 주식은 상승세를 보이고 있다.",
+        "시장에 혼란이 가중되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 암호화폐 관련 주식의 반응 여부를 확인."
+      },
+      "us_tickers": [
+        "BTC"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9319ad9a",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주가 하락, 의회 증언 앞두고",
+      "preview_ko": "엔비디아 주가 하락에 대한 기사.",
+      "published_at": "2026-12-03T14:35:42Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+      "summary_ko": [
+        "엔비디아 주가가 하락하고 있으며, 이는 의회 증언을 앞두고 발생했다.",
+        "투자자들은 엔비디아의 향후 전망에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 하락을 따라 약세로 출발하는지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c982f358",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "양자 컴퓨팅 주식, 프리마켓에서 상승",
+      "preview_ko": "SEALSQ 주식이 35% 이상 급등했다.",
+      "published_at": "2026-12-03T13:59:33Z",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3hqRDhMcm40MUVwRWVHVUFMWDFSQTUyZEhCVVRNdTlHZnp2QVJaYTF0LWwyN2c4YVYyblo1ZjZqQ09tZDV4T0RFdGhUTzhkY2tuaDFlY1FDY2lXUUlGRkxEUFZZZHI2cE5pUWJMNjZhQXJBd1VMcXd3aUtDNlE2Q1h0VlRYTWVvZVlncFBtd2ZmNkVJMFZncjN2dE5GdG5XelRWLWhwYTdrMV8yZ0Q0?oc=5",
+      "summary_ko": [
+        "양자 컴퓨팅 관련 주식이 프리마켓에서 전반적으로 상승했다.",
+        "특히 SEALSQ 주식은 35% 이상 급등하며 주목받고 있다.",
+        "이러한 상승세는 시장의 관심을 끌고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 및 IT 업종의 동반 상승 여부 확인"
+      },
+      "us_tickers": [
+        "LAES"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2c401895",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장, 1950년 이후 13번째로 중요한 사건 발생",
+      "preview_ko": "역사적으로 다음에 올 일에 대한 예측이 있다.",
+      "published_at": "2026-12-03T13:50:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTdxWmozd1k2UUotWFBhaENIN0ZySkFMSnJNaU45MFFTRS0tYWhVelhQUXJHNVZCNnVraHpTZnpqaWNNZUVTbnJ3SmpLLVhBSTd5TDFJSFBod25GRVlFUnJyX3JCSDlVN1RkZ3dpUk95ZkJWWWZYWVBsTDI0OG9jaURjVlJOcmtUR25tOGlHUHMzdzhSZWZFZjNtZ1M?oc=5",
+      "summary_ko": [
+        "주식 시장이 1950년 이후 13번째로 중요한 사건을 경험했다.",
+        "역사적으로 이 사건 이후의 시장 움직임에 대한 예측이 제기되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 대한 직접적인 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_461354f6",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion",
+      "preview_ko": "",
+      "published_at": "2026-12-03T13:37:01Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ25tT3ZWdGstNTg0UFhsSHNtVWpXNzhHU2NuWVhmeXBEQWpzVDJaWmp5ZTVkR3lYdnFBOUNqRi16dzh3WUt2R2ZiZF9aZjM4X0drZ0YtQ3ByaDBEdU0zZ3JOejRWeTVyVE9qMDU3X2Nnem5qOHZhaHVjTVktRk9IWEV1SHFwRlM4bGg5QVVHZFF0b0pCc01sNUFNUQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_49e74ad5",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "다우, S&P 500, 나스닥 선물 하락",
+      "preview_ko": "스콧 베센트가 성공을 강조했다.",
+      "published_at": "2026-12-03T13:37:00Z",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQmliam1VclkzUTlFV05oa1l6YVJ4NE8tZk1mMkhhelNaY0had2lFRDRtVTNtcVpIb0p2OWhmTFRpc202S1Y0R0doRU0xWEhPRk1WQjlibzAtd3RkT0thdUxEQlR1TXhqYnl5bG1oTnMweW96SzZldjRCdVhRSFBOZEZwcFlyZEprY1g4a2pnRndJbEFoZThPbFg2NGk2XzdrYXFOcklXODd1REh1eTFMRm5FaEdRbXRDa09yTHgtSkVaZ185ZXRQSkduRnlzcGFlaE51dkRoU21ZVFcwX3hob1QyRkd3anFiRDFfZDA5Tk5aS1ZybHJOSk1UVjY0cEk2ZC1WNFZtcVhNdk80M2RrTjVjc1hNR2NtM21reUZzalRfbThNdVJmUTFNeFo?oc=5",
+      "summary_ko": [
+        "다우, S&P 500, 나스닥 선물이 하락세를 보이고 있다.",
+        "스콧 베센트가 '명백한 성공'을 강조하며 시장에 영향을 미치고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 대한 직접적인 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ca164566",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "양자 주식, 암호화 리스크 우려로 급등",
+      "preview_ko": "암호화폐 시장의 우려가 반영됐다.",
+      "published_at": "2026-12-03T13:30:48Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWItMWhyZ2JuQW16c0RBZFhKaENiY2VtNXN6REdid1o3Vi1SdmJvazRfeDBid29SVUdDdnBMRTliM0hRaTN5TDFSSUM4S0xUSGFYb0tLRTFHSFI4R25hYlA3bG8zV29hcGQ5ak0wdHFpTUs4VVJ6TWlTLUgxNExTWjNrU0NRa1NxSTBmYTNvRkNPV205UDFLQ0NKQlBmOGZwNWxuR3ktUXZDVnJaejlrbXVrU0pEcHhSd2FGVWJoQWFFeDh4NGN3?oc=5",
+      "summary_ko": [
+        "양자 주식이 암호화 리스크 우려로 급등하고 있다.",
+        "이러한 상승은 암호화폐 시장의 불안정성과 관련이 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 및 보안 관련 업종의 반응 여부 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_a04b15a1",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "다우 선물 하락, 세일즈포스 및 비트코인 급락",
+      "preview_ko": "엔비디아의 상원 청문회가 예정됐다.",
+      "published_at": "2026-12-03T13:19:00Z",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5",
+      "summary_ko": [
+        "다우 선물이 하락하고 있으며, 세일즈포스와 비트코인도 급락하고 있다.",
+        "엔비디아의 CEO가 상원 청문회에 출석할 예정이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 대한 직접적인 연결 고리 약함"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_57ee505d",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "주식 시장, 5%에 대한 우려",
+      "preview_ko": "시장에 대한 우려가 커지고 있다.",
+      "published_at": "2026-12-03T12:31:03Z",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTTFkVUNsUUJQZzR4Ums2cXJ3V0J4dnBlaGp1eGZvSlhYY2pINzhYbjlYTlk4a0FmLTU0cjdVQ0tXU2oxMkFPSXE3X0JfMnpvZkw5c28yNlBuc09wOWRVYTVONUdOcGMzTkFvcUxuTDhZUQ?oc=5",
+      "summary_ko": [
+        "주식 시장이 5%에 대한 우려로 불안정한 모습을 보이고 있다.",
+        "이러한 우려는 투자자들에게 영향을 미치고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 대한 직접적인 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e933cb10",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "옵션 시장, 울트라 클린 주식의 급등 예측",
+      "preview_ko": "옵션 시장의 움직임이 주목받고 있다.",
+      "published_at": "2026-12-03T12:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVhTlVpSmNyVzNfVmxOWjJHdmpOZEN2N3FrZ3VRT0syeTU0TURVYW01MDk2Ui0xLWlJajRsYU9LRzZ6Z0twOWRSN0owSHh6RHdWWWxZNjltOWJ6eXVaRDdqWWdzUnlvbGZpajV5akwzbU10d00zQUJhdDBINlBqSWFhYnN1YkhjM2ZVcUtCcHVfNWlHdTV0WHZUU0ltUndiUDl6bHBR?oc=5",
+      "summary_ko": [
+        "옵션 시장이 울트라 클린 주식의 급등을 예측하고 있다.",
+        "이러한 예측은 투자자들에게 중요한 신호가 될 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 대한 직접적인 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_11a07068",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
+      "preview_ko": "",
+      "published_at": "2026-12-03T12:27:50Z",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZllVZFlBV0FiSVdCa1B4YUZNWlJhT1lSYXhRQnVldWU0VkJINmtzSzY0NWh0ZnpreDV2cDB2VmIwY3lScjlEX0Y0SUpnLXg0ZHZXLVlLUHdOZWlWOGlWdUxoZnhpaFlVU0NxcDE3a00xMGdrV0QtTDlfQkJ5LVMwbU9fN3J6NnVzbTJXMGhFS2hXSk5zUU00ZzhpMlVsZzBMWGlyYUpJQjUyUFZsZVJHcDJHQWMwZw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7626734b",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "최근 은퇴자, 주식 시장 하락에 대한 우려",
+      "preview_ko": "주식 시장의 하락에 대한 우려가 커지고 있다.",
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM21LTjdGZm41ZEd4dko4Rkw1TzlMcS1VM2FXeG1rUU9zeENWemZXNmdxbE5ZN2d5WXN6SmwtUTZONjlPVjdSNVJpeFByWGNwQVloTUtGdldIeWZKMTVnZWNfNmc3ZXBUUk5mNWQ5NGR6QURveTVFNUdiSUVuU29EZlN6X0Qzc2tLX0hlcklzNmthMS1Gd0tub0VnZjkxdzlBYlNHMkN5NXhDb3JFVmZHVmRrNG5QSG5WbjNpRg?oc=5",
+      "summary_ko": [
+        "최근 은퇴자들이 주식 시장 하락에 대한 우려를 표명하고 있다.",
+        "이러한 우려는 투자자들에게 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 대한 직접적인 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e474947f",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "월가의 두려움 지표 급락, 안정된 주식 시장 신호",
+      "preview_ko": "월가의 두려움 지표가 급락하며 안정 신호를 보인다.",
+      "published_at": "2026-12-03T11:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHBDTk8zWS1ZZVUydUxBRUR3MVNDSTY0ZWkteGRXbGE3TWpnQjhiX0NzdVAyVDZxTWo2enhLTmNhNjF4aEpKR29WOWFGbWhhcTI0bmUyUlRKdmktelY0c1FzWEFadHVYYUpiY195V1NYeGs2a2cwN3pqdnRXSEpLS3oyWTBUR1hEMjZ4eGxfUlI0X1hncTRTZl9kRDk0a3E0dkFxcGIwYTAyVUVGOWtpWE1Najk4Z09PLUNHTHJhQ2o2YVlVQ0NJSzdGazM?oc=5",
+      "summary_ko": [
+        "월가의 두려움 지표가 급락하며 주식 시장의 안정 신호가 나타났다.",
+        "이는 투자자들에게 긍정적인 신호로 해석될 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 주식 시장의 안정세 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0ad54437",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 주식 하락, 기업 실적 우려 증가",
+      "preview_ko": "미국 주식 하락이 기업 실적에 대한 우려를 반영한다.",
+      "published_at": "2026-12-03T10:02:53Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWFKNjJjd255a0FIT09PUTdRV3pMMDMtT2lSLWprLVBYQXlfaGRXUE5WUUx5cU5renBvWHJ1Q0ZRMWpaUjRMSl9YMXRCLTNoWWI3emZ4TmlxU1kyMVYwUThQMzBkYzg2MkNpam1Nem4tcDJaTFN4ajRtdi1telpXdmo1RkswQkItdXZnLUFGT002azNEQlhaaUNpN0tNbGlFYlNabl9qRDBjbUNfUDBuaw?oc=5",
+      "summary_ko": [
+        "미국 주식의 하락이 기업 실적에 대한 우려를 나타내고 있다.",
+        "투자자들은 실적 강세에 대한 경계감을 보이고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 대형주 실적에 대한 우려 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_35e239d0",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "트럼프, 금리 인하 촉구",
+      "preview_ko": "트럼프가 금리 인하를 촉구하는 기사.",
+      "published_at": "2026-12-03T20:59:35Z",
+      "source": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTBGdVJSUFgxdzlVNGhfVHEydC1LdE5wMmZBYnpQai1HV2szcVlxRVhfZGY2QzBoY0ozZ283eVAwbExpR1QxelowRDlHZW1ubU5KM2hoX2VVQ2lqb2hHbVp3SmlGOXBWbjhTWW55dEZkT3pieVFOR1VNWXlidVJlVVdnbjVzRW8?oc=5",
+      "summary_ko": [
+        "트럼프가 금리 인하를 촉구하는 발언을 했다.",
+        "이는 시장에 영향을 미칠 수 있는 발언이다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리 동향 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9402c11d",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 10년물 국채 수익률 5.09% 돌파",
+      "preview_ko": "미국 10년물 국채 수익률이 5.09%를 초과했다.",
+      "published_at": "2026-12-03T16:11:17Z",
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CdHQ2SFJWemxaa1Rubnl6ZlVFUy01Nl9rZ1hzVUVLelVCOEVsSlAwcV9iNnhjNmFDMVc3NHJFWDdYYVY2VmJvS1FiZ2E0NU5oaG9wdVp3WEczTTFkYlVmNjhxc09fT0JwejNXZUFBZDNkRUkwQlRB?oc=5",
+      "summary_ko": [
+        "미국 10년물 국채 수익률이 5.09%를 초과했다.",
+        "이는 금리 인상 우려를 반영한 결과로 보인다.",
+        "국채 수익률 상승은 한국 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 채권 시장의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 +0bp"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_183dfa3b",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "달러 강세, 금리 인상 기대감 반영",
+      "preview_ko": "달러가 금리 인상 기대감으로 강세를 보이고 있다.",
+      "published_at": "2026-12-03T16:02:23Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2FTSlc4NzQ0NkZGN2hPNWx6VHlpU3JPLVNQOE5aaTZFczh0bHFHd1pSNlMtOFFoLV9jdVh4UzZESGJOSkVBeUFOOEwzQ0U0aW5nZFF1RnFmOEttZmhiRk82R0hFSW1PMHJERV9GQk9OUkNUVjY1aEhIUS1zcXY4R0ZpLVBSMUdCY1NCRm1rdVo5cGJOZDNCUGhCSVhOUQ?oc=5",
+      "summary_ko": [
+        "달러가 연준의 금리 인상 기대감으로 강세를 보이고 있다.",
+        "안전자산으로서의 매력도 상승하고 있다.",
+        "이는 한국 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "원/달러 환율이 달러 강세를 반영해 오르는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_5e86fdda",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금값, 약한 고용 데이터로 급등",
+      "preview_ko": "약한 고용 데이터로 금값이 급등했다.",
+      "published_at": "2026-12-03T15:06:00Z",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YNF9GNjZHYmJ2bG1sbDNRSDRpSWhmVGJGZHF4WTB0MDBJdUMxeGk0TlVjQlE1YXJTQlhuR2xYaF9qY2lSMlRHQlBsY0xnUVc3VXVwbTJfbTZ4dmdZOG9NUS1MRDNGS0ZfcklGUndRVmpINXhkSWc?oc=5",
+      "summary_ko": [
+        "금값이 약한 고용 데이터로 인해 급등했다.",
+        "이는 금리에 대한 우려를 완화시킨 것으로 보인다.",
+        "한국 금 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 금 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_e2b75f86",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 실업수당 청구 건수 181,000건으로 감소",
+      "preview_ko": "미국 실업수당 청구 건수가 감소했다.",
+      "published_at": "2026-12-03T14:55:00Z",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EVHhMcnJrVGlaNC1FLW9KWHJWekZycUF3VThYLWg2S2NoRDBVRWFFS2l1MXo5eFV0a3RiNXA2Mkl0R28tRlZ6TFpRVmxXNmZVdl83cEVtRzVtZGRRVjNza3EzTWVVYXd6NU1xQlJ3RWxlb3VOTUE?oc=5",
+      "summary_ko": [
+        "미국의 실업수당 청구 건수가 181,000건으로 감소했다.",
+        "이는 1960년대 이후 최저 수준이다.",
+        "한국 고용 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 고용 지표의 변동성을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c2b4cdb4",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "달러, 21개월 만에 최고치 도달",
+      "preview_ko": "달러가 21개월 만에 최고치를 기록했다.",
+      "published_at": "2026-12-03T14:32:52Z",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT1lZNVpLSk1lTUhNdkhmcnQ3Y0tfV3ZsSE9fLVBqdkk0akRhVnVPMWNRaXV3OTdqU0YxeEJyT2F2M3Exd3ozanBXNjlrTHJKNmZFSzBYVXlMQVZ0WGUxUTloR3FrYVNJZV92ZmpjWjk5NjJueTI2aXBaNXV2WkplT0x5S1k0a1lkUThUQnJnRnFkLU1OT0FWWkVPaXl0TjZwY0hWOExhZGVMM0lGRkpxTVBWMXFuWDFlTzBZa0lrYnJVYms?oc=5",
+      "summary_ko": [
+        "달러가 강한 수익률과 중동 긴장으로 인해 최고치를 기록했다.",
+        "이는 글로벌 시장에 영향을 미칠 수 있다.",
+        "한국 시장에도 부정적 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "원/달러 환율이 달러 강세를 반영해 오르는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_35e05fc6",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 고용 데이터 발표 후 국채 수익률 하락",
+      "preview_ko": "고용 데이터 발표 후 국채 수익률이 하락했다.",
+      "published_at": "2026-12-03T13:41:00Z",
+      "source": "Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX0l1RTlBMUd4d1RZNWNVQ09Ed3dJakZLQ2gzdGhMUzZkTkRyZkdoWjhGajdFd1l1OWZqRkZSeHhQdE5HTXdZVnpmeHh4OF9MMDVwV0lBSVFJd1hpNHNQM0J0N2paLTZRbEdJTXpCUkkxdFJWNi1ZSlQ4Y29VNjQtWG9OZEtXR25sVWtn?oc=5",
+      "summary_ko": [
+        "고용 데이터 발표 후 미국 국채 수익률이 하락했다.",
+        "이는 금리 인상 우려가 완화된 것으로 해석된다.",
+        "한국 채권 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 채권 시장의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 +0bp"
+      ],
+      "coverage": 2
+    }
+  ],
+  "calendar_actuals": [],
+  "total_batches": 15,
+  "failed_batches": 0,
+  "picked": [
+    "n_35e05fc6",
+    "n_9402c11d",
+    "n_ef6a308c",
+    "n_0e98b135",
+    "n_fbc1b23c",
+    "n_ca164566",
+    "n_5c9635a6",
+    "n_f937e373"
+  ],
+  "notes": [
+    "4 summaries replaced by titles: numbers not in article"
+  ],
+  "llm_usage": {
+    "gpt-4o-mini": 57430,
+    "gpt-5.5": 11047
+  }
+}
