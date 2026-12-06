@@ -1,0 +1,634 @@
+{
+  "schema_version": "1.1",
+  "run_date": "2026-12-07",
+  "weekday_ko": "월",
+  "us_session": "2026-12-04",
+  "us_market_closed": false,
+  "generated_at": "2026-12-06T21:22:28Z",
+  "run_status": "OK",
+  "banner": null,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "symbol": "^NDX",
+      "group": "index",
+      "required": true,
+      "value": 26895.39,
+      "unit": null,
+      "change": -715.6,
+      "change_pct": -2.59,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        27065.43,
+        27523.77,
+        27367.56,
+        27610.99,
+        26895.39
+      ],
+      "as_of": "2026-12-04T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형 비금융 기업 100개의 흐름을 보는 지수입니다. 국내 기술주와의 연결을 살펴보는 관찰 지표입니다."
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "symbol": "NQ=F",
+      "group": "futures",
+      "required": true,
+      "value": 26937.75,
+      "unit": null,
+      "change": -718.75,
+      "change_pct": -2.6,
+      "change_bp": null,
+      "contract": "2026-12",
+      "spark": [
+        27100.5,
+        27563.25,
+        27415.0,
+        27656.5,
+        26937.75
+      ],
+      "as_of": "2026-12-04T21:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "나스닥100 근월물 선물입니다. 미국장 마감 이후 분위기 변화를 보여주며, 현물과 기준 시각이 다를 수 있습니다."
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "symbol": "^GSPC",
+      "group": "index",
+      "required": true,
+      "value": 7297.07,
+      "unit": null,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07
+      ],
+      "as_of": "2026-12-04T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형주 시장 전반의 흐름을 확인하는 지수입니다."
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "symbol": "ES=F",
+      "group": "futures",
+      "required": true,
+      "value": 7305.0,
+      "unit": null,
+      "change": -110.5,
+      "change_pct": -1.49,
+      "change_bp": null,
+      "contract": "2026-12",
+      "spark": [
+        7351.0,
+        7415.25,
+        7414.75,
+        7415.5,
+        7305.0
+      ],
+      "as_of": "2026-12-04T21:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 근월물 선물입니다. 미국장 마감 이후에도 달라지는 시장 분위기를 볼 수 있습니다."
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "symbol": "^VIX",
+      "group": "volatility",
+      "required": true,
+      "value": 21.67,
+      "unit": null,
+      "change": 3.21,
+      "change_pct": 17.39,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        21.96,
+        19.26,
+        18.38,
+        18.46,
+        21.67
+      ],
+      "as_of": "2026-12-04T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 옵션 가격으로 계산한 시장의 예상 변동성입니다. 하락이 국내장 상승을 보장하지는 않습니다."
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "symbol": "^TNX",
+      "group": "rates",
+      "required": true,
+      "value": 5.02,
+      "unit": "%",
+      "change": -0.054,
+      "change_pct": null,
+      "change_bp": -5,
+      "contract": null,
+      "spark": [
+        4.92,
+        5.05,
+        5.08,
+        5.08,
+        5.02
+      ],
+      "as_of": "2026-12-04T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 10년 만기 국채 수익률입니다. 변화는 bp로 표시하며, 3bp는 0.03%포인트입니다."
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "symbol": "KRW=X",
+      "group": "fx",
+      "required": true,
+      "value": 1318.08,
+      "unit": "원",
+      "change": -7.5,
+      "change_pct": -0.57,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        1331.47,
+        1323.98,
+        1327.48,
+        1325.58,
+        1318.08
+      ],
+      "as_of": "2026-12-04T22:25:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "1달러당 원화 가격입니다. 값이 오르면 원화 약세를 뜻합니다. 역외 시세 기준이며 기준 시각을 함께 표시합니다."
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "symbol": "^SOX",
+      "group": "sector",
+      "required": false,
+      "value": 9362.48,
+      "unit": null,
+      "change": -639.81,
+      "change_pct": -6.4,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        9438.71,
+        9883.19,
+        9626.8,
+        10002.29,
+        9362.48
+      ],
+      "as_of": "2026-12-04T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 반도체 업종 지수입니다. 국내 반도체 업종과의 연결을 관찰하는 데 초점을 둡니다."
+    }
+  ],
+  "sentiment": {
+    "source": "VIX",
+    "vix": 21.67,
+    "score": 15,
+    "label": "극도의 공포",
+    "label_en": "EXTREME FEAR",
+    "method": "vix_percentile_252d_v0",
+    "note_ko": "VIX 기반 자체 산출 · CNN Fear & Greed 아님"
+  },
+  "outlook": {
+    "direction": "gap_down",
+    "strong": true,
+    "basis_ko": "반도체(SOX) −6.40% · 한국 ETF(EWY) −4.58% · VIX +17.39%",
+    "hit_rate": 0.853,
+    "test_days": 34,
+    "calibrated": "2026-12-02",
+    "method": "sox_ewy_vix_ols_v1",
+    "note_ko": "시가 이후 장중 흐름은 밤사이 지표로 예측하기 어렵습니다."
+  },
+  "calendar": {
+    "released": [
+      {
+        "time_utc": "2026-12-04T13:30:00Z",
+        "event": "Average Hourly Earnings m/m",
+        "event_ko": "평균 시간당 임금(전월비)",
+        "importance": "high",
+        "forecast": "0.3%",
+        "previous": "0.4%",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "고용"
+      },
+      {
+        "time_utc": "2026-12-04T13:30:00Z",
+        "event": "Non-Farm Employment Change",
+        "event_ko": "비농업 고용 변화",
+        "importance": "high",
+        "forecast": "92K",
+        "previous": "165K",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "고용"
+      },
+      {
+        "time_utc": "2026-12-04T13:30:00Z",
+        "event": "Unemployment Rate",
+        "event_ko": "실업률",
+        "importance": "high",
+        "forecast": "4.1%",
+        "previous": "4.1%",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "고용"
+      },
+      {
+        "time_utc": "2026-12-04T15:00:00Z",
+        "event": "Prelim UoM Consumer Sentiment",
+        "event_ko": "미시간대 소비자심리(예비)",
+        "importance": "medium",
+        "forecast": "53.4",
+        "previous": "51.0",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "소비"
+      },
+      {
+        "time_utc": "2026-12-04T15:00:00Z",
+        "event": "Prelim UoM Inflation Expectations",
+        "event_ko": "미시간대 기대인플레이션(예비)",
+        "importance": "medium",
+        "forecast": null,
+        "previous": "4.3%",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "물가"
+      }
+    ],
+    "upcoming": [],
+    "status": "ok"
+  },
+  "news": [
+    {
+      "id": "n_4d770de7",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 국채, 고용 및 연준 전망",
+      "preview_ko": "미국 국채와 고용, 연준 전망에 대한 분석.",
+      "published_at": "2026-12-06T12:45:00Z",
+      "source": "Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdWN2WjhCZzAtQ21UX1BOb1dxSUhHckw2NDZlNjZYZ1ltMHE2aXpZS2w2RlVYaFF1cHhrRVFLZ3ZzdmhuckM3dUpyOGFwZ3JVbm13dENpUEMwaUpKbmNlVWkyV2RleHhSdzkwdXBsbVNQSDIzaFZrRlYyMEozZkJaM1h3TVhwRkpDZHJXTzNWNGt3RUhVZmwyOEhRZnl5T1d0MUozN2ZrbEVzdm5QeWNMdU1oUGlTQ0c5aXFjYWhQTkhkTlBTSmVPRmg1am4wZUk?oc=5",
+      "summary_ko": [
+        "미국 국채 수익률과 고용 지표가 연준의 정책에 영향을 미칠 것으로 보인다.",
+        "금리 인상 우려가 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 채권 시장의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 −5bp"
+      ],
+      "coverage": 4
+    },
+    {
+      "id": "n_c1a6376c",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI와 금리에 대한 우려",
+      "preview_ko": "AI와 금리가 주식 시장에 미치는 영향 분석.",
+      "published_at": "2026-12-06T14:00:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "summary_ko": [
+        "AI의 시장과 경제에서의 역할이 커지고 있다.",
+        "이는 고용, 인플레이션, 금리에 큰 영향을 미친다.",
+        "투자자들은 이러한 요소들을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 증시에서 AI 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [
+        "나스닥100 −2.59%",
+        "S&P 500 −1.47%"
+      ],
+      "coverage": 3
+    },
+    {
+      "id": "n_511a1d0d",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 주식 급락, 투자자 대응 방안은?",
+      "preview_ko": "인공지능 관련 주식들이 급락하고 있다.",
+      "published_at": "2026-12-06T17:58:02Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZDNiMFFudTJYNWh4SGtOQ3FNRmlOYnk4OG9QcnhnY1d5cC1KZDVWT2ZOUzRrc3Fxc1R4S05IR3FvQlNiSnYyNUJlZG9WZHZLTmR2OEVBUE5rSGZoVXlqX2pDU1pNS1RxLVVTZFpHbm1YVVlLdF9nbGVXZlpqXzhrQml4RG80dWJIa0xrWkZ2di1ZVERHcDdCNXczYWRuZVUzSUp5VjVBS1BnUGZTT3FkODlJOEw?oc=5",
+      "summary_ko": [
+        "인공지능 관련 주식들이 급락세를 보이고 있다.",
+        "투자자들은 현재 상황에서 어떤 대응을 해야 할지 고민하고 있다.",
+        "AI 주식의 향후 전망에 대한 분석이 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 AI 관련 주식의 반응을 주목할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "필라델피아 반도체 −6.40%"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "n_679634e4",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "브로드컴 실적 전망, 반등 가능성은?",
+      "preview_ko": "브로드컴의 실적 발표를 앞두고 있다.",
+      "published_at": "2026-12-06T18:45:05Z",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV3N0LVZKRkNLUWRMS1NqdjRsZkJPc2w2WUhOZmRKWkRBZFVRRTU4emw5RmlFdy12Wk9USjZHUkxVTnZwdk9uMDlydUJwMEQ4OGpHMGJxQmlLdllKVGZtb09fVTQwZjVHcnliSFpRaklCc2RIMTd4OVN2RnJjcXVTT2pzUkkyMGpqVkNxLVIzanJuTnMtUjFRS0cyd3ktaHE1QkZzT0FOcWdtdGVOcVFEY2J3WTNlYjBLV2RnTHBSVkM2RXgwTnhodg?oc=5",
+      "summary_ko": [
+        "브로드컴의 실적 발표가 임박했다.",
+        "투자자들은 주가 반등 여부에 주목하고 있다.",
+        "실적 결과에 따라 주가가 크게 변동할 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 실적 발표에 대한 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "AVGO"
+      ],
+      "moves_ko": [
+        "AVGO −7.82%"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "n_29200d88",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 10-Q 지연, 투자자 불안 증대",
+      "preview_ko": "엔비디아 CEO의 의회 증언에 대한 불안이 커지고 있다.",
+      "published_at": "2026-12-05T21:18:36Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "summary_ko": [
+        "엔비디아의 10-Q 보고서 지연이 투자자들의 불안을 가중시키고 있다.",
+        "CEO 젠슨 황의 의회 증언이 공식 회계와 일치할지에 대한 우려가 있다.",
+        "투자자들은 향후 엔비디아의 재무 상태에 대한 불확실성을 느끼고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아의 불안 요소를 반영해 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [
+        "NVDA −7.81%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_10196f4d",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "OECD, AI 매각이 글로벌 성장 저해 경고",
+      "preview_ko": "OECD가 글로벌 성장 전망을 하향 조정했다.",
+      "published_at": "2026-12-04T13:57:27Z",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "summary_ko": [
+        "OECD는 AI 매각이 글로벌 경제 성장에 부정적인 영향을 미칠 수 있다고 경고했다.",
+        "인플레이션과 높은 부채가 경제에 부담을 줄 것으로 예상된다.",
+        "이러한 경고는 한국 경제에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 경제 성장 전망에 대한 우려가 커질지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_32c232bb",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "CITIC 증권: 금리 인상 임박",
+      "preview_ko": "미국 국채 수익률의 변화 예측 기사입니다.",
+      "published_at": "2026-12-06T18:11:03Z",
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2xKb0NjdHZtQ3B6WUUtaUtmbml5eGE0MnBfTUQ2UXFEYWIwQmUybjVUdTlkZjdrRTNqaFpkVUJ2RHdkY0JTSmlqSDRYNlVyMWJSNHF3LXRmNEtWeWN0NDJFN095RVA2NEx4d2lYVTE4cGNoQk1jSUozNUxDbm0yLUJfZlFxSWFJcGJWQS15TkhqR182V295RVMyM09rYWFwRFpQbkYzcThiR2c?oc=5",
+      "summary_ko": [
+        "CITIC 증권은 금리 인상이 임박했다고 전했습니다.",
+        "2027년까지 미국 국채 수익률의 변화를 예측하고 있습니다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응을 확인할 필요가 있음."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_712e2b62",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "토큰화된 엔비디아 주식 4% 상승",
+      "preview_ko": "토큰화된 엔비디아 주식이 상승세를 보이고 있다.",
+      "published_at": "2026-12-06T18:30:42Z",
+      "source": "CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWxKS29aVkFDaDMzX3pGV3RfSFJocW9UOVlPVnRWUy1ESHRDQXNJTGJ3XzJUVEU2MWlIX2F1MzZnb0lwSUdrSGJqd0NGVi1iWWM0RlpyLW90VnhCR1RQVlVrMFZQak1MaVFyT21Ub20wcEJtbU5LNFgwX1pKUTMtdU9xWTFJQ1R0bXRGZ2t6YzF4WndRdGhhTWktRWRaR3NFMXc?oc=5",
+      "summary_ko": [
+        "토큰화된 엔비디아 주식이 4% 상승했다.",
+        "이는 엔비디아 주식에 대한 긍정적인 시장 반응을 나타낸다.",
+        "투자자들은 이 추세가 지속될지 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 상승세를 따라가는지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "LLY",
+      "name": "Eli Lilly",
+      "change_pct": 2.38,
+      "theme": "바이오 · 비만치료제",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "207940",
+          "name": "삼성바이오로직스",
+          "link": "same_theme",
+          "relation_ko": "바이오 업종"
+        },
+        {
+          "code": "068270",
+          "name": "셀트리온",
+          "link": "same_theme",
+          "relation_ko": "바이오 업종"
+        },
+        {
+          "code": "087010",
+          "name": "펩트론",
+          "link": "same_theme",
+          "relation_ko": "비만치료제 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    }
+  ],
+  "themes_rule_ko": "S&P 500(−1.47%)보다 1%p 이상 오른 종목만",
+  "briefing": {
+    "direction": "gap_down",
+    "direction_ko": "갭하락 우세",
+    "confidence": "high",
+    "headline_ko": [
+      "미 기술주 급락,",
+      "반도체 먼저 확인"
+    ],
+    "headline_emphasis": "반도체",
+    "points": [
+      {
+        "title_ko": "위험회피",
+        "text_ko": "나스닥100과 S&P 500이 동반 약세를 보였습니다."
+      },
+      {
+        "title_ko": "금리변수",
+        "text_ko": "미국 10년물은 −5bp, VIX는 21.67입니다."
+      },
+      {
+        "title_ko": "국내연결",
+        "text_ko": "필라델피아 반도체 약세로 국내 AI주를 관찰합니다."
+      }
+    ],
+    "focus_chips": [
+      {
+        "label": "반도체",
+        "anchor": "#news"
+      },
+      {
+        "label": "바이오 · 비만치료제",
+        "anchor": "#themes"
+      }
+    ],
+    "risks_ko": [
+      "고용 지표 공백 속 금리와 AI 우려가 이어질지 확인합니다."
+    ],
+    "source": "gpt-5.5",
+    "label": "참고용"
+  },
+  "sources": [
+    {
+      "name": "yfinance",
+      "items": [
+        "NDX",
+        "NQ",
+        "SPX",
+        "ES",
+        "VIX",
+        "US10Y",
+        "USDKRW",
+        "SOX",
+        "themes"
+      ]
+    },
+    {
+      "name": "KRX 상장 목록(FinanceDataReader)",
+      "items": [
+        "themes"
+      ]
+    },
+    {
+      "name": "Forex Factory",
+      "items": [
+        "calendar"
+      ]
+    },
+    {
+      "name": "CNBC Top News RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "CNBC Markets RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "MarketWatch Top Stories RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - US stocks RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - Fed / rates RSS",
+      "items": [
+        "news"
+      ]
+    }
+  ],
+  "warnings": []
+}
