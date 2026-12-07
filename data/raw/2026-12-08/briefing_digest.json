@@ -1,0 +1,219 @@
+{
+  "run_date": "2026-12-08",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 26454.18,
+      "unit": null,
+      "change_pct": -1.64,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 26503.5,
+      "unit": null,
+      "change_pct": -1.61,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7222.54,
+      "unit": null,
+      "change_pct": -1.02,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7230.75,
+      "unit": null,
+      "change_pct": -1.02,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 23.37,
+      "unit": null,
+      "change_pct": 7.84,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 5.0,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": -2
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1312.63,
+      "unit": "원",
+      "change_pct": -0.29,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 8991.85,
+      "unit": null,
+      "change_pct": -3.96,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 13,
+    "label": "극도의 공포",
+    "vix": 23.37
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "엔비디아 주가 급락, 중국 비밀 거래 드러나",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "NVDA −5.72%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 하락을 따라 약세로 출발하는지 확인."
+      }
+    },
+    {
+      "title_ko": "S&P 500, 나스닥 100, 다우 선물 하락",
+      "category": "theme_earnings",
+      "importance": 4,
+      "moves_ko": [
+        "나스닥100 −1.64%",
+        "S&P 500 −1.02%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 미국 시장 하락에 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "테슬라, 스페이스X 합병 종료로 10.7% 하락",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "TSLA −10.36%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 기술주가 테슬라 하락에 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "국채, 고용 보고서 반영하며 안정세 유지",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 −2bp"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응 확인."
+      }
+    },
+    {
+      "title_ko": "엔비디아 주도 반도체 주식 급락",
+      "category": "theme_earnings",
+      "importance": 4,
+      "moves_ko": [
+        "필라델피아 반도체 −3.96%",
+        "NVDA −5.72%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 급락을 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "달러, 연준 금리 인상 예상에 따라 약세",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [
+        "원 / 달러 −0.29%"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "원/달러 환율의 변동성 확인."
+      }
+    },
+    {
+      "title_ko": "마이크론 주가 하락 이유",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "MU −6.73%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 마이크론 하락을 따라 약세로 출발하는지 확인."
+      }
+    },
+    {
+      "title_ko": "채권 투자자, 연준 금리 인상 대비",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응 확인."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "META",
+      "change_pct": 3.98,
+      "theme": "디지털 광고 · 플랫폼"
+    },
+    {
+      "us_ticker": "AAPL",
+      "change_pct": 1.04,
+      "theme": "스마트폰 부품"
+    },
+    {
+      "us_ticker": "GOOGL",
+      "change_pct": 0.83,
+      "theme": "인터넷 플랫폼 · 클라우드"
+    },
+    {
+      "us_ticker": "ASML",
+      "change_pct": 0.77,
+      "theme": "EUV 노광"
+    },
+    {
+      "us_ticker": "LLY",
+      "change_pct": 0.31,
+      "theme": "바이오 · 비만치료제"
+    },
+    {
+      "us_ticker": "VST",
+      "change_pct": 0.12,
+      "theme": "원전 · 전력"
+    }
+  ],
+  "outlook": {
+    "direction": "gap_down",
+    "strong": true
+  }
+}

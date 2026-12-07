@@ -1,0 +1,39 @@
+{
+  "direction": "gap_down",
+  "direction_ko": "갭하락 우세",
+  "confidence": "high",
+  "headline_ko": [
+    "미 기술주 급락,",
+    "반도체부터 확인."
+  ],
+  "headline_emphasis": "반도체",
+  "points": [
+    {
+      "title_ko": "위험회피",
+      "text_ko": "나스닥100 −1.64%, VIX 23.37로 공포가 커졌습니다."
+    },
+    {
+      "title_ko": "금리환율",
+      "text_ko": "미국 10년물 −2bp, 원 / 달러 −0.29%였습니다."
+    },
+    {
+      "title_ko": "국내연결",
+      "text_ko": "필라델피아 반도체 −3.96%로 반도체 약세를 관찰합니다."
+    }
+  ],
+  "focus_chips": [
+    {
+      "label": "반도체",
+      "anchor": "#news"
+    },
+    {
+      "label": "스마트폰 부품",
+      "anchor": "#themes"
+    }
+  ],
+  "risks_ko": [
+    "엔비디아와 마이크론 하락 여파가 이어지는지 확인합니다."
+  ],
+  "source": "gpt-5.5",
+  "label": "참고용"
+}

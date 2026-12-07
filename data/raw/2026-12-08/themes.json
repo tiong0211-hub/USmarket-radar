@@ -1,0 +1,269 @@
+{
+  "themes": [
+    {
+      "us_ticker": "META",
+      "name": "Meta Platforms",
+      "change_pct": 3.98,
+      "theme": "디지털 광고 · 플랫폼",
+      "momentum_ko": "메타의 새로운 AI 기기가 투자자들을 매료시키고 있다.",
+      "related_news_ids": [
+        "n_e792cdef"
+      ],
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-11-10"
+    },
+    {
+      "us_ticker": "AAPL",
+      "name": "Apple",
+      "change_pct": 1.04,
+      "theme": "스마트폰 부품",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "011070",
+          "name": "LG이노텍",
+          "link": "supplier",
+          "relation_ko": "카메라모듈"
+        },
+        {
+          "code": "090460",
+          "name": "비에이치",
+          "link": "supplier",
+          "relation_ko": "FPCB"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "GOOGL",
+      "name": "Alphabet",
+      "change_pct": 0.83,
+      "theme": "인터넷 플랫폼 · 클라우드",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "competitor",
+          "relation_ko": "검색광고"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "플랫폼광고"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-11-24"
+    },
+    {
+      "us_ticker": "ASML",
+      "name": "ASML ADR",
+      "change_pct": 0.77,
+      "theme": "EUV 노광",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "101490",
+          "name": "에스앤에스텍",
+          "link": "same_theme",
+          "relation_ko": "블랭크마스크"
+        },
+        {
+          "code": "036810",
+          "name": "에프에스티",
+          "link": "same_theme",
+          "relation_ko": "펠리클"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "LLY",
+      "name": "Eli Lilly",
+      "change_pct": 0.31,
+      "theme": "바이오 · 비만치료제",
+      "momentum_ko": "엘리 릴리가 성장 계획에 대해 설명했다.",
+      "related_news_ids": [
+        "n_f9056aad",
+        "n_7f8c41d6"
+      ],
+      "kr_stocks": [
+        {
+          "code": "207940",
+          "name": "삼성바이오로직스",
+          "link": "same_theme",
+          "relation_ko": "바이오 업종"
+        },
+        {
+          "code": "068270",
+          "name": "셀트리온",
+          "link": "same_theme",
+          "relation_ko": "바이오 업종"
+        },
+        {
+          "code": "087010",
+          "name": "펩트론",
+          "link": "same_theme",
+          "relation_ko": "비만치료제 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "VST",
+      "name": "Vistra",
+      "change_pct": 0.12,
+      "theme": "원전 · 전력",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "034020",
+          "name": "두산에너빌리티",
+          "link": "same_theme",
+          "relation_ko": "원전 기자재"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    }
+  ],
+  "proposals": [],
+  "auto": [
+    {
+      "us_ticker": "AVGO",
+      "name": "Broadcom",
+      "theme": "AI 반도체 · HBM",
+      "kr_stocks": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "link": "same_theme",
+          "relation_ko": "AI수요"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "same_theme",
+          "relation_ko": "AI수요"
+        }
+      ],
+      "reviewed": "2026-11-10",
+      "news_ids": [
+        "n_62176b38"
+      ]
+    },
+    {
+      "us_ticker": "GOOGL",
+      "name": "Alphabet",
+      "theme": "인터넷 플랫폼 · 클라우드",
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "competitor",
+          "relation_ko": "검색광고"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "플랫폼광고"
+        }
+      ],
+      "reviewed": "2026-11-24",
+      "news_ids": [
+        "n_86e4a951"
+      ]
+    },
+    {
+      "us_ticker": "INTC",
+      "name": "Intel",
+      "theme": "파운드리 · 첨단 공정",
+      "kr_stocks": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "competitor",
+          "relation_ko": "파운드리"
+        }
+      ],
+      "reviewed": "2026-11-09",
+      "news_ids": [
+        "n_910067d6"
+      ]
+    },
+    {
+      "us_ticker": "META",
+      "name": "Meta Platforms",
+      "theme": "디지털 광고 · 플랫폼",
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        }
+      ],
+      "reviewed": "2026-11-10",
+      "news_ids": [
+        "n_acf96c12"
+      ]
+    },
+    {
+      "us_ticker": "ORCL",
+      "name": "Oracle",
+      "theme": "클라우드 · 기업용 소프트웨어",
+      "kr_stocks": [
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        },
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        }
+      ],
+      "reviewed": "2026-11-12",
+      "news_ids": [
+        "n_34cd832a"
+      ]
+    }
+  ],
+  "listing_checked": true,
+  "rule_ko": "S&P 500(−1.02%)보다 1%p 이상 오른 종목만",
+  "excluded": [],
+  "notes": []
+}

@@ -1,0 +1,699 @@
+{
+  "schema_version": "1.1",
+  "run_date": "2026-12-08",
+  "weekday_ko": "화",
+  "us_session": "2026-12-07",
+  "us_market_closed": false,
+  "generated_at": "2026-12-07T21:22:59Z",
+  "run_status": "OK",
+  "banner": null,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "symbol": "^NDX",
+      "group": "index",
+      "required": true,
+      "value": 26454.18,
+      "unit": null,
+      "change": -441.21,
+      "change_pct": -1.64,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        27523.77,
+        27367.56,
+        27610.99,
+        26895.39,
+        26454.18
+      ],
+      "as_of": "2026-12-07T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형 비금융 기업 100개의 흐름을 보는 지수입니다. 국내 기술주와의 연결을 살펴보는 관찰 지표입니다."
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "symbol": "NQ=F",
+      "group": "futures",
+      "required": true,
+      "value": 26503.5,
+      "unit": null,
+      "change": -434.25,
+      "change_pct": -1.61,
+      "change_bp": null,
+      "contract": "2026-12",
+      "spark": [
+        27563.25,
+        27415.0,
+        27656.5,
+        26937.75,
+        26503.5
+      ],
+      "as_of": "2026-12-07T21:10:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "나스닥100 근월물 선물입니다. 미국장 마감 이후 분위기 변화를 보여주며, 현물과 기준 시각이 다를 수 있습니다."
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "symbol": "^GSPC",
+      "group": "index",
+      "required": true,
+      "value": 7222.54,
+      "unit": null,
+      "change": -74.53,
+      "change_pct": -1.02,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54
+      ],
+      "as_of": "2026-12-07T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형주 시장 전반의 흐름을 확인하는 지수입니다."
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "symbol": "ES=F",
+      "group": "futures",
+      "required": true,
+      "value": 7230.75,
+      "unit": null,
+      "change": -74.25,
+      "change_pct": -1.02,
+      "change_bp": null,
+      "contract": "2026-12",
+      "spark": [
+        7415.25,
+        7414.75,
+        7415.5,
+        7305.0,
+        7230.75
+      ],
+      "as_of": "2026-12-07T21:10:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 근월물 선물입니다. 미국장 마감 이후에도 달라지는 시장 분위기를 볼 수 있습니다."
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "symbol": "^VIX",
+      "group": "volatility",
+      "required": true,
+      "value": 23.37,
+      "unit": null,
+      "change": 1.7,
+      "change_pct": 7.84,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        19.26,
+        18.38,
+        18.46,
+        21.67,
+        23.37
+      ],
+      "as_of": "2026-12-07T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 옵션 가격으로 계산한 시장의 예상 변동성입니다. 하락이 국내장 상승을 보장하지는 않습니다."
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "symbol": "^TNX",
+      "group": "rates",
+      "required": true,
+      "value": 5.0,
+      "unit": "%",
+      "change": -0.018,
+      "change_pct": null,
+      "change_bp": -2,
+      "contract": null,
+      "spark": [
+        5.05,
+        5.08,
+        5.08,
+        5.02,
+        5.0
+      ],
+      "as_of": "2026-12-07T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 10년 만기 국채 수익률입니다. 변화는 bp로 표시하며, 3bp는 0.03%포인트입니다."
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "symbol": "KRW=X",
+      "group": "fx",
+      "required": true,
+      "value": 1312.63,
+      "unit": "원",
+      "change": -3.76,
+      "change_pct": -0.29,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        1323.98,
+        1327.48,
+        1325.58,
+        1316.39,
+        1312.63
+      ],
+      "as_of": "2026-12-07T21:20:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "1달러당 원화 가격입니다. 값이 오르면 원화 약세를 뜻합니다. 역외 시세 기준이며 기준 시각을 함께 표시합니다."
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "symbol": "^SOX",
+      "group": "sector",
+      "required": false,
+      "value": 8991.85,
+      "unit": null,
+      "change": -370.63,
+      "change_pct": -3.96,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        9883.19,
+        9626.8,
+        10002.29,
+        9362.48,
+        8991.85
+      ],
+      "as_of": "2026-12-07T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 반도체 업종 지수입니다. 국내 반도체 업종과의 연결을 관찰하는 데 초점을 둡니다."
+    }
+  ],
+  "sentiment": {
+    "source": "VIX",
+    "vix": 23.37,
+    "score": 13,
+    "label": "극도의 공포",
+    "label_en": "EXTREME FEAR",
+    "method": "vix_percentile_252d_v0",
+    "note_ko": "VIX 기반 자체 산출 · CNN Fear & Greed 아님"
+  },
+  "outlook": {
+    "direction": "gap_down",
+    "strong": true,
+    "basis_ko": "반도체(SOX) −3.96% · 한국 ETF(EWY) −2.65% · VIX +7.84%",
+    "hit_rate": 0.853,
+    "test_days": 34,
+    "calibrated": "2026-12-02",
+    "method": "sox_ewy_vix_ols_v1",
+    "note_ko": "시가 이후 장중 흐름은 밤사이 지표로 예측하기 어렵습니다."
+  },
+  "calendar": {
+    "released": [],
+    "upcoming": [],
+    "status": "ok"
+  },
+  "news": [
+    {
+      "id": "n_f8353fa7",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아 주가 급락, 중국 비밀 거래 드러나",
+      "preview_ko": "엔비디아 주가가 급락한 이유를 다룬 기사입니다.",
+      "published_at": "2026-12-07T19:02:09Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEZER0xUVEViRG1sZFZqZ015NU81RkdBWTV1LXRnRTNpOURRRnRTTHY1QnVoVXBWN24tQzBTSWdRQVJjR0RjR2hLYnN6cjBLendaNnhENkpwMTdmeExOd050TFl1LU5INHAzYnpTc0tYVDhXS1habGlNQll4VnRmQjJZSF9rN0tSNFV3eUh5YWk5dXhwVVNYRmh3bnAxLTg?oc=5",
+      "summary_ko": [
+        "엔비디아 주가가 급락하며, 중국과의 비밀 거래가 드러났습니다.",
+        "이와 관련해 이사회가 제소당했습니다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 하락을 따라 약세로 출발하는지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [
+        "NVDA −5.72%"
+      ],
+      "coverage": 5
+    },
+    {
+      "id": "n_b6835aa3",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "S&P 500, 나스닥 100, 다우 선물 하락",
+      "preview_ko": "투자자들이 반도체 실적과 연준 결정을 기다린다.",
+      "published_at": "2026-12-07T13:22:25Z",
+      "source": "InsuranceNewsNet",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNC1rSzlNVVFwZHh5MGpnRkZYeWs4Qm02aHltZlBwdkc1cXJLOU93Z2NhMk1aWmg1SThmdTBjVDVEM1RCMXdKaFhNZ2UtbnZHWWVrdXcwREtjdTRYbnRqY19ZQ0NTRV9yeWR3UVZVX2ZUMkl2TnIwTlFWREg2MjI5cklhUXdPWHJNb3Q2N295VW9IeVZhYmlPZTdZa011ZXlfZnNzRVVySnhTNmVBSkRTNjNpMmZqZmZZd2dMWkc2RnMzeS1HZkNWS0dLNnFTaFpGc1pN?oc=5",
+      "summary_ko": [
+        "S&P 500, 나스닥 100, 다우 선물이 하락했다.",
+        "투자자들은 반도체 실적 발표와 연준의 결정을 기다리고 있다.",
+        "시장 불확실성이 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 미국 시장 하락에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "나스닥100 −1.64%",
+        "S&P 500 −1.02%"
+      ],
+      "coverage": 4
+    },
+    {
+      "id": "n_eb9c54ad",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "테슬라, 스페이스X 합병 종료로 10.7% 하락",
+      "preview_ko": "테슬라 주가가 10.7% 급락했습니다.",
+      "published_at": "2026-12-07T17:34:30Z",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHFMemZ3bDBOamU1UGxHU0NDY0R6SG9zWk1qOEZFUEhtaHducmRYLUR5aHBHb05FSzZOMk5vc1p0SDl1c0IzaTcxV3k1RklsdW1vZFlkaGlBU1pvYUdHNXlHc1NvaGZ4b0RlS0pYQmk5aEkyTVBlUzRBODZyaFlaUGxXeGtRR3YzdXhZemR0OFdZemZjMnk2cGhxYzBjT2RydzF4aTNfejF0Q3pjS0RXX2ZiNFQtTE0?oc=5",
+      "summary_ko": [
+        "테슬라 주가가 10.7% 하락했다.",
+        "스페이스X와의 합병 논의가 종료된 영향이다.",
+        "기술주가 다시 타격을 받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 기술주가 테슬라 하락에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "TSLA"
+      ],
+      "moves_ko": [
+        "TSLA −10.36%"
+      ],
+      "coverage": 4
+    },
+    {
+      "id": "n_36bd8de0",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "국채, 고용 보고서 반영하며 안정세 유지",
+      "preview_ko": "국채가 고용 보고서 반영하며 안정세를 보이고 있습니다.",
+      "published_at": "2026-12-07T20:35:47Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVldLNlp3eDRkTjE4aHVXRW84N1lLY0xXZHJhUnZ0VlpzcEJIcVBsa0FyOW9fWXN0M3c2UHEtSGRPaWFramVOZm8zNWtkbTZoTmZqU2ZaUi0wNUZPNWxLUDFCaDl2NzlnN3VWczhQR1hSSkRhUTJxZWpKQ2RVcXRNWlh6bGFHWElNQ3pHSlcxZGc0X1FOME8yaFdtTnFyRENDZ2VhenRyY0NuTkxVWGJmTFlNbw?oc=5",
+      "summary_ko": [
+        "국채가 최근 고용 보고서의 영향을 반영하며 안정세를 유지하고 있습니다.",
+        "이는 금리 전망에 긍정적인 신호로 해석될 수 있습니다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 −2bp"
+      ],
+      "coverage": 3
+    },
+    {
+      "id": "n_08ddabfb",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "엔비디아 주도 반도체 주식 급락",
+      "preview_ko": "엔비디아가 반도체 주식의 급락을 이끌었다.",
+      "published_at": "2026-12-07T13:36:44Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTlVINk1mSmRMRWRXeU50bDlSLXNERTFHdDNsUS1jVTdhLU01cHByZzlnWU1UX3pNd19WTUlSLVh2MkFwRzVHRlRFeVpxd3J6YWN0QnJZaE00TURvWjduZy1FWHZNeEt4czktWXZKUVF4bW93cXhmSmZxZ2RDUHZuTXQzSElNaFBkczdJY3VwaEstTXNpUE44?oc=5",
+      "summary_ko": [
+        "미국 증시에서 나스닥과 S&P 500 선물이 하락했다.",
+        "엔비디아가 반도체 주식의 급락을 주도하고, 테슬라 주가도 급락했다.",
+        "투자자들은 반도체 실적과 연준의 결정을 기다리고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 급락을 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "NVDA",
+        "TSLA"
+      ],
+      "moves_ko": [
+        "필라델피아 반도체 −3.96%",
+        "NVDA −5.72%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_b70d99ad",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "달러, 연준 금리 인상 예상에 따라 약세",
+      "preview_ko": "달러가 연준의 금리 인상 예상에 따라 약세를 보이고 있습니다.",
+      "published_at": "2026-12-07T20:38:12Z",
+      "source": "Realnews Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWJ6LU5EbHFVQjZTazZYWmNpUVhhcXB3UDBvTTJJM01ZaWVEMHFzYjRGQXVlWXJIbG1xT0wzT2cta1B0M1hYdVpmdnh4ai1fTzBZOXptczhiMUU5dFM4MXdXcUFkV1FncmR3OHJxNU0wbXkxN0dXbEhURmNsZm1QMm40TUNzdkEzZHhnOFJSSlBOTmc?oc=5",
+      "summary_ko": [
+        "달러가 연준의 금리 인상 예상에 따라 약세를 보이고 있습니다.",
+        "이는 글로벌 환율에 영향을 미칠 수 있습니다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "원/달러 환율의 변동성 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "원 / 달러 −0.29%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_21418c92",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "마이크론 주가 하락 이유",
+      "preview_ko": "마이크론 주가 하락의 원인을 분석한 기사입니다.",
+      "published_at": "2026-12-07T19:29:22Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3VzYVVPV1BYY2pUNW9CcERQYUt0VkdJcnU4aF9FdkRmNmNOQ2pkVDdsVnR0bzk4S0lzV1hmdnFQYm0yVzZtY0JSQkRCNUpKTnlYRmZGcHVHU1NwZHVJOFFYSDFDdE5NbjM4aGNpYUJUNzlRMTcyOHZPVmoxcTJvd0hjWVFSSkNwM2hadEhob0E0WVJlalVYRVh3?oc=5",
+      "summary_ko": [
+        "마이크론 주가가 하락한 이유를 다루고 있습니다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 마이크론 하락을 따라 약세로 출발하는지 확인."
+      },
+      "us_tickers": [
+        "MU"
+      ],
+      "moves_ko": [
+        "MU −6.73%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_e927867f",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "채권 투자자, 연준 금리 인상 대비",
+      "preview_ko": "채권 투자자들이 연준의 금리 인상에 대비하고 있습니다.",
+      "published_at": "2026-12-07T18:23:49Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BsWjczajBuazdKdXJUNmlYYk9hOVhVdnFJMmpWWE95WXR6akpieWoyNmh2d0tBQjcyaFVuSHRHQ2NDamEwOFJMVlNJZENNT3lKWnJSX0pScTRPQ2paVEFaaFF4TWI3TGZvZFFmNHRUTlRpVU5ycG1iMG5ISGlhSFIxdGZoNXh5RE5sQkotSkJKMGM2dGc5ZlI1dTNucERkSEt4NFF3?oc=5",
+      "summary_ko": [
+        "채권 투자자들이 연준의 금리 인상에 대비하고 있습니다.",
+        "이는 채권 시장의 변동성을 높일 수 있습니다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 3
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "META",
+      "name": "Meta Platforms",
+      "change_pct": 3.98,
+      "theme": "디지털 광고 · 플랫폼",
+      "momentum_ko": "메타의 새로운 AI 기기가 투자자들을 매료시키고 있다.",
+      "related_news_ids": [
+        "n_e792cdef"
+      ],
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-11-10"
+    },
+    {
+      "us_ticker": "AAPL",
+      "name": "Apple",
+      "change_pct": 1.04,
+      "theme": "스마트폰 부품",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "011070",
+          "name": "LG이노텍",
+          "link": "supplier",
+          "relation_ko": "카메라모듈"
+        },
+        {
+          "code": "090460",
+          "name": "비에이치",
+          "link": "supplier",
+          "relation_ko": "FPCB"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "GOOGL",
+      "name": "Alphabet",
+      "change_pct": 0.83,
+      "theme": "인터넷 플랫폼 · 클라우드",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "competitor",
+          "relation_ko": "검색광고"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "플랫폼광고"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-11-24"
+    },
+    {
+      "us_ticker": "ASML",
+      "name": "ASML ADR",
+      "change_pct": 0.77,
+      "theme": "EUV 노광",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "101490",
+          "name": "에스앤에스텍",
+          "link": "same_theme",
+          "relation_ko": "블랭크마스크"
+        },
+        {
+          "code": "036810",
+          "name": "에프에스티",
+          "link": "same_theme",
+          "relation_ko": "펠리클"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "LLY",
+      "name": "Eli Lilly",
+      "change_pct": 0.31,
+      "theme": "바이오 · 비만치료제",
+      "momentum_ko": "엘리 릴리가 성장 계획에 대해 설명했다.",
+      "related_news_ids": [
+        "n_f9056aad",
+        "n_7f8c41d6"
+      ],
+      "kr_stocks": [
+        {
+          "code": "207940",
+          "name": "삼성바이오로직스",
+          "link": "same_theme",
+          "relation_ko": "바이오 업종"
+        },
+        {
+          "code": "068270",
+          "name": "셀트리온",
+          "link": "same_theme",
+          "relation_ko": "바이오 업종"
+        },
+        {
+          "code": "087010",
+          "name": "펩트론",
+          "link": "same_theme",
+          "relation_ko": "비만치료제 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "VST",
+      "name": "Vistra",
+      "change_pct": 0.12,
+      "theme": "원전 · 전력",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "034020",
+          "name": "두산에너빌리티",
+          "link": "same_theme",
+          "relation_ko": "원전 기자재"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    }
+  ],
+  "themes_rule_ko": "S&P 500(−1.02%)보다 1%p 이상 오른 종목만",
+  "briefing": {
+    "direction": "gap_down",
+    "direction_ko": "갭하락 우세",
+    "confidence": "high",
+    "headline_ko": [
+      "미 기술주 급락,",
+      "반도체부터 확인."
+    ],
+    "headline_emphasis": "반도체",
+    "points": [
+      {
+        "title_ko": "위험회피",
+        "text_ko": "나스닥100 −1.64%, VIX 23.37로 공포가 커졌습니다."
+      },
+      {
+        "title_ko": "금리환율",
+        "text_ko": "미국 10년물 −2bp, 원 / 달러 −0.29%였습니다."
+      },
+      {
+        "title_ko": "국내연결",
+        "text_ko": "필라델피아 반도체 −3.96%로 반도체 약세를 관찰합니다."
+      }
+    ],
+    "focus_chips": [
+      {
+        "label": "반도체",
+        "anchor": "#news"
+      },
+      {
+        "label": "스마트폰 부품",
+        "anchor": "#themes"
+      }
+    ],
+    "risks_ko": [
+      "엔비디아와 마이크론 하락 여파가 이어지는지 확인합니다."
+    ],
+    "source": "gpt-5.5",
+    "label": "참고용"
+  },
+  "sources": [
+    {
+      "name": "yfinance",
+      "items": [
+        "NDX",
+        "NQ",
+        "SPX",
+        "ES",
+        "VIX",
+        "US10Y",
+        "USDKRW",
+        "SOX",
+        "themes"
+      ]
+    },
+    {
+      "name": "KRX 상장 목록(FinanceDataReader)",
+      "items": [
+        "themes"
+      ]
+    },
+    {
+      "name": "Forex Factory",
+      "items": [
+        "calendar"
+      ]
+    },
+    {
+      "name": "CNBC Top News RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "CNBC Markets RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "MarketWatch Top Stories RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - US stocks RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - Fed / rates RSS",
+      "items": [
+        "news"
+      ]
+    }
+  ],
+  "warnings": []
+}
