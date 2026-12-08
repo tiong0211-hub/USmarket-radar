@@ -86,6 +86,23 @@
     ]
   },
   {
+    "us_ticker": "MSFT",
+    "name": "Microsoft",
+    "theme": "클라우드 · 소프트웨어",
+    "kr_stocks": [
+      {
+        "code": "035420",
+        "name": "NAVER",
+        "link": "same_theme",
+        "relation_ko": "클라우드AI"
+      }
+    ],
+    "reviewed": "2026-12-09",
+    "news_ids": [
+      "n_cb815d8e"
+    ]
+  },
+  {
     "us_ticker": "ORCL",
     "name": "Oracle",
     "theme": "클라우드 · 기업용 소프트웨어",

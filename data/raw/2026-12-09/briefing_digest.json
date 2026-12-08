@@ -1,0 +1,225 @@
+{
+  "run_date": "2026-12-09",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 26691.38,
+      "unit": null,
+      "change_pct": 0.9,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 26689.5,
+      "unit": null,
+      "change_pct": 0.75,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7257.08,
+      "unit": null,
+      "change_pct": 0.48,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7255.75,
+      "unit": null,
+      "change_pct": 0.34,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 21.69,
+      "unit": null,
+      "change_pct": -6.75,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 5.0,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": 0
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1318.72,
+      "unit": "원",
+      "change_pct": 0.21,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 8933.82,
+      "unit": null,
+      "change_pct": -0.65,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 16,
+    "label": "극도의 공포",
+    "vix": 21.69
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [
+    {
+      "event_ko": "FOMC Economic Projections",
+      "time_kst": "04:00",
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "event_ko": "FOMC 성명",
+      "time_kst": "04:00",
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "event_ko": "연방기금금리 결정",
+      "time_kst": "04:00",
+      "forecast": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "event_ko": "FOMC 기자회견",
+      "time_kst": "04:30",
+      "forecast": null,
+      "previous": null
+    }
+  ],
+  "top_news": [
+    {
+      "title_ko": "기술주 반등으로 월가 지수 상승",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 +0.90%",
+        "S&P 500 +0.48%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 월가의 긍정적인 흐름을 따라 상승하는지 확인"
+      }
+    },
+    {
+      "title_ko": "미국 10년물 국채 수익률 5% 초과, 연준 결정 대기",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 +0bp"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "달러, 21개월 최고치 근처에서 유지",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "원 / 달러 +0.21%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "원/달러 환율이 달러 강세를 반영해 오르는지 확인"
+      }
+    },
+    {
+      "title_ko": "연준, 금리 인상 지속할 가능성",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리 인상에 따른 금융주 반응 확인."
+      }
+    },
+    {
+      "title_ko": "엔비디아, 주식 시장에 압박 가할 가능성",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아의 영향으로 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "중국 CEO, 엔비디아 기술 전환 음모로 기소",
+      "category": "geopolitics_commodities",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 엔비디아 관련 뉴스에 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "테슬라, 10% 하락 지속하며 나스닥 고전",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 및 전기차 업종의 시초가에 미치는 영향 확인"
+      }
+    },
+    {
+      "title_ko": "인플레이션 정점 도달 가능성 분석",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 물가 상승률 및 금리 동향 확인."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "MSFT",
+      "change_pct": 3.99,
+      "theme": "클라우드 · 소프트웨어"
+    },
+    {
+      "us_ticker": "ORCL",
+      "change_pct": 2.51,
+      "theme": "클라우드 · 기업용 소프트웨어"
+    },
+    {
+      "us_ticker": "VRT",
+      "change_pct": 2.33,
+      "theme": "데이터센터 · 전력 인프라"
+    },
+    {
+      "us_ticker": "META",
+      "change_pct": 1.54,
+      "theme": "디지털 광고 · 플랫폼"
+    }
+  ],
+  "outlook": {
+    "direction": "flat",
+    "strong": false
+  }
+}
