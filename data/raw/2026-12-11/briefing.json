@@ -1,0 +1,39 @@
+{
+  "direction": "gap_down",
+  "direction_ko": "갭하락 우세",
+  "confidence": "high",
+  "headline_ko": [
+    "미 기술주 급락,",
+    "반도체부터 확인."
+  ],
+  "headline_emphasis": "반도체",
+  "points": [
+    {
+      "title_ko": "위험회피",
+      "text_ko": "나스닥100 −3.25%, 공포 심리가 커진 상황."
+    },
+    {
+      "title_ko": "환율부담",
+      "text_ko": "원 / 달러 +0.84%, 외국인 수급을 관찰."
+    },
+    {
+      "title_ko": "국내연결",
+      "text_ko": "필라델피아 반도체 −4.69%, 반도체 약세 확인."
+    }
+  ],
+  "focus_chips": [
+    {
+      "label": "반도체",
+      "anchor": "#news"
+    },
+    {
+      "label": "AI 반도체 · HBM",
+      "anchor": "#themes"
+    }
+  ],
+  "risks_ko": [
+    "VIX 26.34로 변동성 확대가 이어지는지 주의."
+  ],
+  "source": "gpt-5.5",
+  "label": "참고용"
+}
