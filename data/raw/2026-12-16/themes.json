@@ -3,13 +3,13 @@
     {
       "us_ticker": "ORCL",
       "name": "Oracle",
-      "change_pct": 9.07,
+      "change_pct": 9.86,
       "theme": "클라우드 · 기업용 소프트웨어",
-      "momentum_ko": "오라클이 클라우드 매출 증가로 실적을 초과 달성했다.",
+      "momentum_ko": "오라클의 재정적 어려움이 AI 거래에 불확실성을 더하고 있다.",
       "related_news_ids": [
-        "n_e8af214b",
-        "n_9fd4ddf9",
-        "n_52aabd4c"
+        "n_3cea6322",
+        "n_1836c56a",
+        "n_39dadd9c"
       ],
       "kr_stocks": [
         {
@@ -31,7 +31,7 @@
     {
       "us_ticker": "CEG",
       "name": "Constellation Energy",
-      "change_pct": 3.52,
+      "change_pct": 2.79,
       "theme": "원전 · 전력",
       "momentum_ko": "",
       "related_news_ids": [],
@@ -53,56 +53,24 @@
       "mapping_reviewed": null
     },
     {
-      "us_ticker": "MU",
-      "name": "Micron",
-      "change_pct": 3.18,
-      "theme": "메모리 반도체",
-      "momentum_ko": "S&P 500이 1% 하락하며 시장에 영향 미쳐.",
-      "related_news_ids": [
-        "n_3bbf8a58"
-      ],
-      "kr_stocks": [
-        {
-          "code": "000660",
-          "name": "SK하이닉스",
-          "link": "competitor",
-          "relation_ko": "메모리 경쟁"
-        },
-        {
-          "code": "005930",
-          "name": "삼성전자",
-          "link": "competitor",
-          "relation_ko": "메모리 경쟁"
-        }
-      ],
-      "mapping_source": "theme_map.yaml",
-      "mapping_reviewed": null
-    },
-    {
-      "us_ticker": "GEV",
-      "name": "GE Vernova",
-      "change_pct": 2.58,
-      "theme": "데이터센터 · 전력 인프라",
+      "us_ticker": "AMD",
+      "name": "AMD",
+      "change_pct": 1.78,
+      "theme": "AI 반도체 · HBM",
       "momentum_ko": "",
       "related_news_ids": [],
       "kr_stocks": [
         {
-          "code": "267260",
-          "name": "HD현대일렉트릭",
-          "link": "same_theme",
-          "relation_ko": "동일 업종"
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "supplier",
+          "relation_ko": "HBM 공급"
         },
         {
-          "code": "298040",
-          "name": "효성중공업",
+          "code": "000660",
+          "name": "SK하이닉스",
           "link": "same_theme",
-          "relation_ko": "동일 업종"
-        },
-        {
-          "code": "010120",
-          "name": "LS ELECTRIC",
-          "link": "same_theme",
-          "relation_ko": "동일 테마"
+          "relation_ko": "HBM 테마"
         }
       ],
       "mapping_source": "theme_map.yaml",
@@ -111,7 +79,7 @@
     {
       "us_ticker": "VST",
       "name": "Vistra",
-      "change_pct": 2.35,
+      "change_pct": 1.43,
       "theme": "원전 · 전력",
       "momentum_ko": "",
       "related_news_ids": [],
@@ -129,12 +97,10 @@
     {
       "us_ticker": "TSLA",
       "name": "Tesla",
-      "change_pct": 2.12,
+      "change_pct": 1.0,
       "theme": "전기차 · 2차전지",
-      "momentum_ko": "테슬라가 유럽연합의 보조 운전 시스템 승인을 받았다.",
-      "related_news_ids": [
-        "n_dd927a81"
-      ],
+      "momentum_ko": "",
+      "related_news_ids": [],
       "kr_stocks": [
         {
           "code": "373220",
@@ -151,40 +117,33 @@
       ],
       "mapping_source": "theme_map.yaml",
       "mapping_reviewed": null
-    }
-  ],
-  "proposals": [
+    },
     {
-      "us_ticker": "ORCL",
-      "name": "Oracle",
-      "change_pct": 9.07,
-      "theme": "클라우드 · 기업용 소프트웨어",
-      "is_new_theme": true,
-      "kr_candidates": [
+      "us_ticker": "NVO",
+      "name": "Novo Nordisk ADR",
+      "change_pct": 0.96,
+      "theme": "바이오 · 비만치료제",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
         {
-          "name": "삼성에스디에스",
-          "code": "018260",
-          "link_type": "same_theme",
-          "relation_ko": "클라우드",
-          "rationale_ko": "삼성에스디에스는 기업용 클라우드 전환·운영 서비스와 데이터센터 기반 클라우드 서비스를 제공해 오라클의 클라우드·기업용 소프트웨어 본업과 수요 동인을 공유한다.",
-          "confidence": "medium"
+          "code": "128940",
+          "name": "한미약품",
+          "link": "same_theme",
+          "relation_ko": "비만치료제 테마"
         },
         {
-          "name": "NAVER",
-          "code": "035420",
-          "link_type": "same_theme",
-          "relation_ko": "클라우드",
-          "rationale_ko": "NAVER는 NAVER Cloud를 통해 퍼블릭 클라우드와 AI 클라우드 서비스를 제공해 오라클의 클라우드 인프라 사업과 같은 클라우드 수요에 노출된다.",
-          "confidence": "medium"
+          "code": "087010",
+          "name": "펩트론",
+          "link": "same_theme",
+          "relation_ko": "비만치료제 테마"
         }
       ],
-      "news_ids": [
-        "n_e8af214b",
-        "n_9fd4ddf9",
-        "n_52aabd4c"
-      ]
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
     }
   ],
+  "proposals": [],
   "auto": [
     {
       "us_ticker": "AVGO",
@@ -316,9 +275,7 @@
     }
   ],
   "listing_checked": true,
-  "rule_ko": "S&P 500(−0.31%)보다 1%p 이상 오른 종목만",
+  "rule_ko": "S&P 500(−1.30%)보다 1%p 이상 오른 종목만",
   "excluded": [],
-  "notes": [
-    "ORCL: commented on #5"
-  ]
+  "notes": []
 }

@@ -1,9 +1,9 @@
 {
   "direction": "gap_down",
-  "strong": false,
-  "basis_ko": "반도체(SOX) +0.84% · 한국 ETF(EWY) −13.97% · VIX +3.17%",
-  "hit_rate": 0.828,
-  "test_days": 157,
+  "strong": true,
+  "basis_ko": "반도체(SOX) −0.52% · 한국 ETF(EWY) −14.45% · VIX +3.21%",
+  "hit_rate": 0.853,
+  "test_days": 34,
   "calibrated": "2026-12-02",
   "method": "sox_ewy_vix_ols_v1",
   "note_ko": "시가 이후 장중 흐름은 밤사이 지표로 예측하기 어렵습니다."

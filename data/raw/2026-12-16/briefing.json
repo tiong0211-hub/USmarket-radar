@@ -1,24 +1,24 @@
 {
   "direction": "gap_down",
   "direction_ko": "갭하락 우세",
-  "confidence": "medium",
+  "confidence": "high",
   "headline_ko": [
-    "S&P 500 하락,",
-    "반도체 약세 확인."
+    "미 증시 하락,",
+    "반도체 먼저 확인"
   ],
   "headline_emphasis": "반도체",
   "points": [
     {
       "title_ko": "위험회피",
-      "text_ko": "S&P 500 −0.31%, 나스닥100 +0.16%."
+      "text_ko": "VIX 상승과 극도의 공포가 부담입니다."
     },
     {
-      "title_ko": "금리환율",
-      "text_ko": "미국 10년물 −1bp, 원 / 달러 +1.3%."
+      "title_ko": "달러강세",
+      "text_ko": "원 / 달러 상승이 외국인 수급 변수입니다."
     },
     {
       "title_ko": "국내연결",
-      "text_ko": "오라클 호조 뒤 IT와 메모리 반도체 관찰."
+      "text_ko": "엔비디아 하락 뒤 반도체 약세를 관찰합니다."
     }
   ],
   "focus_chips": [
@@ -32,7 +32,7 @@
     }
   ],
   "risks_ko": [
-    "오늘 밤 22:30 소매판매 발표 전 변동성 확대를 관찰."
+    "오늘 밤 근원 소매판매 발표를 확인합니다."
   ],
   "source": "gpt-5.5",
   "label": "참고용"

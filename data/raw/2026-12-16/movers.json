@@ -4,239 +4,239 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "kind": "stock",
-      "close": 121.03,
-      "change_pct": -2.1
+      "close": 119.22,
+      "change_pct": -3.56
     },
     {
       "symbol": "TSM",
       "name": "TSMC ADR",
       "kind": "stock",
-      "close": 319.6,
-      "change_pct": -1.11
+      "close": 317.41,
+      "change_pct": -1.79
     },
     {
       "symbol": "GEV",
       "name": "GE Vernova",
       "kind": "stock",
-      "close": 721.71,
-      "change_pct": 2.58
+      "close": 706.16,
+      "change_pct": 0.37
     },
     {
       "symbol": "LLY",
       "name": "Eli Lilly",
       "kind": "stock",
-      "close": 1358.64,
-      "change_pct": -0.35
+      "close": 1347.48,
+      "change_pct": -1.16
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
       "kind": "stock",
-      "close": 329.08,
-      "change_pct": -1.08
+      "close": 327.68,
+      "change_pct": -1.5
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
       "kind": "stock",
-      "close": 370.26,
-      "change_pct": 2.12
+      "close": 366.18,
+      "change_pct": 1.0
     },
     {
       "symbol": "MU",
       "name": "Micron",
       "kind": "stock",
-      "close": 763.15,
-      "change_pct": 3.18
+      "close": 743.26,
+      "change_pct": 0.49
     },
     {
       "symbol": "AMD",
       "name": "AMD",
       "kind": "stock",
-      "close": 409.84,
-      "change_pct": 0.33
+      "close": 415.79,
+      "change_pct": 1.78
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials",
       "kind": "stock",
-      "close": 292.8,
-      "change_pct": -1.5
+      "close": 290.13,
+      "change_pct": -2.4
     },
     {
       "symbol": "ASML",
       "name": "ASML ADR",
       "kind": "stock",
-      "close": 1290.18,
-      "change_pct": 1.46
+      "close": 1271.99,
+      "change_pct": 0.03
     },
     {
       "symbol": "VRT",
       "name": "Vertiv",
       "kind": "stock",
-      "close": 172.5,
-      "change_pct": 1.13
+      "close": 168.22,
+      "change_pct": -1.38
     },
     {
       "symbol": "ETN",
       "name": "Eaton",
       "kind": "stock",
-      "close": 310.9,
-      "change_pct": -2.06
+      "close": 306.34,
+      "change_pct": -3.5
     },
     {
       "symbol": "CEG",
       "name": "Constellation Energy",
       "kind": "stock",
-      "close": 244.01,
-      "change_pct": 3.52
+      "close": 242.28,
+      "change_pct": 2.79
     },
     {
       "symbol": "VST",
       "name": "Vistra",
       "kind": "stock",
-      "close": 130.6,
-      "change_pct": 2.35
+      "close": 129.42,
+      "change_pct": 1.43
     },
     {
       "symbol": "NVO",
       "name": "Novo Nordisk ADR",
       "kind": "stock",
-      "close": 39.28,
-      "change_pct": -0.58
+      "close": 39.89,
+      "change_pct": 0.96
     },
     {
       "symbol": "ALB",
       "name": "Albemarle",
       "kind": "stock",
-      "close": 78.14,
-      "change_pct": -0.04
+      "close": 76.77,
+      "change_pct": -1.8
     },
     {
       "symbol": "BA",
       "name": "Boeing",
       "kind": "stock",
-      "close": 151.48,
-      "change_pct": 0.2
+      "close": 150.17,
+      "change_pct": -0.66
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "kind": "stock",
-      "close": 429.95,
-      "change_pct": 0.41
+      "close": 422.28,
+      "change_pct": -1.38
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
       "kind": "stock",
-      "close": 255.12,
-      "change_pct": 0.72
+      "close": 250.87,
+      "change_pct": -0.95
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
       "kind": "stock",
-      "close": 266.29,
-      "change_pct": -0.11
+      "close": 262.57,
+      "change_pct": -1.51
     },
     {
       "symbol": "META",
       "name": "Meta Platforms",
       "kind": "stock",
-      "close": 668.05,
-      "change_pct": 1.35
+      "close": 657.72,
+      "change_pct": -0.22
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
       "kind": "stock",
-      "close": 352.27,
-      "change_pct": 1.19
+      "close": 349.95,
+      "change_pct": 0.53
     },
     {
       "symbol": "ORCL",
       "name": "Oracle",
       "kind": "stock",
-      "close": 107.54,
-      "change_pct": 9.07
+      "close": 108.32,
+      "change_pct": 9.86
     },
     {
       "symbol": "PLTR",
       "name": "Palantir",
       "kind": "stock",
-      "close": 178.9,
-      "change_pct": 1.71
+      "close": 177.96,
+      "change_pct": 1.18
     },
     {
       "symbol": "INTC",
       "name": "Intel",
       "kind": "stock",
-      "close": 51.92,
-      "change_pct": 0.12
+      "close": 51.32,
+      "change_pct": -1.04
     },
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
       "kind": "stock",
-      "close": 148.01,
-      "change_pct": -0.23
+      "close": 145.98,
+      "change_pct": -1.6
     },
     {
       "symbol": "SOXX",
       "name": "반도체",
       "kind": "etf",
-      "close": 130.11,
-      "change_pct": 0.58
+      "close": 128.4,
+      "change_pct": -0.74
     },
     {
       "symbol": "XLK",
       "name": "기술",
       "kind": "etf",
-      "close": 153.21,
-      "change_pct": 0.01
+      "close": 152.0,
+      "change_pct": -0.78
     },
     {
       "symbol": "XLU",
       "name": "유틸리티",
       "kind": "etf",
-      "close": 42.25,
-      "change_pct": 0.24
+      "close": 41.89,
+      "change_pct": -0.62
     },
     {
       "symbol": "XLE",
       "name": "에너지",
       "kind": "etf",
-      "close": 57.87,
-      "change_pct": -0.71
+      "close": 56.96,
+      "change_pct": -2.26
     },
     {
       "symbol": "XBI",
       "name": "바이오",
       "kind": "etf",
-      "close": 155.96,
-      "change_pct": 0.05
+      "close": 155.01,
+      "change_pct": -0.56
     },
     {
       "symbol": "URA",
       "name": "우라늄/원전",
       "kind": "etf",
-      "close": 28.55,
-      "change_pct": -0.59
+      "close": 28.61,
+      "change_pct": -0.38
     },
     {
       "symbol": "LIT",
       "name": "2차전지",
       "kind": "etf",
-      "close": 54.02,
-      "change_pct": -0.04
+      "close": 53.89,
+      "change_pct": -0.28
     },
     {
       "symbol": "EWY",
       "name": "한국",
       "kind": "etf",
-      "close": 119.99,
-      "change_pct": -13.97
+      "close": 119.32,
+      "change_pct": -14.45
     }
   ],
   "notes": []
