@@ -1,0 +1,229 @@
+{
+  "run_date": "2026-12-16",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 25993.54,
+      "unit": null,
+      "change_pct": 0.16,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 26246.25,
+      "unit": null,
+      "change_pct": 1.0,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 6962.6,
+      "unit": null,
+      "change_pct": -0.31,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7025.75,
+      "unit": null,
+      "change_pct": 0.49,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 25.39,
+      "unit": null,
+      "change_pct": 3.17,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 4.85,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": -1
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1340.58,
+      "unit": "원",
+      "change_pct": 1.3,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 8960.49,
+      "unit": null,
+      "change_pct": 0.84,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 8,
+    "label": "극도의 공포",
+    "vix": 25.39
+  },
+  "calendar_released": [
+    {
+      "event_ko": "근원 생산자물가(전월비)",
+      "actual": null,
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "event_ko": "생산자물가(전월비)",
+      "actual": null,
+      "forecast": "-0.1%",
+      "previous": "0.3%"
+    }
+  ],
+  "calendar_upcoming": [
+    {
+      "event_ko": "근원 소매판매(전월비)",
+      "time_kst": "22:30",
+      "forecast": "-0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "event_ko": "소매판매(전월비)",
+      "time_kst": "22:30",
+      "forecast": "0.0%",
+      "previous": "0.2%"
+    }
+  ],
+  "top_news": [
+    {
+      "title_ko": "S&P 500, 초기 상승 후 1.2% 하락",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "S&P 500 −0.31%",
+        "나스닥100 +0.16%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장이 미국 증시 하락을 반영해 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "오라클, 클라우드 매출 80% 증가로 실적 호조",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "ORCL +9.07%",
+        "MU +3.18%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 업종의 오라클 실적 발표 후 반응 여부 확인"
+      }
+    },
+    {
+      "title_ko": "반도체 시장의 영향력 지속",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "필라델피아 반도체 +0.84%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 약세로 출발하는지 확인."
+      }
+    },
+    {
+      "title_ko": "미국 주식 시장의 변동성",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "CBOE VIX +3.17%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 관련 업종의 주가가 영향을 받을 가능성 확인."
+      }
+    },
+    {
+      "title_ko": "연준, 금리 인상 단행",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리에 미치는 영향을 확인"
+      }
+    },
+    {
+      "title_ko": "AI 붐, 미국 인플레이션에 영향",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 물가 상승 압력에 대한 우려가 커질 수 있다."
+      }
+    },
+    {
+      "title_ko": "엔비디아, 중국에 AI 칩 수출 중단",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종의 엔비디아 수출 중단 영향 여부 확인"
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "ORCL",
+      "change_pct": 9.07,
+      "theme": "클라우드 · 기업용 소프트웨어"
+    },
+    {
+      "us_ticker": "CEG",
+      "change_pct": 3.52,
+      "theme": "원전 · 전력"
+    },
+    {
+      "us_ticker": "MU",
+      "change_pct": 3.18,
+      "theme": "메모리 반도체"
+    },
+    {
+      "us_ticker": "GEV",
+      "change_pct": 2.58,
+      "theme": "데이터센터 · 전력 인프라"
+    },
+    {
+      "us_ticker": "VST",
+      "change_pct": 2.35,
+      "theme": "원전 · 전력"
+    },
+    {
+      "us_ticker": "TSLA",
+      "change_pct": 2.12,
+      "theme": "전기차 · 2차전지"
+    }
+  ],
+  "outlook": {
+    "direction": "gap_down",
+    "strong": false
+  }
+}
