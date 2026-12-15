@@ -555,6 +555,12 @@ def test_all_sources_down_still_publishes_with_failed_indicators(tmp_path, monke
     assert html.count('class="market-card is-missing"') == 8
 
 
+def test_us_close_pending_blocks_intraday_run():
+    kst_midnight = datetime(2026, 12, 15, 15, 32, tzinfo=UTC)  # 2026-12-16 00:32 KST: NYSE still open
+    assert run_daily.us_close_pending(date(2026, 12, 16), kst_midnight)
+    assert not run_daily.us_close_pending(date(2026, 12, 16), datetime(2026, 12, 15, 21, 20, tzinfo=UTC))  # 06:20 KST
+
+
 def test_krx_holiday_skips_and_force_overrides(tmp_path, monkeypatch, fast):
     monkeypatch.setattr(market, "fetch_bars", fake_fetch)
     sunday = date(2026, 11, 8)

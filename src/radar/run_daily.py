@@ -314,6 +314,13 @@ def already_published(data_dir: Path, run_date: date) -> bool:
     return RunLog.model_validate_json(log_path.read_text(encoding="utf-8")).run_status in ("OK", "DEGRADED")
 
 
+def us_close_pending(run_date: date, now: datetime | None = None) -> bool:
+    """True while the US session this page reports on has not closed yet (a mid-session page is wrong)."""
+    us = config.load("settings")["calendars"]["us"]
+    close = market_calendar.close_time(us, market_calendar.previous_session(us, run_date))
+    return (now or datetime.now(UTC)) < close
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="radar.run_daily")
     parser.add_argument("--date", type=date.fromisoformat, help="KST date, default today")
@@ -330,6 +337,8 @@ def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     if args.skip_if_done and already_published(config.ROOT / "data", args.date):
         status, code = "SKIPPED_DONE", 0  # not a RunStatus: the earlier run's log stays as it is
+    elif not (args.force or args.dry_run) and us_close_pending(args.date):
+        status, code = "SKIPPED_EARLY", 0  # 2026-12-03/16: a 00:30 KST run published intraday data and blocked the real one
     else:
         status, code = run(args)
     if args.github_output:
