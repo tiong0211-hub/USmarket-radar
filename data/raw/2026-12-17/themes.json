@@ -1,0 +1,300 @@
+{
+  "themes": [
+    {
+      "us_ticker": "AMD",
+      "name": "AMD",
+      "change_pct": 9.3,
+      "theme": "AI 반도체 · HBM",
+      "momentum_ko": "기술주가 상승하며 미국 주식이 급등했다.",
+      "related_news_ids": [
+        "n_437c2c3e",
+        "n_c659215f"
+      ],
+      "kr_stocks": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "supplier",
+          "relation_ko": "HBM 공급"
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "link": "same_theme",
+          "relation_ko": "HBM 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "GEV",
+      "name": "GE Vernova",
+      "change_pct": 8.63,
+      "theme": "데이터센터 · 전력 인프라",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "267260",
+          "name": "HD현대일렉트릭",
+          "link": "same_theme",
+          "relation_ko": "동일 업종"
+        },
+        {
+          "code": "298040",
+          "name": "효성중공업",
+          "link": "same_theme",
+          "relation_ko": "동일 업종"
+        },
+        {
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "link": "same_theme",
+          "relation_ko": "동일 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "MU",
+      "name": "Micron",
+      "change_pct": 7.87,
+      "theme": "메모리 반도체",
+      "momentum_ko": "마이크론의 주가가 6% 상승하며 긍정적인 흐름을 보임.",
+      "related_news_ids": [
+        "n_238b8a2c"
+      ],
+      "kr_stocks": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "link": "competitor",
+          "relation_ko": "메모리 경쟁"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "competitor",
+          "relation_ko": "메모리 경쟁"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "VRT",
+      "name": "Vertiv",
+      "change_pct": 7.67,
+      "theme": "데이터센터 · 전력 인프라",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "010120",
+          "name": "LS ELECTRIC",
+          "link": "same_theme",
+          "relation_ko": "전력기기"
+        },
+        {
+          "code": "267260",
+          "name": "HD현대일렉트릭",
+          "link": "same_theme",
+          "relation_ko": "전력기기"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "AMAT",
+      "name": "Applied Materials",
+      "change_pct": 5.09,
+      "theme": "반도체 장비",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "240810",
+          "name": "원익IPS",
+          "link": "same_theme",
+          "relation_ko": "증착 장비"
+        },
+        {
+          "code": "036930",
+          "name": "주성엔지니어링",
+          "link": "same_theme",
+          "relation_ko": "증착 장비"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "TSM",
+      "name": "TSMC ADR",
+      "change_pct": 5.04,
+      "theme": "파운드리 · 첨단 공정",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "399720",
+          "name": "가온칩스",
+          "link": "same_theme",
+          "relation_ko": "설계 생태계"
+        },
+        {
+          "code": "200710",
+          "name": "에이디테크놀로지",
+          "link": "same_theme",
+          "relation_ko": "설계 생태계"
+        },
+        {
+          "code": "058470",
+          "name": "리노공업",
+          "link": "same_theme",
+          "relation_ko": "테스트 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    }
+  ],
+  "proposals": [],
+  "auto": [
+    {
+      "us_ticker": "AVGO",
+      "name": "Broadcom",
+      "theme": "AI 반도체 · HBM",
+      "kr_stocks": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "link": "same_theme",
+          "relation_ko": "AI수요"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "same_theme",
+          "relation_ko": "AI수요"
+        }
+      ],
+      "reviewed": "2026-11-10",
+      "news_ids": [
+        "n_62176b38"
+      ]
+    },
+    {
+      "us_ticker": "GOOGL",
+      "name": "Alphabet",
+      "theme": "인터넷 플랫폼 · 클라우드",
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "competitor",
+          "relation_ko": "검색광고"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "플랫폼광고"
+        }
+      ],
+      "reviewed": "2026-11-24",
+      "news_ids": [
+        "n_86e4a951"
+      ]
+    },
+    {
+      "us_ticker": "INTC",
+      "name": "Intel",
+      "theme": "파운드리 · 첨단 공정",
+      "kr_stocks": [
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "link": "competitor",
+          "relation_ko": "파운드리"
+        }
+      ],
+      "reviewed": "2026-11-09",
+      "news_ids": [
+        "n_910067d6"
+      ]
+    },
+    {
+      "us_ticker": "META",
+      "name": "Meta Platforms",
+      "theme": "디지털 광고 · 플랫폼",
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "link": "same_theme",
+          "relation_ko": "광고플랫폼"
+        }
+      ],
+      "reviewed": "2026-11-10",
+      "news_ids": [
+        "n_acf96c12"
+      ]
+    },
+    {
+      "us_ticker": "MSFT",
+      "name": "Microsoft",
+      "theme": "클라우드 · 소프트웨어",
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "클라우드AI"
+        }
+      ],
+      "reviewed": "2026-12-09",
+      "news_ids": [
+        "n_cb815d8e"
+      ]
+    },
+    {
+      "us_ticker": "ORCL",
+      "name": "Oracle",
+      "theme": "클라우드 · 기업용 소프트웨어",
+      "kr_stocks": [
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        },
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        }
+      ],
+      "reviewed": "2026-12-16",
+      "news_ids": [
+        "n_e8af214b",
+        "n_9fd4ddf9",
+        "n_52aabd4c"
+      ]
+    }
+  ],
+  "listing_checked": true,
+  "rule_ko": "S&P 500(+1.17%)보다 1%p 이상 오른 종목만",
+  "excluded": [],
+  "notes": []
+}

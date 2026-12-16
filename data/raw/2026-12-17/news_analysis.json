@@ -1,0 +1,2063 @@
+{
+  "news": [
+    {
+      "id": "n_60e6d19f",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "preview_ko": "",
+      "published_at": "2026-12-16T21:18:51Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_5d14f09f",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Howard Lutnick will testify Thursday. He's already started answering questions",
+      "preview_ko": "",
+      "published_at": "2026-12-16T21:15:47Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_201af831",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "다우지수 200포인트 상승, 기술주 반등",
+      "preview_ko": "다우지수가 200포인트 상승하며 5일간의 하락세를 끊었다.",
+      "published_at": "2026-12-16T21:14:34Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+      "summary_ko": [
+        "다우존스 산업평균지수가 200포인트 상승했다.",
+        "S&P 500은 2026년 상승세를 유지하고 있다.",
+        "기술주가 반등하며 시장에 긍정적인 영향을 미쳤다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 미국 기술주 반등에 따라 상승 출발하는지 확인"
+      },
+      "us_tickers": [
+        "DJIA",
+        "SP500"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_69be2569",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Charles Schwab's thinkorswim trading platform experiencing outage",
+      "preview_ko": "",
+      "published_at": "2026-12-16T21:06:02Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_88a4a0a8",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+      "preview_ko": "",
+      "published_at": "2026-12-16T21:00:15Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6c5407cc",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Options Action: A massive trade just happened in Anthropic",
+      "preview_ko": "",
+      "published_at": "2026-12-16T20:56:25Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4778e424",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Apple announces $8.5 billion deal with Micron for memory",
+      "preview_ko": "",
+      "published_at": "2026-12-16T20:48:55Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1a3b1a27",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "트럼프, 암호화폐로 큰 수익 올렸지만 가족 재산 감소",
+      "preview_ko": "트럼프 가족의 암호화폐 관련 재산이 감소하고 있다.",
+      "published_at": "2026-12-16T20:33:59Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "summary_ko": [
+        "트럼프가 암호화폐로 큰 수익을 올렸으나 가족의 재산이 감소하고 있다.",
+        "세계 자유 금융이 낮은 토큰 가격과 안정화폐 보유량 감소로 압박을 받고 있다.",
+        "트럼프의 암호화폐 지지에도 불구하고 상황이 악화되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 암호화폐 시장과의 직접 연결 고리 약함"
+      },
+      "us_tickers": [
+        "WLF"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2b04c278",
+      "category": "other",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "AI 사이버 공격으로 401(k) 서비스 중단",
+      "preview_ko": "AI가 관련된 사이버 공격으로 서비스가 중단되었다.",
+      "published_at": "2026-12-16T20:33:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "summary_ko": [
+        "Principal Financial Group의 CEO가 AI 사이버 공격으로 서비스 중단이 발생했다고 밝혔다.",
+        "이 공격으로 401(k) 제공업체의 서비스가 약 12일간 중단되었다.",
+        "AI의 역할이 강조되며 보안 문제에 대한 우려가 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 금융업계의 사이버 보안 상황을 확인"
+      },
+      "us_tickers": [
+        "PFG"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_42cdebcb",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
+      "preview_ko": "",
+      "published_at": "2026-12-16T20:23:36Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_59558264",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "preview_ko": "",
+      "published_at": "2026-12-16T20:13:36Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_61928550",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "preview_ko": "",
+      "published_at": "2026-12-16T19:46:38Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_deef0e4b",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+      "preview_ko": "",
+      "published_at": "2026-12-16T19:40:34Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1411a885",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "은행 섹터, 12일 연속 하락으로 약세장 진입",
+      "preview_ko": "투자자들이 금리와 사이버 보안 위험을 우려하고 있다.",
+      "published_at": "2026-12-16T19:37:50Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "summary_ko": [
+        "은행 ETF가 12일 연속 하락하며 약세장에 진입했다.",
+        "투자자들은 평탄한 국채 수익률 곡선과 사이버 보안 위험을 우려하고 있다.",
+        "은행 섹터의 하락세가 지속되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금융주가 미국 은행 섹터의 약세를 반영해 하락 출발하는지 확인"
+      },
+      "us_tickers": [
+        "XLF"
+      ],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_73dc33d8",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "UBS loves SpaceX and these other top picks for 2027",
+      "preview_ko": "",
+      "published_at": "2026-12-16T19:18:26Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_74a6c81d",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "preview_ko": "",
+      "published_at": "2026-12-16T19:15:44Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7e1e8165",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
+      "preview_ko": "",
+      "published_at": "2026-12-16T19:12:22Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_cb86db1b",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "preview_ko": "",
+      "published_at": "2026-12-16T18:35:10Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_caea21f8",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+      "preview_ko": "",
+      "published_at": "2026-12-16T18:19:10Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1bc3fbe1",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
+      "preview_ko": "",
+      "published_at": "2026-12-16T18:15:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d3376d71",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "preview_ko": "",
+      "published_at": "2026-12-16T17:52:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1636c795",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "GM과 포드, 미국 시장 점유율 감소 경고",
+      "preview_ko": "2027년 미국 신차 판매 성장률이 둔화될 것으로 예상된다.",
+      "published_at": "2026-12-16T16:59:29Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+      "summary_ko": [
+        "GM과 포드가 미국 시장 점유율 감소를 경고했다.",
+        "Cox Automotive는 2027년 미국 신차 판매가 소폭 증가할 것이라고 전망했다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 자동차 업종의 판매 성장 둔화 여부를 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0b23b8f4",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "주택 시장 냉각, 2027년 경제에 영향 경고",
+      "preview_ko": "주택 건설업체의 신뢰도가 15년 만에 최저로 떨어졌다.",
+      "published_at": "2026-12-16T15:27:07Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+      "summary_ko": [
+        "주택 건설업체의 신뢰도가 15년 만에 최저로 떨어졌다.",
+        "건설업체들은 높은 금리와 경제 불확실성으로 어려움을 겪고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 건설업체의 신뢰도와 시장 반응을 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_eccc5a89",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "preview_ko": "",
+      "published_at": "2026-12-16T01:30:39Z",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2031527f",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "preview_ko": "",
+      "published_at": "2026-12-16T21:15:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_36891419",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "AI 침체 시 안전한 하드웨어 주식 분석",
+      "preview_ko": "AI 침체 시 애플 주식이 주목받을 것이라는 분석.",
+      "published_at": "2026-12-16T21:13:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "summary_ko": [
+        "애플 주식이 극단적인 AI 침체 상황에서 두드러질 것이라는 분석이 나왔다.",
+        "시게이트 주식도 저항력을 보일 것으로 예상된다.",
+        "AI 관련 주식의 향후 전망에 대한 논의가 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 IT 업종의 AI 관련 주식 동향 확인"
+      },
+      "us_tickers": [
+        "AAPL",
+        "STX"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3f52678e",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "preview_ko": "",
+      "published_at": "2026-12-16T21:00:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1f3a8ef6",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "preview_ko": "",
+      "published_at": "2026-12-16T20:46:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b4b583aa",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
+      "preview_ko": "",
+      "published_at": "2026-12-16T20:23:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d38a4fe1",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
+      "preview_ko": "",
+      "published_at": "2026-12-16T19:12:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_fd68bc6b",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 근로자 참여율, 2011년 이후 최저",
+      "preview_ko": "미국 근로자 참여율이 최저치를 기록했다.",
+      "published_at": "2026-12-16T19:04:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+      "summary_ko": [
+        "미국의 근로자 참여율이 29%로 떨어졌다.",
+        "이는 2011년 이후 가장 낮은 수치이다.",
+        "노동 시장의 위축이 우려된다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 노동 시장 동향 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_306a3b93",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "경제 둔화 경고, 채권 시장에서 커져",
+      "preview_ko": "채권 시장에서 경제 둔화에 대한 경고가 커지고 있다.",
+      "published_at": "2026-12-16T18:49:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+      "summary_ko": [
+        "채권 시장에서 신용 스프레드가 확대되고 있다.",
+        "주식 시장을 넘어 경제 둔화에 대한 우려가 커지고 있다.",
+        "이로 인해 투자자들의 경계심이 높아질 것으로 보인다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 채권 시장과 경제 지표에 미치는 영향 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_656b4598",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "비트코인, 공정 가치보다 31% 저렴",
+      "preview_ko": "비트코인이 공정 가치보다 저렴하게 거래되고 있다.",
+      "published_at": "2026-12-16T18:30:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+      "summary_ko": [
+        "비트코인이 공정 가치 추정치보다 31% 낮은 가격에 거래되고 있다.",
+        "일부 반대 투자자들은 매수 기회로 보고 있다.",
+        "비트코인 시장의 변동성에 대한 논의가 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 암호화폐 시장 동향 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_10d3d7a0",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "상원, 엔비디아 관련 하워드 루트닉 압박 예고",
+      "preview_ko": "상원에서 하워드 루트닉을 압박할 예정이다.",
+      "published_at": "2026-12-16T18:15:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+      "summary_ko": [
+        "상원에서 하워드 루트닉을 압박할 예정이다.",
+        "상무부 장관이 자리를 잃을 위험이 크다고 여겨진다.",
+        "이로 인해 시장에 부정적인 영향이 우려된다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7b503aa3",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "나스닥, 기술주 반등으로 342포인트 상승",
+      "preview_ko": "기술주 반등으로 나스닥이 상승했다.",
+      "published_at": "2026-12-16T21:11:52Z",
+      "source": "Kiplinger",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDBDdnEyTS0yNUlfWVdrb0N6NXNVYUVsS2FmcC1UWVNNUU9nQXc1NDVuTkNEU1UwUWZpekdoODdzMmRLaDlyOFhialZkZko3b1RpMVJQM1VIZldoemhOUlY1d21MSV82X1Z1bjZ6dEtPTGpla1dGZ01vX05JUEJXeWpRVlpuc0UzS3A4U0k3dFlCV1cxQ25UbEstTGJvSVpET0tnaVAycFc2UFZUNjNfdg?oc=5",
+      "summary_ko": [
+        "나스닥이 기술주 반등으로 342포인트 상승했다.",
+        "이러한 반등은 투자 심리에 긍정적인 영향을 미칠 수 있다.",
+        "한국 시장에서도 기술주 관련 주식의 반응을 확인할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 나스닥 상승에 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7c754a24",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Markets Can’t Ignore Ford Motor (F) As a Top NYSE Stock Below $25",
+      "preview_ko": "",
+      "published_at": "2026-12-16T20:44:32Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3k4TUhaa2pETjhHX29wR2pMTy1QT3IzekJSLTdJdkdZZm02NEFucWRfcTE3ZjN2Rno0Uy0tSHJQRUxjckx0NzdoS3ROZnB1SlYzSjJIMWhGOUNWdDhsekJiWXg1QWc5SWpPTTZaWUl0OXBFVF9GODFHNkI4TVRyYUd5eTFhWE5FVGFmaGVvRUVSM2ZEWGxJ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9de4ba51",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이 반도체 주식, 시장 하락 속에서도 상승세 지속",
+      "preview_ko": "하락하는 시장 속에서도 반도체 주식이 상승하고 있다.",
+      "published_at": "2026-12-16T20:17:02Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUlJcnZBYmlfQnkxRmpsOXFUYmNTemZMZU5WQzIxY0pNTkR4bm1sQ3dfNW92RzF0UHFBOFpzWHF5Vm1HVTFDU1hMSmNReTVlaVZIbmUyMEFZRkpjVDNzWkxMczcxdkZZLWtOWkpiYzhETUQ4WldINmttZW1fNlF0OVN0ejQ4WkppQWJ1eVhkSk1RSTF5QnVTTzRDdUtGenlDRnZUeThsNTV4dHJSZHMwUEI2bWluWFNQdUJn?oc=5",
+      "summary_ko": [
+        "하락하는 시장 속에서도 한 반도체 주식이 상승세를 지속하고 있다.",
+        "이 주식은 투자자들 사이에서 주목받고 있다.",
+        "국내 반도체 관련 주식의 반응을 확인할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 이 주식의 상승세를 따라가는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_02158a50",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "에너지 주식, 약세장에 가까워지지만 2027년 상승 전망",
+      "preview_ko": "에너지 주식이 약세장에 접어들고 있다.",
+      "published_at": "2026-12-16T20:10:00Z",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sbjhoVFl5ajZOR0RLbjVVbXA2ZzlxakVtaGZvMFVvS294b0JCTjVYMWVzdkVTMUpFRlpyS01xRnpuV0NGTEJMUU1IbGxkNGJJSm91UzhaMjFJMzlEd3RFZDJnS0tEUU93bXFOMjVoSE5YZXozNDIyOUZpUU0wQQ?oc=5",
+      "summary_ko": [
+        "에너지 주식이 약세장에 가까워지고 있다.",
+        "많은 분석가들은 2027년에 상승할 것으로 보고 있다.",
+        "국내 에너지 관련 주식의 반응을 확인할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 에너지 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_fff305cd",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 주식 선물, 앤소로픽 반등으로 상승",
+      "preview_ko": "앤소로픽의 반등으로 미국 주식 선물이 상승하고 있다.",
+      "published_at": "2026-12-16T20:07:24Z",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5",
+      "summary_ko": [
+        "앤소로픽의 반등이 미국 주식 선물에 긍정적인 영향을 미치고 있다.",
+        "이로 인해 기술주에 대한 투자 심리가 개선될 수 있다.",
+        "국내 기술주가 이 영향을 받을지 확인할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 미국 주식 선물 상승에 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_efff762f",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "AI 성장의 다음 물결을 위한 3개 엣지 AI 주식",
+      "preview_ko": "AI 성장에 주목할 만한 3개 주식이 있다.",
+      "published_at": "2026-12-16T20:00:00Z",
+      "source": "MarketWise",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFo5cEoyOFFZMHgzalplMjFRZzFYWlI2RmcwRXBmR21zbklRa2JpVHEyZzNpMlV5Nkx0MlgtM3Q3VjQwOWhkTHNabk5TcDIzQWFxQWRIcEVLQWMxbVV5NklVcVkyRk1kSzhCQVhBN2Eyb0h0ZVNsVVNIWHNBYVNTeXJZelFzREZ4b3U4d3FfZC1vYzFGQ0FJUVNsbFpVUQ?oc=5",
+      "summary_ko": [
+        "AI 성장에 주목할 만한 3개 엣지 AI 주식이 있다.",
+        "이 주식들은 향후 성장 가능성이 크다고 평가된다.",
+        "국내 AI 관련 주식의 반응을 확인할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 AI 관련 주식이 이 주식들의 성장 가능성에 따라 반응하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_437c2c3e",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 주식, 기술주에 힘입어 급등",
+      "preview_ko": "기술주가 상승하며 미국 주식이 급등했다.",
+      "published_at": "2026-12-16T19:58:18Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "summary_ko": [
+        "미국 주식이 기술주 상승에 힘입어 급등했다.",
+        "특히 기술주가 시장을 주도하는 모습이다.",
+        "이러한 흐름은 한국 증시에 긍정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 미국 기술주 상승을 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "AMD"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c659215f",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "Advanced Micro Devices 주식이 오늘 상승한 이유",
+      "preview_ko": "Advanced Micro Devices 주식 상승 원인에 대한 기사.",
+      "published_at": "2026-12-16T18:55:01Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS3Y1b2FuYThDenRPUnlBSU52RWNNRktOdTJHWi1GMktWcjhZaUtKNDA4WkhzR0pGYWthZC1vSnlocHJ5OEJNcjVUc1dzZVpVaXZYQ2FJbVk1Q25XaXg3MHllcXlMT2ZkNEMtQ3R5aG45NEdMQnNwcFR3TTZ4bVhseXI5dWZNUk1oYVRmSE9rTUN4cTlUQjhTYzV3d0wyZw?oc=5",
+      "summary_ko": [
+        "Advanced Micro Devices 주식 상승 원인에 대한 기사이다.",
+        "기술주 상승 흐름에 힘입어 주가가 올랐다.",
+        "한국 기술주에도 긍정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 AMD 상승을 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "AMD"
+      ],
+      "moves_ko": [
+        "AMD +9.30%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_3e31555a",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "경제 성장 우려로 주가 상승이 사라지고 있다",
+      "preview_ko": "경제 성장에 대한 우려가 커지고 있다.",
+      "published_at": "2026-12-16T18:48:35Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEdhZHJZbXdkWnBHQVhxYmtxdk1vLWdVWm1NMzhQdkNsZmFiMHN3ZUlxTmtkVWJvbDE2LVJYbzJ4QzZKbUVuTzFic19IT1dQNE0tb28zVWk4YUZYMTJxTHFxZ29CbTdTY2ZxbHp3X0tKT05LOFFncHpZeHptbDJJMGwwZ2Q1aDM2NWEtNy1vUl9adnVJMV85U1RQVUxZYndPRGNPQkdyZGJMaTROdUYzWEk0RHdZZDFmd1E?oc=5",
+      "summary_ko": [
+        "경제 성장에 대한 우려가 커지면서 주가 상승이 사라지고 있다.",
+        "이러한 우려는 한국 증시에 부정적인 영향을 미칠 수 있다.",
+        "투자자들은 경제 지표 발표를 주의 깊게 지켜봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 경제 성장 우려에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_af04c5e3",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "기술주가 이끄는 월스트리트 상승",
+      "preview_ko": "기술주가 시장을 이끌며 상승세를 보였다.",
+      "published_at": "2026-12-16T18:34:00Z",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+      "summary_ko": [
+        "기술주가 월스트리트를 이끌며 상승했다.",
+        "시장은 불안한 출발을 딛고 상승세로 돌아섰다.",
+        "투자자들은 기술주의 성과에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 미국 기술주 상승에 따라 강세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "AAPL",
+        "MSFT",
+        "GOOGL"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_65ea3735",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "혼조세의 월스트리트",
+      "preview_ko": "월스트리트가 혼조세를 보이고 있다.",
+      "published_at": "2026-12-16T18:01:54Z",
+      "source": "Trentonian",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vQXRjYzFzZHN1MVBCcVZEU0h0QXlfMDlCRkF1bFFqRk1BWFZJRkxyVmVqYTl1bV92SjgtbnlfX01YY3M5dXVGYzcwcmxicjdscm02QXJ2ei1rTm9KcFJkUFA1aTg1RXhQZnpQaElyU3dyQ0xmYVpr?oc=5",
+      "summary_ko": [
+        "월스트리트가 혼조세를 보이고 있다.",
+        "다우지수가 2026년 상승분을 모두 잃었다.",
+        "투자자들은 시장의 방향성을 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_4c7720c2",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "신흥 시장의 매력 감소",
+      "preview_ko": "신흥 시장의 매력이 감소하고 있다.",
+      "published_at": "2026-12-16T17:55:39Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLThSTzBmNUJQSEV1SDhyRHU5VHR6MkR2ZEtLOXdMVHJybGJLX3ZxMm9mdzJCQ3lSeDRZMFl6S0RZSUdCOWFWVjNpbE9yaF9FTU9QMFp4VzZUcGxmRW94NV9MMDJJUlpmdng4UFhEV19ETUx2WTRNb3ZXcDJCRnFsR2pVbkszS2FJUF9sWHNYWU5JUU1NWjlFQmpRakxCNmhCZFAzakVYYS1KNVR5VW1rV2ZxSQ?oc=5",
+      "summary_ko": [
+        "신흥 시장의 매력이 감소하고 있다.",
+        "연준의 정책이 두 해의 랠리를 시험하고 있다.",
+        "투자자들은 신흥 시장의 변동성을 우려하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_238b8a2c",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 증시, 마이크론 주가 6% 상승",
+      "preview_ko": "마이크론의 주가가 6% 상승하며 긍정적인 흐름을 보임.",
+      "published_at": "2026-12-16T17:38:29Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVhqUFp6UktOcUNiMHBVWmFEdnZ1ZDVTQlRrYU1sOTJvUjR6UVRJOVhVdm50ajhIaEdPX2JaMU5vT3QwanBQbUdwQVpNbE5mRE03ZmpjSXJaZV9keU45eTRlcVhQZUF1aXU4WEk5Sk96aHdfT3Z5ZlB1LWYwRjZPSEl3U0VvOVZYakpRcFMzQTM1UzE1Tmc?oc=5",
+      "summary_ko": [
+        "미국 증시에서 마이크론이 6% 상승했다.",
+        "전반적으로 시장은 조용한 흐름을 보이고 있다.",
+        "기술주가 시장을 이끌고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 동반 흐름을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "MU"
+      ],
+      "moves_ko": [
+        "MU +7.87%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_9a3931a2",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "소매 판매 지표 발표, 다우지수 2026년 상승폭 상실",
+      "preview_ko": "소매 판매 지표가 발표되며 시장에 영향 미칠 전망.",
+      "published_at": "2026-12-16T17:36:47Z",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTR0azVzZ2lZX1kwaTlYaEdHVkJlNVlFbHBhTzVFSEVXSnZodndmcU9GVnBIWW1sMWtpNTNLZzB4Y3FOT2V2M2tjTFpPVkw3QlJsTHJ5bDluUVhndW9tWk1wcFRzc3p2aWVPY3ZTRl9ydGlTbkZwb0dRMFdHMEFFWXFJQTN2Qnc5MHFwZVJsRE44ZXNVZzFtSHRac283LWhRRGpWWA?oc=5",
+      "summary_ko": [
+        "소매 판매 지표가 발표되며 시장에 주목받고 있다.",
+        "다우지수가 2026년 상승폭을 상실한 상황이다.",
+        "소매 판매는 경제의 중요한 지표로 작용한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "소매 판매 지표 발표에 따른 국내 소비 관련 지표 확인 필요."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0d52addb",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 증시, 추수감사절 이후 최대 상승세",
+      "preview_ko": "기술주가 이끌며 미국 증시가 상승세를 보임.",
+      "published_at": "2026-12-16T17:14:46Z",
+      "source": "Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14dno3WkZmRjNEMjYyUnl6b1lUSHBxUGJ5MlB0YnNGNUpjcmlvZ3pldV9CZDFteW1kZmZLY21lSDYxcC1zdno0Q2FzeFVqYnZfMjc2bzAtQkN4ZWNpcW5tZlloV0xmY2t0SElFOUt6RWRBTjY2SUVOcEp3?oc=5",
+      "summary_ko": [
+        "미국 증시가 추수감사절 이후 최대 상승세를 기록하고 있다.",
+        "기술주가 주요 상승 요인으로 작용하고 있다.",
+        "시장 분위기가 긍정적으로 변화하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 미국 증시 상승에 따라 긍정적인 흐름을 보일지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_da89a51c",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "칩 주식, 시장에서 주목받는 이유",
+      "preview_ko": "칩 주식에 대한 긍정적인 전망이 제기됨.",
+      "published_at": "2026-12-16T16:27:45Z",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEgxeHhReWlWeWVxQU85dElGWUNGMlozclo4ZnlmY05TNDctTVZHTzBNbElPd1NYM0FheHVPQm5UQkRPbDZTbmhIQnJrLURuRDg5N0w1bmRNWmJxYjdBTmREZFYtb29OMFl2ZXRFVmdnNFlsWWUteU9fQTNDQ21xMmJFWVdwb01sdHhEd09ZY1h2eFpIZTBqWmI5eFJBTmJiV1c3dnZMOWpfMTFQT2xJc1RiSzA5M1k?oc=5",
+      "summary_ko": [
+        "칩 주식에 대한 긍정적인 전망이 제기되고 있다.",
+        "현재 시장에서 주목받고 있는 주식 중 하나이다.",
+        "투자자들의 관심이 집중되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "필라델피아 반도체 +5.99%",
+        "반도체 ETF +6.57%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_71bc38e2",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "엔비디아, 월가 상승 이끌며 주목받아",
+      "preview_ko": "엔비디아가 시장 상승을 이끌고 있음.",
+      "published_at": "2026-12-16T16:24:41Z",
+      "source": "Stamford Advocate",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX19BUXRfV0pnT1UyMURBWXp3dXVlR1hIMEV6UUhOUnVnXzNJM2RQM2dsQjZWLWFyMlZxZWprX3M4dlkwUVUxbmJvY3R3UHVNREttdDdrRjI5TlB6OHBmSGo1alFqWkVOREdOSC11cExHR3JTdG1SajNGMVJaUno0c2ZodGxRWjgxWXNQTDVJakNoSFZDdmF3dXRkbXIzN0NuZVpKS00xM1l0Nk82VHc?oc=5",
+      "summary_ko": [
+        "엔비디아가 월가에서 주목받으며 상승세를 이끌고 있다.",
+        "기술주가 전반적으로 긍정적인 흐름을 보이고 있다.",
+        "시장 분위기가 개선되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 엔비디아의 상승세를 따라가는지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7ce29d78",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 주도 주식 시장 호황, 소비자 지출 증가",
+      "preview_ko": "AI 주도의 주식 시장 호황이 소비자 지출에 긍정적 영향을 미침.",
+      "published_at": "2026-12-16T16:00:48Z",
+      "source": "Daily Local",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pUzlSMDQ0M3pRZkJCdVFkSlZrbmNpWGZibGhlajVqRzUtLUJhbHVnX3FoSlp4QjNoMXg5TktuanlNSGVjbXpmbURLWE1udFRBQUVKTjJCRWVnaC1mbzJfLVdsdUUwZEgwNmhSR1RBNWZNUmZ5?oc=5",
+      "summary_ko": [
+        "AI 주도의 주식 시장 호황이 소비자 지출을 증가시키고 있다.",
+        "물가 상승에도 불구하고 소비자 지출이 늘어나고 있다.",
+        "경제 전반에 긍정적인 신호로 작용할 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 소비 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_bd41455b",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Labor’s Falling Share of Income Is Increasing the Economy’s Fragility",
+      "preview_ko": "",
+      "published_at": "2026-12-16T15:26:26Z",
+      "source": "Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2FjaDBIMVZFMHJiNTFxeFFlSmdDdzJ4ODdYdWhCYkxTYjN2VkhlRXhSVUFmSDRRTDZmTE01RGt3NFh3aUcwdGhBaV9fMmFQUDItM2s1bmJTdFVfZEdDdWJBMHJITnRWeWtOTTFGT2YxdGMweGZqSlR0aURPVUNDZnV1ZV83TzR4NDExNFZvTXlYUE9FTENDdHltcHo?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1fc2ba8f",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stock Market News for Dec 16, 2026",
+      "preview_ko": "",
+      "published_at": "2026-12-16T15:24:00Z",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00U0lhSVdDb01laFh5ZVFlVWFWcjNwSmJXUlR0SFlEYWlsMmtkRWZWaGFacXhwZmNsVkZ6QmtiaVR6TDF6YWI5TUtuWnBvZ0hGZGNaTC11OWhsR1pTajBWYk5BbXNpSlJQMjl3bjdR?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1dfb641e",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "주식 시장, 2026년 상승폭 전부 소멸",
+      "preview_ko": "주식 시장이 2026년 상승폭을 모두 소멸시켰다.",
+      "published_at": "2026-12-16T15:21:12Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOemNVRlJKdnl1RlNvOUZlSEROU1ZYdzYtRVh2OWVtbjRvRTdkRno3d0FIUl9OLUk3V2NPOEJVNXB0WW9VeFAzN3F1dktVdjcybkJOeTRPZnQyRjJjNUtVcFBOaW5ZX0d4a3BfVHNhV3ZqczhwWkRBNnhFSGMzZXBkamVmcFdNWmt2bGFQZ2UxbHVGUVoyajc2c25B?oc=5",
+      "summary_ko": [
+        "2026년 주식 시장이 상승폭을 모두 소멸시켰다.",
+        "트럼프는 이 상황의 원인을 지적했다.",
+        "투자자들은 향후 시장 회복 여부에 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 미국 주식 시장의 하락을 반영해 약세로 출발하는지 확인."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f3b3a356",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Nvidia, Anthropic, S&P 500, STMicroelectronics | December 16 Barron’s Daily",
+      "preview_ko": "",
+      "published_at": "2026-12-16T15:04:00Z",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXI4bEpnWGFmUUIzUnBDUFNHNm5PYnJoYTl6UUE2UWdYVFNwOUFnNXVGZC1sYnc4bFFuQVRONDZfVFg4a0JNMTFnYm1MMG5BWGotUHdkR1ptSXZ0Ym1LRmluZTByRlppTkxwc0tKSkJlbWh6bVI2anIydWhSQ3U4dQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_34ebc366",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations",
+      "preview_ko": "",
+      "published_at": "2026-12-16T14:49:21Z",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56NDZ1dWRmYllMUmp4eEhUWlM2UHNHRmtnb2loWkdQOWlwclpVbDdzRGNmN3NUTk5yemEyMGwtc3dhdWZhTGdFcWo1TUF2ck83dndJSEl1Nl93UDAtX0U5b3d6dnR6bXVBR29naHhTZFJYTENhSzM2ajFpalJuZw?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_367807ae",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Kentucky high school students turn stock market investments into college scholarships",
+      "preview_ko": "",
+      "published_at": "2026-12-16T14:48:43Z",
+      "source": "LEX 18 News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0hEblpSVEFHSUFyeWk5OFU3SUF0Y2ZLLTZtMFdmdXJRN1NLczZGdHVDblMzLUhNbUVyWFRydkV6dW0xMGxUUGlIcjJpS1lCamhlazJDU1BIc0pSQm9CTEJ4cG04X0hYdXR1V2xXTWVCbTZPbkFNd2ZIdUgzZENvQ3FraTd2Y0JQaXdpSzY1eHpTMlVsckttSDl6dmNIZ0VfYzB1VnJoSWk?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_645041e0",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Wall Street Whizzes? Avon HS Dominates Stock Market Challenge",
+      "preview_ko": "",
+      "published_at": "2026-12-16T14:43:53Z",
+      "source": "Patch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3BiUzBXRjdTLThuYlJBZnlIejEwcVUzLVRiLVhQT0szWmpiQ3Z3REJ5ZkNTWVJrMlN6ajNXVjBiLW5LeDUtMk1fUnZSRW5QazBIaFg3ajJQbGVWcU1rVmNIeG9UMHREMXc1SEI2Um9TWE50T0FGcUNmZnFsTXZzb0ktbURkZU9CU1lQaWp0bE9ndFJEWWpRLVNFSdIBrAFBVV95cUxPdlVIWFVUSzgwaVd3REprYkM1X3JKQUdkV05IS3pVd0ZEalVDVC1sS1MtYTNQZGwyZ01oTkxYbVVfZWp2Nm1qQUhiaEhtR05YY0JBdUhHUTNwSW84U0I3cFZCbmpZRG9fRGhEZllaZnd4ZmgtNGxSak4xUXpYOXFMaXU3bmNadFZNN2YxTDFnTk85eFEyX0xZM2hWb2REaGZYLWozc0lfTXVSNlk0?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_38633be4",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stock market mixed as investors eye rebound after selloff (COMP:IND)",
+      "preview_ko": "",
+      "published_at": "2026-12-16T14:31:24Z",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZV9zOV8tbXdFQlQxckQ3YVJZQ0o2djdzemM2UWMtQVRmMzNsblZjcUo1a0xrTE02RnR1NDlWbm9pdm5ua3F1cldfMmdGaFU2RUEyZU94ZHhDVjd1QUVidDYxdThXTEVuWml5N2VGRWlJNmpxcWlLcnhYUXNqTW1fdDRXS3JUY3Zz?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0aa59269",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "More Nvidia Questions Arise: 8 Key Items Shaping the Stock Market Wednesday",
+      "preview_ko": "",
+      "published_at": "2026-12-16T14:16:00Z",
+      "source": "RealMoney Pro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVJ4RjR6bFNOU0NOXzVoT082YS0zd28tenVQZE03c2hHUldhdnFZN29PSUdXajRfZUFBd0c3dGdSOGRQZ2Q1cVJza0lEV3ZvcEN3ajk1WUNRei1lRUZBUklyMG93bkY1MVVVbnd6X3RqdWtoblg2VjRCQWtITHBEa0VCQlFTWmpOQmF0OTB2d3Z5RVZpZnJPN1c0aU40NUp1eHNsX2FjUVlNekR0QnBv?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_bc0c5bb7",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "preview_ko": "",
+      "published_at": "2026-12-16T14:00:00Z",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnZaMS13bHR6Um5SWFNRNlVOVGtJd0dpYTRlRGlXVnViOFhHNER2RmFsSnRRU3VEMlh0aTRwX25BWnU4bG02MTR3LUlHcXZTaWVqSDI4NGdxZXdvS3k2b0lITWdCd3QzcGxXc2s4eDRpYU9OUzZubkx4dUlmbnNDYU4zTmhhWGMyd3Vhb1U4TkhXVGZJU1A1MzFzUGE4Z2hxaVFGQ0cwT2hVeTFHcFlSSDVkRG9EQQ?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_33d04d53",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "럭셔리 주식 급락, 시장 하락",
+      "preview_ko": "럭셔리 주식이 급락하며 시장이 하락세를 보임.",
+      "published_at": "2026-12-16T12:04:34Z",
+      "source": "Luxus Plus",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdC1ZeFdwOEs3TzFpbjRtanNNT19JZlJmN1g2dzB1ekdLQ0p3TTV4UDhGdks5dW1BNXJndExNaVVfbC1BSDhzdUNaUVFHTjBYTmQ3YVhGcnd6dlUzcjV0YUhTbFk2YjJEUlc1U3NTXzdSVllGWHFDZEdOWWRySDBwb2VhbEhEcFRPNEFzWlYyYw?oc=5",
+      "summary_ko": [
+        "럭셔리 주식이 급락하며 시장이 하락세를 보이고 있다.",
+        "투자자들은 이 하락세에 주목하고 있다.",
+        "전반적인 시장 분위기가 부정적이다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 고급 소비재 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7d57c6b7",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "트레이더들, 금리 인상 우려로 주식 하락",
+      "preview_ko": "트레이더들이 금리 인상 우려로 주식이 하락하고 있다.",
+      "published_at": "2026-12-16T12:04:05Z",
+      "source": "AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lUnZIY0R1cjBMQllIZWRxdUlzYm9qQVRBdy14cGl5T2NqT2NnQ204MHljYzFXaWhzU0Z0VkZITWxzSXV2TTB6ZkRUTThyel9Gb19oNlkxWm1JWTVleWVNQ3ptZW1tckViT3FB?oc=5",
+      "summary_ko": [
+        "트레이더들이 금리 인상 우려로 주식이 하락하고 있다.",
+        "시장 전반에 부정적인 영향을 미치고 있다.",
+        "투자자들은 금리 동향을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주식 시장의 금리 민감 업종의 반응을 확인해야 한다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8002cdbf",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "소매 판매 데이터에 따른 10년물 국채 수익률 상승",
+      "preview_ko": "소매 판매 데이터가 투자자에게 영향을 미쳤다.",
+      "published_at": "2026-12-16T07:34:44Z",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
+      "summary_ko": [
+        "10년물 국채 수익률이 상승했다.",
+        "이는 소매 판매 데이터와 주식 시장 움직임에 대한 투자자들의 우려를 반영한다.",
+        "소매 판매 지표는 경제의 소비 동향을 나타내는 중요한 지표이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에서 소매 판매 지표의 영향 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "^TNX"
+      ],
+      "moves_ko": [
+        "미국 10년물 +6bp"
+      ],
+      "coverage": 10
+    },
+    {
+      "id": "n_2748db8a",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "연준의 금리 인상 지속, 주식 시장에 미칠 영향은?",
+      "preview_ko": "연준의 금리 인상이 주식 시장에 미칠 영향에 대한 우려.",
+      "published_at": "2026-12-16T01:00:00Z",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
+      "summary_ko": [
+        "연준이 금리 인상을 지속하고 있다.",
+        "이로 인해 주식 시장에 부정적인 영향을 미칠 수 있다는 우려가 제기되었다.",
+        "금리 인상은 경제 전반에 걸쳐 영향을 미친다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금융주가 금리 인상에 따른 영향을 받을지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_bf7d5db5",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "오라클 주가 상승, 에너지 주식이 하락 압박",
+      "preview_ko": "오라클 주가가 상승했지만 주식 시장은 하락 마감.",
+      "published_at": "2026-12-16T00:55:21Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+      "summary_ko": [
+        "오라클의 주가가 상승했지만, 에너지 주식이 하락 압박을 가했다.",
+        "결과적으로 미국 주식 시장은 하락으로 마감했다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 에너지 관련 주식의 영향을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "ORCL"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_20a6745e",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "금리가 상승하며 금값이 두 주 최저로 하락",
+      "preview_ko": "금값이 두 주 최저로 하락했다는 소식.",
+      "published_at": "2026-12-16T19:54:35Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+      "summary_ko": [
+        "금값이 두 주 최저로 하락했다.",
+        "이는 달러와 금리가 상승하면서 나타난 현상이다.",
+        "연준의 금리 인상 우려가 반영되었다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금 관련 주식의 영향을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c62b9634",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 국채 수익률 곡선 가파르게 확장",
+      "preview_ko": "국채 수익률이 상승하며 시장에 영향 미침.",
+      "published_at": "2026-12-16T19:06:01Z",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjh0U08tTkFzdmI0V2tTV3ZPZXhfTDh1NkJJbEVkcEhMTFZkbjVTSkFuR3lEb180d2ZfSEhBLW4wWmpLTndRZmtubC1JYy1FNUh3QmpXN09OOHJ5T1VJVjR1eHVJTklibFZFaFQ2eTc2R0VKeFpxME5ha1hMd081M05hQXBpOUhnLWlRZFJBSGZjRmpKQjNFX2JPR0lWZ2E0ZkZrRERUQ1RLMndZOFJ1VQ?oc=5",
+      "summary_ko": [
+        "미국 국채 수익률이 상승하고 있으며, 수익률 곡선이 가파르게 확장되고 있다.",
+        "이는 경제 데이터에 따른 반응으로 해석된다.",
+        "향후 금리 인상 가능성에 대한 우려가 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리가 상승할 가능성을 확인해야 한다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c871e612",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 은행주, 12일 연속 하락 후 약세장 진입",
+      "preview_ko": "은행주가 하락세를 이어가고 있다.",
+      "published_at": "2026-12-16T18:05:33Z",
+      "source": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcE9mcGhJYnZvWEtvXzQ4aHFlX3JUckM5eDYwN2hXeHRSLUZVVUVDY3N0M3ZpSV8zZHlCdV84bk05eDN3MzNSeXZfRllVc0dXVUFMSUI5djhESDhtVmFsX2R0LUVxNUZRLXBYX2hORzR1ME91LVM3VVdzNkJyQXJvdVV6WFNYZjNwSGNYem10RFRodkREOVF0QlNNbVY3MEZMN3p2dkVmWUxocms4WUNJZE1icUJVZ3pwVEE?oc=5",
+      "summary_ko": [
+        "미국 은행주가 12일 연속 하락하며 약세장에 진입했다.",
+        "수익률 상승과 사이버 리스크가 주요 원인으로 지목된다.",
+        "이로 인해 금융 시장 전반에 부정적인 영향이 우려된다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금융주가 미국 은행주 하락을 따라 약세로 출발하는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1ac781c3",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "10년 만기 국채 수익률 4.899%로 상승",
+      "preview_ko": "국채 수익률이 상승하며 시장에 영향 미침.",
+      "published_at": "2026-12-16T18:02:20Z",
+      "source": "PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb01ERVJhYnoyWDZYek9jdy1hSUJ6TWlHM0txaWJucWlxVG1BRDYyeGU5SjlkUlMzSE54TFppODdmX3hwQkktNmhBVjlvbTRWVnlwVGNuUTBNd2RyRDVCN29RUzhhYmJNcFZVMWFqMC1TR2ZMam5ETW85WmVadzhMeF9IMWowMTc4MVRWdFBGUXEzZnctdXcteA?oc=5",
+      "summary_ko": [
+        "10년 만기 국채 수익률이 4.899%로 상승했다.",
+        "소매 판매가 예상보다 부진한 결과를 보였다.",
+        "이는 금리 인상 우려를 더욱 부각시키고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리가 상승할 가능성을 확인해야 한다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ae644e5e",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "국채 수익률과 대출 리스크가 모기지 금리에 영향",
+      "preview_ko": "모기지 금리가 상승할 가능성이 있다.",
+      "published_at": "2026-12-16T17:52:21Z",
+      "source": "Legis1",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwRGN5ZXprLVl1UjN2RzBJYUd1c09DUngyQkVoTWtPZlhDeG9oTmRHWS1jMjlFZDhpUHFlMTBId2xydWI4WWtnOVdweXg3VnRSTW1EeFg5Z1ZvMkZ2UjdvN1VIdVk3Wk5qNWhRT1BQRVo1TjVYazZLSmdJU3pqUQ?oc=5",
+      "summary_ko": [
+        "국채 수익률 상승과 대출 리스크가 모기지 금리에 영향을 미치고 있다.",
+        "이는 주택 시장에 부정적인 영향을 줄 수 있다.",
+        "향후 금리 인상에 대한 우려가 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 주택 관련 업종의 영향을 확인해야 한다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_69f771f5",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "연준, 금리 인상 계획 발표 - 암호화폐 시장에 미칠 영향은?",
+      "preview_ko": "금리 인상이 암호화폐 시장에 미칠 영향에 대한 분석.",
+      "published_at": "2026-12-16T17:20:00Z",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXRSb2RqR1lKZEo1Wk1ralduRHFHNFN6YUZoemhQN1BVRkw1NnQ0R1RsUHV5ZGNzZGVrZ3lrVUhTWkpoSEdMRENwQmIyVTBtWFUtMEJsaGJTUWNDQWZmR3hXT2owa05ZMHREd1J4VmxObFF6TXEwZWxsZXBuaDdubzE2VHFGOEtRUFNmNEN3bXpTaWFCUU1VRnJUc2pCZnRYT0dmUnhPREJMN05XVUxqRmZLMA?oc=5",
+      "summary_ko": [
+        "연준이 금리 인상 계획을 발표했다.",
+        "이는 암호화폐 시장에 미칠 영향에 대한 우려를 불러일으킨다.",
+        "금리 인상이 경제 전반에 미칠 영향이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3e9ea965",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 채권 시장, 경기 침체 경고 신호 약화",
+      "preview_ko": "경기 침체 우려가 줄어들고 있다.",
+      "published_at": "2026-12-16T16:54:56Z",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1dlc2xSa2pFc0FPcDdwemloN2dkTUlpQ3pPeXVab282b2lHTXk2cFplOEZlYTBHVlEyRVk3czBuNDdSQ1lDNnN2dUM3MXhLYlFSQnVBajhJRGo2SEVMcGFfU2JnTEVvLW1XeHo2MGx4d2s3VTFWejVlSWJGTVFHSE5kdnhkbUVNNlg5VThsNVBEVHhkZkpSSXh0MDF2dlNOV0tkb0dneVRGZmFlVXNDSFNjdHAzeXhaSkUxaUFvYlMtNnJHWmZLYlZfbkY0R2p6SnY1dzhBZ1MzYjhxSGdLLVkyYmVUMEhxd2NZ0gHwAUFVX3lxTE5Edkp6Slp0TGdDdVROWVUwQWlrNFduaFZYc3lFR0Zpb3FzQlY0WmdKaElOMjRTT18xdHlNUlBVRXBlS0tkNUROMW5ueEt2anNVOHFZQ3pjcXM0cTRQYnBJNGwwcnJjWWEtUGNBTnJDT0NxdW83a002V1o4ZGp2YXlWd21vUGNZVWQ1Z1A2TTNpaU9UVXg5RFpneFpsM21FNGEzOVRhTXVkZ1BjZEt0OEhwNFVnWTRueVBOTWFuWW95ZUdKOUhpWUg5ZkFwV3Z4Ty1BLUpvYjNnOEZzaEcya0FsQWJ3UmRqbHctYXpsZnM2cw?oc=5",
+      "summary_ko": [
+        "미국 채권 시장이 경기 침체 경고 신호를 약화시키고 있다.",
+        "이는 글로벌 경제에 대한 우려를 덜어줄 수 있다.",
+        "향후 경제 지표에 대한 주의가 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1df6fd61",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "연준 금리 인상이 인플레이션에 미치는 영향 분석",
+      "preview_ko": "금리 인상이 인플레이션을 낮추지 못할 수 있다는 분석.",
+      "published_at": "2026-12-16T16:42:00Z",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFhPOUQ5YkNYbEtvaEs1emhpM1BhdmFyNGhocHpJZ2VlaTBqc0RBR2duVWh0NURYR0ZhdldLYndERW5yM0s1MGFSaEFMLUJwbXI2YWFqY2JUMkF0a2JvbVVQaXFMNVFmNWxTSGl2aHB1d3gxTC02ckl0RU9qalhqMTBHd0VaakJncVVhbU90TjRDN0ozUmlzX08wYWwzUUZ0Y3JFV2hrczgzQV9qeDdXcWMwN3huR2dGcDdHcjlERGdNRFNucWw0YWExYw?oc=5",
+      "summary_ko": [
+        "연준의 금리 인상이 인플레이션을 빠르게 낮추지 못할 것이라는 분석이 있다.",
+        "이는 경제에 부정적인 영향을 미칠 수 있다는 우려를 낳고 있다.",
+        "향후 경제 지표에 대한 주의가 필요하다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_413d7f2e",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 경제 데이터 발표 후 국채 수익률 혼조세",
+      "preview_ko": "경제 데이터 발표 후 국채 수익률이 혼조세를 보이고 있다.",
+      "published_at": "2026-12-16T16:28:00Z",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+      "summary_ko": [
+        "미국 경제 데이터 발표 후 국채 수익률이 혼조세를 보이고 있다.",
+        "유럽존 국채 수익률은 하락세를 보이고 있다.",
+        "이는 글로벌 경제에 대한 우려를 반영하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_826bd07a",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "금 가격 안정세 - 낮은 유가와 지속적인 인플레이션 고려",
+      "preview_ko": "금 가격이 안정세를 보이고 있다.",
+      "published_at": "2026-12-16T16:25:56Z",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
+      "summary_ko": [
+        "금 가격이 낮은 유가와 지속적인 인플레이션을 고려해 안정세를 보이고 있다.",
+        "이는 안전 자산 선호를 반영하고 있다.",
+        "향후 금리 인상에 대한 우려가 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_015fa192",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "금 가격 1만 루피 아래로 하락 - 연준 금리 결정의 영향은?",
+      "preview_ko": "금 가격이 하락세를 보이고 있다.",
+      "published_at": "2026-12-16T15:55:49Z",
+      "source": "LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rUDVKeTdqN05zNUluYUkwbEw4YlFNYzRSWlhJaGstQW9OUXlwTkxoTGhvS2FwU2xPWHMzcXBZVmhENGJnUmRpeXBSSk5mWEZoZU9WNHN4Ykx0WnFPbjdwc3F0b3YxN25aTXcwUUNQTU9lNVFtRks3cl84SQ?oc=5",
+      "summary_ko": [
+        "금 가격이 1만 루피 아래로 하락했다.",
+        "연준의 금리 결정이 추가 하락을 유도할 수 있다는 우려가 있다.",
+        "이는 안전 자산 선호에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_b30a3932",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 국채 시장 변동성이 글로벌 지표로",
+      "preview_ko": "미국 국채 시장의 변동성이 글로벌 금융 지표로 작용.",
+      "published_at": "2026-12-16T15:12:00Z",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYVdZYjRDeGZOc0x3Y0IwVXQ4Q25sNURQOV9qdEpmZEpiVkVSOVk5Y1hWaVZHRzlXQl9oRGVWdTZnOEVxRHhDYzhRbHpZR0ZrNjVHZVdpZVFueHJnbzRfMHBja0JqMHVQYVVBRVpUTUgzeWFsNk5IM04tNnM0amNIVkctSFRqWGJJbnJkaEJ4a0Vrb0N6T0NQWGl6Vmd6eG42YnAxYWNyOGNSQmNGdUVTWWMyN1Ixdw?oc=5",
+      "summary_ko": [
+        "미국 국채 시장의 변동성이 글로벌 금융 조건 지표로 부각되고 있다.",
+        "이로 인해 투자자들이 시장의 방향성을 재조정하고 있다.",
+        "국내 시장에서도 이러한 영향을 주목할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_992475ff",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "채권 시장의 경기 침체 지표 약화",
+      "preview_ko": "채권 시장의 경기 침체 지표가 약화되고 있다.",
+      "published_at": "2026-12-16T15:10:45Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+      "summary_ko": [
+        "채권 시장의 경기 침체 지표가 예전만큼 위협적이지 않다는 분석이 나오고 있다.",
+        "이로 인해 투자자들의 심리가 변화하고 있다.",
+        "국내 시장에서도 이러한 변화가 반영될 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_67892438",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "글로벌 채권 수익률 상승, 인플레이션과 AI 지출 영향",
+      "preview_ko": "글로벌 채권 수익률이 상승하고 있다.",
+      "published_at": "2026-12-16T15:04:47Z",
+      "source": "Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kem9zSjdVbkJ5cjhpNW00RWpOSVBPSllTUV9CSkZfR01kMVF2cTZSVHJCYTBkWnIwRVJ0Nmw0bUc5amY5MTQ1cFJnX1ItVXJscktGWEpsWWU1RW5hQnRUQ1Z2alpBQWljWXJnMVRSOGdfREJ4MGc?oc=5",
+      "summary_ko": [
+        "글로벌 채권 수익률이 인플레이션과 AI 지출 증가로 인해 상승하고 있다.",
+        "이러한 변화는 투자자들에게 새로운 기회를 제공할 수 있다.",
+        "국내 시장에서도 채권 수익률 변화에 주목할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1e4d6401",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 국채 수익률 5% 근접, 기록적인 자금 유입",
+      "preview_ko": "미국 국채 수익률이 5%에 근접하고 있다.",
+      "published_at": "2026-12-16T14:59:27Z",
+      "source": "cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50OFplRkRQNTBYQUJNbGVnTzF4ZlJsZFFxS0F1Y3N6NGNjUldCbHpGRHZhcTBpbTJkNkpLUXhrQjRkS1M4ajRZT2ZqWlg3dHpUNTNtX1dGTkxSaEFoa1BDZjBJc25YcWJWekE?oc=5",
+      "summary_ko": [
+        "미국 국채 수익률이 5%에 근접하면서 기록적인 자금 유입이 발생하고 있다.",
+        "이러한 현상은 투자자들의 관심을 끌고 있다.",
+        "국내 시장에서도 채권 투자에 대한 관심이 높아질 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_286c9629",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "금리 상승이 주요 경제의 채권 시장 재편",
+      "preview_ko": "금리 상승이 주요 경제의 채권 시장을 재편하고 있다.",
+      "published_at": "2026-12-16T14:57:45Z",
+      "source": "Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kakNjLWJfa3I3RVBSSVRhbmdWSU1pY2xOZFJFUUg2YWZWSWIwRVR0SkNNYlNKdjY0dU15Q0J0MjBtanJqQ1ZkbFN4MDVDcXlYMk1wNTVkQm4yZFhwSEhfeTJOb2M?oc=5",
+      "summary_ko": [
+        "금리 상승이 주요 경제의 채권 시장을 재편하고 있다는 분석이 나오고 있다.",
+        "이로 인해 투자자들의 전략이 변화하고 있다.",
+        "국내 시장에서도 이러한 변화가 반영될 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_0905bb0b",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "글로벌 채권 수익률 상승, 인플레이션 위험 재평가",
+      "preview_ko": "글로벌 채권 수익률이 상승하고 있다.",
+      "published_at": "2026-12-16T14:54:16Z",
+      "source": "bsinews.id",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIb2FsXzJVTnZOTzZKLTItdEcwZkREZE4zb2FoNXlzSWpHeXFjZHl3Z3F1Q2xLT0UyZGRveUcxNEZwbm9XWXlDclJLYVhnNmpLUV9ZUlY2MlE4MVVHajluaU1Qd0g4NkNvT29kU1Zn?oc=5",
+      "summary_ko": [
+        "글로벌 채권 수익률이 상승하면서 투자자들이 인플레이션 위험을 재평가하고 있다.",
+        "이러한 변화는 시장의 방향성을 바꿀 수 있다.",
+        "국내 시장에서도 이러한 영향을 주목할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_ec6f8102",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "비트코인 하락, 연준 금리 인상 기대감 증가",
+      "preview_ko": "비트코인이 하락하면서 연준의 금리 인상 기대감이 커지고 있다.",
+      "published_at": "2026-12-16T14:46:18Z",
+      "source": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jbTd1MUlLNHdHdlAxa2JhTDJsRk9FeWRhb3RURVp0SnN1U1dvblFISlVhTkItcjhiaEFB?oc=5",
+      "summary_ko": [
+        "비트코인이 하락하면서 연준의 금리 인상 기대감이 증가하고 있다.",
+        "이로 인해 금융 시장의 변동성이 커질 수 있다.",
+        "국내 시장에서도 이러한 변화가 반영될 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_86e27005",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "연준 금리 인상, 금 가격과 글로벌 시장에 미치는 영향",
+      "preview_ko": "연준의 금리 인상이 금 가격에 영향을 미치고 있다.",
+      "published_at": "2026-12-16T14:40:02Z",
+      "source": "LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RWjVDZU02ZmhybzhMaTZiQXowdS0zRVVCXzZMSlo3V0Ywbk5GRE5DdWV2OFg0Vmg1bUk3RkFpZWVsZ2l1ZHp0dkFYNHdTU01YRWV2LTlsZi1NR0pFcW96aXU3dW5UVGduZkZBRzUzUDdGeHo4cC1MRGdB?oc=5",
+      "summary_ko": [
+        "연준의 금리 인상이 금 가격과 글로벌 시장에 미치는 영향이 분석되고 있다.",
+        "이러한 변화는 투자자들에게 중요한 시사점을 제공할 수 있다.",
+        "국내 시장에서도 금 가격 변화에 주목할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_54f64052",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "JPMorgan, 달러 강세에 대한 전망 강화",
+      "preview_ko": "JPMorgan이 달러 강세에 대한 전망을 강화하고 있다.",
+      "published_at": "2026-12-16T14:31:36Z",
+      "source": "The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQXlqNWFTYkxGS2ZGNlFVZjktRTJlM2FuNkM2ZE11V2JkdTJJLXZva1BXWWdYZXRvU2RNQ2dEdlYtN2VWRUQ4MnlIOUs3MDdtX1BsOFNnVjdYbjJYb08ydmxXUUVfSTVhcHZtZGhQRmNNb0p6WDRqcndpcnowc1dnVkY3OA?oc=5",
+      "summary_ko": [
+        "JPMorgan이 달러 강세에 대한 전망을 강화하고 있다는 소식이 전해졌다.",
+        "이로 인해 외환 시장의 변동성이 커질 수 있다.",
+        "국내 시장에서도 이러한 변화가 반영될 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "원 / 달러 +2.42%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_9f749b3b",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 국채 수익률 반등, 경제 및 금리 전망 재평가",
+      "preview_ko": "미국 국채 수익률이 반등하고 있다.",
+      "published_at": "2026-12-16T13:54:37Z",
+      "source": "Economies.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb29lUHFTdUJDZTNhQ2VUM0Z3QmV0cW9BMnNZdkFWTHVrSkxrLWNsUHRhUzFhNUtjRnprOGVaUDhGT2tnVHg4eWlrZU9rejN2d1JQd2tUU20xWUc1MGZJYnhZR1liTm5ha1YyQS1JZ3EtaGpRV0FLQlo2eDdRLUZNZDRmR256ZjNCeURtNUNJblpHTEk3em9KVDV2VlllalE4T09ldkk1OXFmc2wyM3pMOExvZkV3S0VwLURFZ0E1ZnlDR0NrZEotZnZmNVFsTk8wdWZzRUtnd1I?oc=5",
+      "summary_ko": [
+        "미국 국채 수익률이 반등하면서 경제 및 금리 전망이 재평가되고 있다.",
+        "이러한 변화는 투자자들에게 중요한 시사점을 제공할 수 있다.",
+        "국내 시장에서도 이러한 영향을 주목할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 영향은 제한적일 것으로 보인다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_58fd0b33",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "산타 랠리 기대감 약화로 세계 증시 불안",
+      "preview_ko": "산타 랠리 기대감이 사라지며 증시가 흔들리고 있다.",
+      "published_at": "2026-12-16T13:41:41Z",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+      "summary_ko": [
+        "세계 증시가 산타 랠리 기대감이 사라지며 불안정한 모습을 보이고 있다.",
+        "달러는 강세를 보이며 투자자들의 관심을 끌고 있다.",
+        "이러한 상황은 한국 증시에 부정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 글로벌 증시 불안에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_1676e51a",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "영국 물가 상승률 3.6% 유지, 금리 결정에 영향",
+      "preview_ko": "영국의 물가 상승률이 3.6%로 유지되고 있다.",
+      "published_at": "2026-12-16T13:34:00Z",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUNDd3FCbTZLUWt6bFk4T2V0RXh4VDh2aDJZak9EMUZGMVRzckVHOEFmemJuLTdlSmpTS1g0akxBN0hmaWlldlVVTktVQ1N4dHkySjZfNVVqREhScWsxcGJ4VGV1WGg1Sk5uRVJGV0l6TUMwMGpGNWNkY203bnlQbjBHaElVZWRyc3pLVQ?oc=5",
+      "summary_ko": [
+        "영국의 물가 상승률이 3.6%로 고착화되고 있다.",
+        "이는 영국 중앙은행의 금리 결정에 중요한 요소가 될 수 있다.",
+        "한국 시장에도 금리 및 물가에 대한 우려가 반영될 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8fb4636a",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "투자자들, 주식 시장 매도 속 미 국채로 몰려",
+      "preview_ko": "주식 시장 매도 속에서 투자자들이 미 국채로 몰리고 있다.",
+      "published_at": "2026-12-16T13:31:02Z",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxONUJHVTFMZFNIZ2hWbWpSYkx2RnB3d3lmcThCSGNVRmVRY1pzM3pPT0dXaUZaREZCSzRUbG5jV0pvazJsTXkzVHQ1QjhSUjBnSWRfVDRBTnRIbWl2OXJfOHVjcm9ZTlVhVWtQQ3JoT0hrWl9ZYnB3ZVR1clN5MFVWclFOSGRud2pKZ3l5dnBJc0FsaV82UUNUa3RleFNSNXFxVDNORlJKS1h4NzZGRU5zbVhZYXVCeklLX3J6Z0hRZ1hiWC1mWUVTYzB0b0lVWVlyalloMDhPdC1kMVJLbEtmQm42dy1xY0xabTgzRnI1cTU2VDBnTks2RFVSUzhjcWprX3lLZEs4VmlkaU00SEVhemFRa2p2VjJzWF9FMU5kSzh6ZEZTczd4d3ZneXlfVzhlQnJSVkd2THo1VndNV3ZSQ2tzSDBuUVRwM1F5Tm56ckVRZFY3Z2lrdHlqVHJNY21VdkpyZElPMmh5eGlM0gHyAkFVX3lxTE1STGk3cGhQU2JiQzlrOFZQcWt2M0p6LXdodGQxbkpLZFM1TGFhN0ZETXdsMm13RXdGOXU1VVMtVmhzTE1xc0VxOTM5d25DLVhBbk9HcTJ2MWFRNDR5ajFJYW8tM0dZbENwejJpQzJodWlGZDMxX3hYengtZVpMVElSclpqNXhaVTNSRDJDMDZFYjN2dGVtMGRSS28wMFhfSzF1Yk5aZjRhMlNHN0VKa1FuMFN4eDYwVUJIZDBORmhJQ2phSnFxSE1GZXFaSFN5MnZiYmpacWctM0NCYkRWd2YzN2hCV3dxeFQ0UWlrODZwbDJkSy1fWnIxWmRkd2FSOTFPbF9NaG9QSWQ3cnlrRTh1a3A0aXNLVmF3ai1LMS1vWDRNTU8wRmpHbVJYZVdaYUwzdy1BNTl0SnRwNExZX0hXTUxkSUxlSnh2NGt5RmdqNkhpZHZRZWZvYmw0YjQ2cW8yemtnRG1nalc3X2hTbC1nWGc?oc=5",
+      "summary_ko": [
+        "주식 시장의 매도세 속에서 투자자들이 미 국채로 이동하고 있다.",
+        "10년물 국채 수익률은 4.84% 근처에서 유지되고 있다.",
+        "이러한 현상은 한국 채권 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응을 관찰할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8994b616",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "인도네시아, 금리 인상 신호로 루피아 강세 유도",
+      "preview_ko": "인도네시아가 금리를 인상하며 루피아 강세를 유도하고 있다.",
+      "published_at": "2026-12-16T13:29:37Z",
+      "source": "The Malaysian Reserve",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTV9HWks4c2xVRzFxUm84WVlVTTB0c3g2Y0FCcjA5WFpGMkktRktmVjRJWVNScDFxWUVGN2d6aFJ3d2d0U0M3Q3NVYWdVV3Izd3ZhZTdYM3BQeW1ubVFNSXBTMTR6NGhvb1YtaVNRejJnYWgwMVlmaFozb2lsUnMzTFpZbzVKZ3FDWldfVUhVNTZZdGM0UUQ1cFNNM0ZhaHdSdUE?oc=5",
+      "summary_ko": [
+        "인도네시아가 금리를 인상하며 추가 인상을 시사하고 있다.",
+        "이는 루피아 강세를 유도하고 있으며, 아시아 통화에 영향을 미칠 수 있다.",
+        "한국 원화에도 간접적인 영향을 미칠 가능성이 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 통화 시장의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_679aa060",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 고용 데이터 부진, 금리 인상 우려 완화",
+      "preview_ko": "미국의 고용 데이터 부진이 금리 인상 우려를 완화하고 있다.",
+      "published_at": "2026-12-16T12:41:02Z",
+      "source": "LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zendSeW56em5ET3JGb2NiUW01ZVZza1EzNE9sU3loOHNSMUVGbEJXNzNkWHpwZXNfS25GVlJIYzBLWnhMSjJjZDFIUkprWjhZYm9ZaFpiemoxdllhVXFLYnFrMU9mMzVDOVgzeG82ajZBWXgxRXppNHhB?oc=5",
+      "summary_ko": [
+        "미국의 고용 데이터가 부진한 모습을 보이며 금리 인상 우려를 완화시키고 있다.",
+        "이는 금리 정책에 대한 시장의 기대를 변화시킬 수 있다.",
+        "한국 시장에도 금리 관련 심리에 영향을 줄 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 금리 관련 지표의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_97a896cc",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 채권으로 돌아가는 자산 관리자들",
+      "preview_ko": "자산 관리자들이 미국 채권으로 돌아가고 있다.",
+      "published_at": "2026-12-16T12:20:50Z",
+      "source": "www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55TjNxUWZaN25fWXFuMFRwZklXbmlhNTltY0V1VnptUWVBVTJEOVc0MTRNYnVZanptYWM2LUJjSER0U1F2YW1KR2RXVDJneVdxMGRvWWtQV0tnUQ?oc=5",
+      "summary_ko": [
+        "자산 관리자들이 미국 채권으로 돌아가고 있으며, 이는 금리 회복과 관련이 있다.",
+        "이러한 현상은 한국 채권 시장에도 영향을 미칠 수 있다.",
+        "국내 채권 시장의 반응을 확인할 필요가 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 채권 시장의 반응을 관찰할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_a17f1f6f",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Wall Street returns to US bonds as yields after six-year slump",
+      "preview_ko": "",
+      "published_at": "2026-12-16T12:17:13Z",
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQlVZM0Q2THFjWFBrSzl0dHV0bkRSb05aSWdRY0FxVENhQ250M0NzTjhPZmZhY0tZY3FXRk95UXpMRmdLVVY3LThfR2tGZGZkZVd4U3BHeFAxRGktUXh0NnBvWlotRjB0eFYzSDkzWTV2QVNDTWtNVy1pYm9UV0x5UmxjSTBjWktRZnBuVE93UF9sV3ZU?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_5d405e9a",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Dollar Reaches Highest Level Since March 2025 as AI Inflows Boost Currency",
+      "preview_ko": "",
+      "published_at": "2026-12-16T12:15:17Z",
+      "source": "TOKENPOST",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03czdfS1k1UjFHRGNGbXZrb2J4cnhYZG1TX2dTV1dtV1g1T094X2R4a2QxS1VXa193V1hacFlEQXliNDhVRFJESFdDOFJhbktEWUdJVjdDQUt0NW8?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_90f7c676",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back",
+      "preview_ko": "",
+      "published_at": "2026-12-16T12:00:00Z",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHJUamVjbU85ZDZRSHhoeXo3VTFLdWZrMHBvdkV1WWFsTHRwMEZFY3JzVndsNjdUNUFlQXJ1c0l0NFRaMGJtMGVuWnFjR3d2SDN4bjdPNmlGRlI1M2RZVE9IZXBwc09wUFN0OVV2VGhpbWlQY2haaE5CSkFPTFVEXzBZQzd2bmpiRVZOY3VrZFd1U3EwMGxOUUlQQk5ZQ0xYU3FHZlJkZkdvb3hwWURrXzVR?oc=5",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_7951e183",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "미국 국채 수익률, 소매 판매 데이터 발표 대기",
+      "preview_ko": "미국 국채 수익률이 소매 판매 데이터 발표를 기다리고 있다.",
+      "published_at": "2026-12-16T12:00:00Z",
+      "source": "Rich Picks Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1BtbHdqY3dTcjhSemFqcXI5YW1jSi1TeHVwakNiUmhROW9CdlRSbDRjQlpueFJCNVF6TWt6dHE0dElGYml3U3JDWVBublRwbG80bzhWczNIemU5X1UtQ2JfVVZXUXYzV0tzdlh5c0Q4OURVeks2anV0ZG5QYlZ3NDlSV1ZfUFo1aFhzVVFhTl9TeWNJS0J0U3VR?oc=5",
+      "summary_ko": [
+        "미국 국채 수익률이 소매 판매 데이터 발표를 기다리고 있으며, 이는 시장에 영향을 미칠 수 있다.",
+        "소매 판매 데이터는 경제 지표로 중요한 역할을 한다.",
+        "한국 시장에도 관련된 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 경제 지표의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    }
+  ],
+  "calendar_actuals": [],
+  "total_batches": 15,
+  "failed_batches": 0,
+  "picked": [
+    "n_8002cdbf",
+    "n_da89a51c",
+    "n_c659215f",
+    "n_238b8a2c",
+    "n_54f64052",
+    "n_1411a885",
+    "n_306a3b93"
+  ],
+  "notes": [
+    "7 summaries replaced by titles: numbers not in article"
+  ],
+  "llm_usage": {
+    "gpt-4o-mini": 56417,
+    "gpt-5.5": 10586
+  }
+}
