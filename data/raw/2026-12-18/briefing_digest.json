@@ -1,0 +1,215 @@
+{
+  "run_date": "2026-12-18",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 27406.29,
+      "unit": null,
+      "change_pct": 4.39,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 27584.5,
+      "unit": null,
+      "change_pct": 5.09,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7196.6,
+      "unit": null,
+      "change_pct": 3.19,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7256.75,
+      "unit": null,
+      "change_pct": 4.08,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 20.26,
+      "unit": null,
+      "change_pct": -14.77,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 4.97,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": 8
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1339.76,
+      "unit": "원",
+      "change_pct": -0.08,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 10180.03,
+      "unit": null,
+      "change_pct": 8.65,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 24,
+    "label": "극도의 공포",
+    "vix": 20.26
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "부정적인 감마 언와인드가 주식 시장 급등의 원인?",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 +4.39%",
+        "S&P 500 +3.19%"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장의 변동성 확인 필요."
+      }
+    },
+    {
+      "title_ko": "트럼프의 중국 반도체 발언에 엔비디아 10% 상승",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "NVDA +11.75%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 관련 주식의 반응을 주목할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "AI 주식, 손실 후 반등",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "필라델피아 반도체 +8.65%",
+        "반도체 ETF +8.73%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 AI 관련 주식의 반응 확인 필요."
+      }
+    },
+    {
+      "title_ko": "나스닥, 국채 수익률 상승에도 3% 상승",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 +8bp"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 기술주가 나스닥 상승에 따라 강세로 출발하는지 확인."
+      }
+    },
+    {
+      "title_ko": "마이크론 실적이 산타랠리 촉발할 수 있다는 전망",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "MU +7.24%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "반도체 업종의 실적 발표가 긍정적인 영향을 미칠지 확인"
+      }
+    },
+    {
+      "title_ko": "모더나, 머크와 개발한 백신 긍정적 결과",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 제약 및 바이오 업종의 주가 반응 여부 확인."
+      }
+    },
+    {
+      "title_ko": "유럽중앙은행, 금리 인상 결정",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리 인상 가능성을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "AI 붐, 미국 수입 비용 급등의 원인",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 수입 관련 업종의 영향을 확인할 필요가 있다."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "NVDA",
+      "change_pct": 11.75,
+      "theme": "AI 반도체 · HBM"
+    },
+    {
+      "us_ticker": "AMD",
+      "change_pct": 11.6,
+      "theme": "AI 반도체 · HBM"
+    },
+    {
+      "us_ticker": "INTC",
+      "change_pct": 9.21,
+      "theme": "파운드리 · 첨단 공정"
+    },
+    {
+      "us_ticker": "AVGO",
+      "change_pct": 7.87,
+      "theme": "AI 반도체 · HBM"
+    },
+    {
+      "us_ticker": "MU",
+      "change_pct": 7.24,
+      "theme": "메모리 반도체"
+    },
+    {
+      "us_ticker": "AMAT",
+      "change_pct": 7.11,
+      "theme": "반도체 장비"
+    }
+  ],
+  "outlook": {
+    "direction": "gap_up",
+    "strong": true
+  }
+}
