@@ -1,0 +1,213 @@
+{
+  "run_date": "2026-12-21",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 27826.76,
+      "unit": null,
+      "change_pct": 1.53,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 28118.25,
+      "unit": null,
+      "change_pct": 2.67,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7301.33,
+      "unit": null,
+      "change_pct": 1.46,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7372.0,
+      "unit": null,
+      "change_pct": 2.44,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 17.39,
+      "unit": null,
+      "change_pct": -14.67,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 4.98,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": 1
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1344.02,
+      "unit": "원",
+      "change_pct": -0.68,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 10194.41,
+      "unit": null,
+      "change_pct": 0.14,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 52,
+    "label": "중립",
+    "vix": 17.39
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "AI 주도 주식 시장 호황, 소비자 지출 증가",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 +1.53%",
+        "S&P 500 +1.46%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 소비 관련 주식의 반응 여부 확인."
+      }
+    },
+    {
+      "title_ko": "미국 고용 데이터 약세로 금리 인상 우려 완화",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 +1.53%",
+        "S&P 500 +1.46%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 금속 관련 주식의 반응 여부를 확인."
+      }
+    },
+    {
+      "title_ko": "AI 실적 성장과 5% 국채 수익률 전망",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 +1bp"
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 실적 성장 여부를 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "미국 연준, 금리 25bp 인상",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 +1bp"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리 인상 가능성을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "인플레이션 보고서, 트럼프 경제에 재앙 경고",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 경제 지표에 부정적 영향 확인."
+      }
+    },
+    {
+      "title_ko": "AI 칩 수출 통제 법안 상원 통과",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "마이크론, 미국의 주요 수익 창출 기업으로 부상",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 마이크론의 실적에 따라 긍정적으로 반응할지 확인."
+      }
+    },
+    {
+      "title_ko": "이란 지지 후티, 사우디 제다 가스 회사 공격",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 에너지 업종의 직접적인 연결 고리 약함."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "TSLA",
+      "change_pct": 4.6,
+      "theme": "전기차 · 2차전지"
+    },
+    {
+      "us_ticker": "VST",
+      "change_pct": 3.22,
+      "theme": "원전 · 전력"
+    },
+    {
+      "us_ticker": "MSFT",
+      "change_pct": 2.95,
+      "theme": "클라우드 · 소프트웨어"
+    },
+    {
+      "us_ticker": "AAPL",
+      "change_pct": 2.75,
+      "theme": "스마트폰 부품"
+    },
+    {
+      "us_ticker": "ASML",
+      "change_pct": 2.74,
+      "theme": "EUV 노광"
+    },
+    {
+      "us_ticker": "BA",
+      "change_pct": 2.72,
+      "theme": "항공 · 방산"
+    }
+  ],
+  "outlook": {
+    "direction": "flat",
+    "strong": false
+  }
+}

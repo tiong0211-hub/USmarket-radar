@@ -1,0 +1,699 @@
+{
+  "schema_version": "1.1",
+  "run_date": "2026-12-21",
+  "weekday_ko": "월",
+  "us_session": "2026-12-18",
+  "us_market_closed": false,
+  "generated_at": "2026-12-20T21:22:24Z",
+  "run_status": "OK",
+  "banner": null,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "symbol": "^NDX",
+      "group": "index",
+      "required": true,
+      "value": 27826.76,
+      "unit": null,
+      "change": 420.47,
+      "change_pct": 1.53,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        25951.63,
+        25728.48,
+        26252.68,
+        27406.29,
+        27826.76
+      ],
+      "as_of": "2026-12-18T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형 비금융 기업 100개의 흐름을 보는 지수입니다. 국내 기술주와의 연결을 살펴보는 관찰 지표입니다."
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "symbol": "NQ=F",
+      "group": "futures",
+      "required": true,
+      "value": 28118.25,
+      "unit": null,
+      "change": 732.5,
+      "change_pct": 2.67,
+      "change_bp": null,
+      "contract": "2027-03",
+      "spark": [
+        25987.25,
+        25748.5,
+        26249.0,
+        27385.75,
+        28118.25
+      ],
+      "as_of": "2026-12-18T21:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "나스닥100 근월물 선물입니다. 미국장 마감 이후 분위기 변화를 보여주며, 현물과 기준 시각이 다를 수 있습니다."
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "symbol": "^GSPC",
+      "group": "index",
+      "required": true,
+      "value": 7301.33,
+      "unit": null,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33
+      ],
+      "as_of": "2026-12-18T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형주 시장 전반의 흐름을 확인하는 지수입니다."
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "symbol": "ES=F",
+      "group": "futures",
+      "required": true,
+      "value": 7372.0,
+      "unit": null,
+      "change": 175.75,
+      "change_pct": 2.44,
+      "change_bp": null,
+      "contract": "2027-03",
+      "spark": [
+        6991.75,
+        6899.0,
+        6972.25,
+        7196.25,
+        7372.0
+      ],
+      "as_of": "2026-12-18T21:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 근월물 선물입니다. 미국장 마감 이후에도 달라지는 시장 분위기를 볼 수 있습니다."
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "symbol": "^VIX",
+      "group": "volatility",
+      "required": true,
+      "value": 17.39,
+      "unit": null,
+      "change": -2.99,
+      "change_pct": -14.67,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        24.61,
+        25.4,
+        23.77,
+        20.38,
+        17.39
+      ],
+      "as_of": "2026-12-18T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 옵션 가격으로 계산한 시장의 예상 변동성입니다. 하락이 국내장 상승을 보장하지는 않습니다."
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "symbol": "^TNX",
+      "group": "rates",
+      "required": true,
+      "value": 4.98,
+      "unit": "%",
+      "change": 0.008,
+      "change_pct": null,
+      "change_bp": 1,
+      "contract": null,
+      "spark": [
+        4.86,
+        4.84,
+        4.89,
+        4.97,
+        4.98
+      ],
+      "as_of": "2026-12-18T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 10년 만기 국채 수익률입니다. 변화는 bp로 표시하며, 3bp는 0.03%포인트입니다."
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "symbol": "KRW=X",
+      "group": "fx",
+      "required": true,
+      "value": 1344.02,
+      "unit": "원",
+      "change": -9.18,
+      "change_pct": -0.68,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        1323.32,
+        1323.24,
+        1340.89,
+        1353.2,
+        1344.02
+      ],
+      "as_of": "2026-12-18T23:45:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "1달러당 원화 가격입니다. 값이 오르면 원화 약세를 뜻합니다. 역외 시세 기준이며 기준 시각을 함께 표시합니다."
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "symbol": "^SOX",
+      "group": "sector",
+      "required": false,
+      "value": 10194.41,
+      "unit": null,
+      "change": 14.38,
+      "change_pct": 0.14,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        8886.08,
+        8840.19,
+        9369.93,
+        10180.03,
+        10194.41
+      ],
+      "as_of": "2026-12-18T21:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 반도체 업종 지수입니다. 국내 반도체 업종과의 연결을 관찰하는 데 초점을 둡니다."
+    }
+  ],
+  "sentiment": {
+    "source": "VIX",
+    "vix": 17.39,
+    "score": 52,
+    "label": "중립",
+    "label_en": "NEUTRAL",
+    "method": "vix_percentile_252d_v0",
+    "note_ko": "VIX 기반 자체 산출 · CNN Fear & Greed 아님"
+  },
+  "outlook": {
+    "direction": "flat",
+    "strong": false,
+    "basis_ko": "반도체(SOX) +0.14% · 한국 ETF(EWY) −2.64% · VIX −14.67%",
+    "hit_rate": null,
+    "test_days": 0,
+    "calibrated": "2026-12-02",
+    "method": "sox_ewy_vix_ols_v1",
+    "note_ko": "시가 이후 장중 흐름은 밤사이 지표로 예측하기 어렵습니다."
+  },
+  "calendar": {
+    "released": [
+      {
+        "time_utc": "2026-12-18T15:00:00Z",
+        "event": "Revised UoM Consumer Sentiment",
+        "event_ko": "미시간대 소비자심리(확정)",
+        "importance": "medium",
+        "forecast": "55.8",
+        "previous": "55.7",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": "소비"
+      },
+      {
+        "time_utc": "2026-12-18T15:00:00Z",
+        "event": "Revised UoM Inflation Expectations",
+        "event_ko": "Revised UoM Inflation Expectations",
+        "importance": "medium",
+        "forecast": null,
+        "previous": "3.5%",
+        "actual": null,
+        "actual_source": null,
+        "tag_ko": null
+      }
+    ],
+    "upcoming": [],
+    "status": "ok"
+  },
+  "news": [
+    {
+      "id": "n_2121e221",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 주도 주식 시장 호황, 소비자 지출 증가",
+      "preview_ko": "AI 주도 주식 시장 호황이 소비자 지출을 증가시키고 있다.",
+      "published_at": "2026-12-20T15:00:00Z",
+      "source": "Times Leader",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONk4tOFViM05ENGhaY0c5XzU5dzJmSWhJZlhhaFRFLVFmaFF3Rm02VkNocHo1b2NBd1hUSF9MUFZqWU5weThYWDZUajV2TGhQRjZ3cFV0QjZuYmdpUThUSWJIOFBseXllc2RlWF9wM3NoTTZOTVo4alpabDdQV0NEdFloRUlDeFdaWjVxMkdlUTV1U01VMDhCMWc2WGhsM01jSE8yemR4N0x1S0lESmVabHlkYWVBcXZNQ2dicDdn?oc=5",
+      "summary_ko": [
+        "AI 주도 주식 시장의 호황이 소비자 지출을 증가시키고 있다.",
+        "이는 경제 전반에 긍정적인 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 소비 관련 주식의 반응 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "나스닥100 +1.53%",
+        "S&P 500 +1.46%"
+      ],
+      "coverage": 3
+    },
+    {
+      "id": "n_556ae817",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 고용 데이터 약세로 금리 인상 우려 완화",
+      "preview_ko": "약한 고용 데이터가 금리 인상 우려를 완화했습니다.",
+      "published_at": "2026-12-20T13:15:42Z",
+      "source": "LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrYkJEbV9MS0MtcUpORFRLX0hGcXlEVlBkNlJwejJSYm5Hd3Y3ZHVGdGdsSHowaUJBU01LWWp6RkplNWdsS1JHX3Y5Vzh4b3N6NERoQjZiLV9odDVaaGVJcFVMRGIyWlpoZTdrSzZCcHprSE5TSzdXYVNrYw?oc=5",
+      "summary_ko": [
+        "미국의 고용 데이터가 약세를 보이며 금리 인상 우려를 완화했습니다.",
+        "이로 인해 금 가격이 소폭 상승했습니다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 금속 관련 주식의 반응 여부를 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "나스닥100 +1.53%",
+        "S&P 500 +1.46%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_5421b243",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 실적 성장과 5% 국채 수익률 전망",
+      "preview_ko": "AI 실적 성장과 국채 수익률이 주목받고 있다.",
+      "published_at": "2026-12-20T18:35:00Z",
+      "source": "kalkine.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZk96eWJKNVJSUGVtZDZiS2UzcVE1T0tTeURmWHBZd3VZeWdnQkxYX3BjTUZDVjEyMWlkeUNvLXJRY1h1enFWVUVKaWNjWGYxM28yZW92eTdyWGt4aExsVUxJSXhEeDNJdFdWdVBzMkhLZnBnRGRmYndsNENBeElraEJVS3FleFFTVm5tcERxbVowN2hnSVpyZzlMYnFPcUhRRUgwY1ZVZ3ZBNzVLdy1WVVplZ1lXUWdsWF9QLWZzVkNsQ3BOcDRsUFBHMFYyQzExMHA0bF9mN1Y0ZDg4?oc=5",
+      "summary_ko": [
+        "AI 관련 기업의 실적 성장 전망이 긍정적이다.",
+        "국채 수익률이 5%에 이를 것으로 예상된다.",
+        "엔비디아 주가가 정점에서 절반으로 줄어들 것으로 보인다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종의 실적 성장 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [
+        "미국 10년물 +1bp"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_bd0b08a3",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 연준, 금리 25bp 인상",
+      "preview_ko": "미국 연준이 금리를 25bp 인상했다.",
+      "published_at": "2026-12-20T16:59:10Z",
+      "source": "LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOdEJNUnBpbHViaWNqLXFvVkhtZnpHbnR4ZjlDdi1idGZ2YjlxaG5EY2YwWGhoQ3AtX3VXNE9jV2QwcTRaZDYxZGdwSVdXWEtoNnFyRGVFWHRmWTJBdXZsdG52YnZlUTZwYlY5c3FVTmxveV8wYkEw?oc=5",
+      "summary_ko": [
+        "미국 연준이 금리를 25bp 인상했다.",
+        "2027년에 두 차례 추가 인상이 예상된다.",
+        "이 결정이 인도 시장에 미치는 영향이 주목받고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리 인상 가능성을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "미국 10년물 +1bp"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_5a2bb37c",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "인플레이션 보고서, 트럼프 경제에 재앙 경고",
+      "preview_ko": "인플레이션 보고서가 경제에 부정적 경고",
+      "published_at": "2026-12-20T16:21:01Z",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU5RbVBLZ2E4VVNmbkV6Wlk0eTJ6V1hxNVl5T0dDaWVlSEx5aXV2N3VXNnhtSzBkY3U3VnFmTzRYaHI4R3kwVF9jSVNqUEpmWEdqa2lUb1JmV0NpajM1WmJ3YjQwR3RjN3BsMVBDdnVCaU52Z3ctTGxpWWFZa19wVFJkUTdZREpmaE1panYyRmFobTQtSWZZOUp0MTdoX2o3S1U3UEMxd2M?oc=5",
+      "summary_ko": [
+        "새로운 인플레이션 보고서가 트럼프 경제에 재앙을 경고하고 있습니다.",
+        "이는 월스트리트의 AI 주식 시장에도 영향을 미칠 수 있습니다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 경제 지표에 부정적 영향 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_4c2dbfca",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI 칩 수출 통제 법안 상원 통과",
+      "preview_ko": "AI 칩 수출 통제 법안이 상원을 통과했다.",
+      "published_at": "2026-12-20T20:06:14Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "summary_ko": [
+        "AI 칩 수출 통제 법안이 상원을 통과했다.",
+        "법안에는 AI Overwatch Act와 Chip Security Act 등의 내용이 포함되어 있다.",
+        "이 법안은 하원으로 넘어갔다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_c6550a37",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "마이크론, 미국의 주요 수익 창출 기업으로 부상",
+      "preview_ko": "마이크론이 S&P 500에서 높은 운영 이익을 기록할 예정이다.",
+      "published_at": "2026-12-20T15:01:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "summary_ko": [
+        "마이크론이 S&P 500 내에서 높은 운영 이익을 기록할 것으로 예상된다.",
+        "엔비디아를 제외하고는 마이크론이 가장 높은 수익을 올릴 예정이다.",
+        "미국 내 반도체 업종에 긍정적인 신호가 될 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 마이크론의 실적에 따라 긍정적으로 반응할지 확인."
+      },
+      "us_tickers": [
+        "MU"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_637404de",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이란 지지 후티, 사우디 제다 가스 회사 공격",
+      "preview_ko": "후티가 사우디 제다의 가스 회사를 공격했다.",
+      "published_at": "2026-12-20T13:26:34Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "summary_ko": [
+        "이란 지지 후티가 사우디 제다의 가스 회사에 드론 공격을 했다.",
+        "사우디 주도의 연합군이 공격 사실을 확인했다.",
+        "이란과의 갈등이 에너지 시장에 미치는 영향이 우려된다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 에너지 업종의 직접적인 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "TSLA",
+      "name": "Tesla",
+      "change_pct": 4.6,
+      "theme": "전기차 · 2차전지",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "373220",
+          "name": "LG에너지솔루션",
+          "link": "supplier",
+          "relation_ko": "배터리 공급"
+        },
+        {
+          "code": "066970",
+          "name": "엘앤에프",
+          "link": "same_theme",
+          "relation_ko": "양극재 테마"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "VST",
+      "name": "Vistra",
+      "change_pct": 3.22,
+      "theme": "원전 · 전력",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "034020",
+          "name": "두산에너빌리티",
+          "link": "same_theme",
+          "relation_ko": "원전 기자재"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "MSFT",
+      "name": "Microsoft",
+      "change_pct": 2.95,
+      "theme": "클라우드 · 소프트웨어",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "클라우드AI"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-12-09"
+    },
+    {
+      "us_ticker": "AAPL",
+      "name": "Apple",
+      "change_pct": 2.75,
+      "theme": "스마트폰 부품",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "011070",
+          "name": "LG이노텍",
+          "link": "supplier",
+          "relation_ko": "카메라모듈"
+        },
+        {
+          "code": "090460",
+          "name": "비에이치",
+          "link": "supplier",
+          "relation_ko": "FPCB"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "ASML",
+      "name": "ASML ADR",
+      "change_pct": 2.74,
+      "theme": "EUV 노광",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "101490",
+          "name": "에스앤에스텍",
+          "link": "same_theme",
+          "relation_ko": "블랭크마스크"
+        },
+        {
+          "code": "036810",
+          "name": "에프에스티",
+          "link": "same_theme",
+          "relation_ko": "펠리클"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    },
+    {
+      "us_ticker": "BA",
+      "name": "Boeing",
+      "change_pct": 2.72,
+      "theme": "항공 · 방산",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "047810",
+          "name": "한국항공우주",
+          "link": "supplier",
+          "relation_ko": "기체 부품"
+        },
+        {
+          "code": "067390",
+          "name": "아스트",
+          "link": "supplier",
+          "relation_ko": "동체 부품"
+        }
+      ],
+      "mapping_source": "theme_map.yaml",
+      "mapping_reviewed": null
+    }
+  ],
+  "themes_rule_ko": "S&P 500(+1.46%)보다 1%p 이상 오른 종목만",
+  "briefing": {
+    "direction": "flat",
+    "direction_ko": "보합 우세",
+    "confidence": "medium",
+    "headline_ko": [
+      "미 증시 상승,",
+      "전기차 확인"
+    ],
+    "headline_emphasis": "전기차",
+    "points": [
+      {
+        "title_ko": "위험선호",
+        "text_ko": "나스닥100과 S&P 500 상승을 관찰."
+      },
+      {
+        "title_ko": "금리환율",
+        "text_ko": "미국 10년물은 +1bp, 원 / 달러는 하락."
+      },
+      {
+        "title_ko": "국내연결",
+        "text_ko": "전기차 · 2차전지와 반도체 반응 확인."
+      }
+    ],
+    "focus_chips": [
+      {
+        "label": "전기차",
+        "anchor": "#news"
+      },
+      {
+        "label": "전기차 · 2차전지",
+        "anchor": "#themes"
+      }
+    ],
+    "risks_ko": [
+      "금리 인상 이슈와 AI 칩 수출 통제 반응 주의."
+    ],
+    "source": "gpt-5.5",
+    "label": "참고용"
+  },
+  "sources": [
+    {
+      "name": "yfinance",
+      "items": [
+        "NDX",
+        "NQ",
+        "SPX",
+        "ES",
+        "VIX",
+        "US10Y",
+        "USDKRW",
+        "SOX",
+        "themes"
+      ]
+    },
+    {
+      "name": "KRX 상장 목록(FinanceDataReader)",
+      "items": [
+        "themes"
+      ]
+    },
+    {
+      "name": "Forex Factory",
+      "items": [
+        "calendar"
+      ]
+    },
+    {
+      "name": "CNBC Top News RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "CNBC Markets RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "MarketWatch Top Stories RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - US stocks RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - Fed / rates RSS",
+      "items": [
+        "news"
+      ]
+    }
+  ],
+  "warnings": []
+}
