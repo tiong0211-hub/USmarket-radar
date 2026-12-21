@@ -1,0 +1,9 @@
+{
+  "source": "VIX",
+  "vix": 16.95,
+  "score": 58,
+  "label": "탐욕",
+  "label_en": "GREED",
+  "method": "vix_percentile_252d_v0",
+  "note_ko": "VIX 기반 자체 산출 · CNN Fear & Greed 아님"
+}

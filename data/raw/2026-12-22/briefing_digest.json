@@ -1,0 +1,212 @@
+{
+  "run_date": "2026-12-22",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 27897.92,
+      "unit": null,
+      "change_pct": 0.26,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 28179.75,
+      "unit": null,
+      "change_pct": 2.96,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7349.16,
+      "unit": null,
+      "change_pct": 0.66,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7419.5,
+      "unit": null,
+      "change_pct": 2.83,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 16.95,
+      "unit": null,
+      "change_pct": -2.53,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 5.01,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": 3
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1333.09,
+      "unit": "원",
+      "change_pct": -0.43,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 10125.62,
+      "unit": null,
+      "change_pct": -0.67,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 58,
+    "label": "탐욕",
+    "vix": 16.95
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "10년물 국채 수익률 5% 회복, 상승 이유는?",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "미국 10년물 +3bp"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 채권 시장의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "AI 회복에 힘입어 주식 시장 상승",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [
+        "나스닥100 +0.26%",
+        "S&P 500 +0.66%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 업종이 AI 회복에 따른 영향을 받는지 확인."
+      }
+    },
+    {
+      "title_ko": "알파벳, AI 출시로 주가 반등",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "GOOGL +2.72%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 IT 대기업의 AI 관련 주가 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "어플라이드 머티리얼스 주가 하락 이유",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [
+        "AMAT −3.20%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 어플라이드 머티리얼스 하락을 따라 약세로 출발하는지 확인."
+      }
+    },
+    {
+      "title_ko": "앤트로픽, 나스닥-100에 합류",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 주식의 시장 반응을 확인할 필요."
+      }
+    },
+    {
+      "title_ko": "앤트로픽과 오픈AI, 새로운 모델 발표",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 AI 관련 기업의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "AI 칩 수출 통제 법안, 엔비디아 스캔들 후 하원 투표 예정",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 AI 관련 업종에 미치는 영향은 약함"
+      }
+    },
+    {
+      "title_ko": "골드만, 2027년 태양광 반등 전망",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 태양광 업종의 반등 여부 확인"
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "VST",
+      "change_pct": 6.46,
+      "theme": "원전 · 전력"
+    },
+    {
+      "us_ticker": "ALB",
+      "change_pct": 3.64,
+      "theme": "리튬 · 2차전지 소재"
+    },
+    {
+      "us_ticker": "BA",
+      "change_pct": 3.1,
+      "theme": "항공 · 방산"
+    },
+    {
+      "us_ticker": "GOOGL",
+      "change_pct": 2.72,
+      "theme": "인터넷 플랫폼 · 클라우드"
+    },
+    {
+      "us_ticker": "CEG",
+      "change_pct": 2.58,
+      "theme": "원전 · 전력"
+    },
+    {
+      "us_ticker": "AVGO",
+      "change_pct": 2.24,
+      "theme": "AI 반도체 · HBM"
+    }
+  ],
+  "outlook": {
+    "direction": "flat",
+    "strong": false
+  }
+}
