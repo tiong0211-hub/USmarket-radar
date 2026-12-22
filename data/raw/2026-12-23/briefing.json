@@ -1,0 +1,39 @@
+{
+  "direction": "gap_down",
+  "direction_ko": "갭하락 우세",
+  "confidence": "high",
+  "headline_ko": [
+    "미 기술주 하락,",
+    "반도체부터 확인"
+  ],
+  "headline_emphasis": "반도체",
+  "points": [
+    {
+      "title_ko": "위험회피",
+      "text_ko": "나스닥100과 S&P 500이 동반 하락했습니다."
+    },
+    {
+      "title_ko": "금리·환율",
+      "text_ko": "미국 10년물은 +0bp, 원 / 달러는 하락했습니다."
+    },
+    {
+      "title_ko": "국내연결",
+      "text_ko": "필라델피아 반도체 약세가 반도체에 부담입니다."
+    }
+  ],
+  "focus_chips": [
+    {
+      "label": "반도체",
+      "anchor": "#news"
+    },
+    {
+      "label": "디지털 광고 · 플랫폼",
+      "anchor": "#themes"
+    }
+  ],
+  "risks_ko": [
+    "오늘 밤 근원 PCE 물가와 GDP 확정치를 확인해야 합니다."
+  ],
+  "source": "gpt-5.5",
+  "label": "참고용"
+}
