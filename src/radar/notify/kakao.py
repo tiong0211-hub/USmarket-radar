@@ -48,7 +48,7 @@ class _RetryConnect(httpx.BaseTransport):
             try:
                 return self._inner.handle_request(request)
             except (httpx.ConnectError, httpx.ConnectTimeout) as exc:
-                log.warning("Kakao connection failed (%s): retrying in %ss", type(exc).__name__, delay)
+                log.warning("Kakao connection to %s failed (%s): retrying in %ss", request.url.host, type(exc).__name__, delay)
                 time.sleep(delay)
         return self._inner.handle_request(request)
 
@@ -126,7 +126,8 @@ def main(argv: list[str] | None = None) -> int:
         with client() as http:
             send(report, run_date, settings["site_url"], os.environ, http)
     except (KakaoError, httpx.HTTPError, KeyError, ValueError) as exc:
-        log.error("Kakao send failed: %s %s", type(exc).__name__, exc if isinstance(exc, KakaoError) else "")
+        host = exc.request.url.host if isinstance(exc, httpx.RequestError) and exc._request is not None else ""
+        log.error("Kakao send failed: %s %s %s", type(exc).__name__, exc if isinstance(exc, KakaoError) else "", host)
         return 1
     log.info("Kakao message sent")
     return 0
