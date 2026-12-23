@@ -91,6 +91,32 @@ jobs:
           gh secret set KAKAO_REFRESH_TOKEN -R "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/kakao_refresh_token"
           rm -f "$RUNNER_TEMP/kakao_refresh_token"
 
+  notify-retry:   # A failed send gets one more try on a fresh runner (new machine, usually a new IP):
+    # 2026-12-24 two sends from the same runner region could not connect to Kakao at all, while
+    # another repo's send from a different region went through.
+    needs: [build, notify]
+    if: ${{ always() && needs.notify.result == 'failure' && !startsWith(needs.build.outputs.run_status, 'SKIPPED') }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 60
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_ROTATED_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
+        run: uv run python -m radar.notify.kakao --date "${{ needs.build.outputs.run_date }}"
+      - name: Save rotated Kakao refresh token
+        if: ${{ always() && hashFiles(format('{0}/kakao_refresh_token', runner.temp)) != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
+        run: |
+          gh secret set KAKAO_REFRESH_TOKEN -R "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/kakao_refresh_token"
+          rm -f "$RUNNER_TEMP/kakao_refresh_token"
+
   flag-failure:
     needs: [build, deploy]
     if: always() && (needs.build.outputs.run_status == 'FAILED_INDICATORS' || needs.build.outputs.run_status == 'FAILED' || failure())
