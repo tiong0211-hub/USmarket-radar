@@ -13,6 +13,7 @@ import json
 import logging
 import os
 import sys
+import time
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
@@ -30,6 +31,33 @@ STATUS_KO = {"OK": "", "DEGRADED": " · 일부 데이터 누락", "FAILED_INDICA
 
 class KakaoError(Exception):
     pass
+
+
+RETRY_DELAYS = (5, 15, 30)  # seconds before each retry of a connection that never opened
+
+
+class _RetryConnect(httpx.BaseTransport):
+    """Retries only when the connection could not be opened, so no request was sent and a retry can
+    neither send the message twice nor reuse a refresh token Kakao may have rotated."""
+
+    def __init__(self, inner: httpx.BaseTransport, delays: tuple[float, ...]):
+        self._inner, self._delays = inner, delays
+
+    def handle_request(self, request: httpx.Request) -> httpx.Response:
+        for delay in self._delays:
+            try:
+                return self._inner.handle_request(request)
+            except (httpx.ConnectError, httpx.ConnectTimeout) as exc:
+                log.warning("Kakao connection failed (%s): retrying in %ss", type(exc).__name__, delay)
+                time.sleep(delay)
+        return self._inner.handle_request(request)
+
+    def close(self) -> None:
+        self._inner.close()
+
+
+def client(transport: httpx.BaseTransport | None = None, delays: tuple[float, ...] = RETRY_DELAYS) -> httpx.Client:
+    return httpx.Client(timeout=20, transport=_RetryConnect(transport or httpx.HTTPTransport(), delays))
 
 
 def _check(response: httpx.Response) -> dict:
@@ -95,8 +123,8 @@ def main(argv: list[str] | None = None) -> int:
     path = config.ROOT / "data" / "daily" / f"{run_date}.json"
     report = DailyReport.model_validate_json(path.read_text(encoding="utf-8")) if path.exists() else None
     try:
-        with httpx.Client(timeout=20) as client:
-            send(report, run_date, settings["site_url"], os.environ, client)
+        with client() as http:
+            send(report, run_date, settings["site_url"], os.environ, http)
     except (KakaoError, httpx.HTTPError, KeyError, ValueError) as exc:
         log.error("Kakao send failed: %s %s", type(exc).__name__, exc if isinstance(exc, KakaoError) else "")
         return 1

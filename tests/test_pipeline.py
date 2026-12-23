@@ -1187,3 +1187,24 @@ def test_kakao_error_keeps_only_status_and_code():
     with httpx.Client(transport=httpx.MockTransport(handler)) as client, pytest.raises(kakao.KakaoError) as err:
         kakao.send(None, RUN_DATE, "https://x.test/", {"KAKAO_REST_API_KEY": "K", "KAKAO_REFRESH_TOKEN": "RT"}, client)
     assert str(err.value) == "HTTP 401 KOE322"
+
+
+def test_kakao_client_retries_connection_failures():
+    # 2026-12-24: one ConnectTimeout to Kakao dropped the day's message. Connection-phase retries
+    # are safe for both calls (the request was never sent), so the client retries them.
+    from radar.notify import kakao
+
+    attempts = []
+
+    class FlakyTransport(httpx.BaseTransport):
+        def handle_request(self, request):
+            attempts.append(request.url.host)
+            if len(attempts) == 1:
+                raise httpx.ConnectTimeout("timed out", request=request)
+            if request.url.host == "kauth.kakao.com":
+                return httpx.Response(200, json={"access_token": "AT"})
+            return httpx.Response(200, json={"result_code": 0})
+
+    with kakao.client(FlakyTransport(), delays=(0, 0)) as c:
+        kakao.send(None, RUN_DATE, "https://x.test/", {"KAKAO_REST_API_KEY": "K", "KAKAO_REFRESH_TOKEN": "RT"}, c)
+    assert attempts == ["kauth.kakao.com", "kauth.kakao.com", "kapi.kakao.com"]
