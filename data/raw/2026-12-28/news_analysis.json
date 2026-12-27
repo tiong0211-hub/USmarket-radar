@@ -1,0 +1,487 @@
+{
+  "news": [
+    {
+      "id": "n_5252244f",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이스라엘, 레바논 동부 공습 시작",
+      "preview_ko": "이스라엘의 공습으로 중동 긴장이 고조되고 있다.",
+      "published_at": "2026-12-27T19:33:03Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+      "summary_ko": [
+        "이스라엘이 레바논 동부에 공습을 단행했다.",
+        "이번 공습은 헤즈볼라 군 사령관의 사망 이후 발생했다.",
+        "중동 지역의 긴장이 다시 고조되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_35981368",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "산타 랠리 기대와 반도체 수출 우려 충돌",
+      "preview_ko": "월가가 연말 랠리를 기대하고 있다.",
+      "published_at": "2026-12-27T14:17:41Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "summary_ko": [
+        "월가는 연말 산타 랠리를 기대하고 있다.",
+        "기술주 외의 기회를 모색하고 있다.",
+        "반도체 수출 우려가 시장에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 증시에서 기술주 외의 투자 기회를 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_58f47530",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이란, 핵 활동 강화 중",
+      "preview_ko": "이란의 핵 활동이 이전보다 강해졌다고 주장.",
+      "published_at": "2026-12-27T13:42:06Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "summary_ko": [
+        "이란의 원자력청장이 핵 활동이 강화되었다고 밝혔다.",
+        "국제 검사단의 접근을 허용할 계획이 없다고 전했다.",
+        "중동의 핵 긴장이 다시 고조되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_53c27485",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "이스라엘 경찰과 시위대 충돌",
+      "preview_ko": "이스라엘 내에서 시위와 경찰의 충돌이 발생했다.",
+      "published_at": "2026-12-27T07:11:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
+      "summary_ko": [
+        "이스라엘에서 시위대와 경찰 간의 충돌이 발생했다.",
+        "총리 Gadi Eisenkot가 폭력 진압을 다짐했다.",
+        "이스라엘 내 정치적 긴장이 고조되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_c1edbd99",
+      "category": "geopolitics_commodities",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "중국의 자동차 디자인 권리 도전",
+      "preview_ko": "중국 BYD가 영국의 자동차 디자인 권리를 도전하고 있다.",
+      "published_at": "2026-12-27T06:00:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "summary_ko": [
+        "중국 BYD가 랜드로버 디자인 권리를 도전하고 있다.",
+        "중국의 자동차가 서구 시장에서 경쟁력을 높이고 있다.",
+        "서구 자동차 제조업체들이 두 개의 전선에서 싸워야 하는 상황이다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 자동차 업종의 경쟁력 변화 여부를 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_219f7678",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 해군, 쿠바 근처에서 군함 발견",
+      "preview_ko": "미국 해군이 쿠바 근처에서 군함을 발견했다.",
+      "published_at": "2026-12-26T21:04:40Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "summary_ko": [
+        "미국 해군 군함이 크리스마스 이브에 쿠바 근처에서 발견되었다.",
+        "미국 officials가 군사 옵션을 고려하고 있다고 전해졌다.",
+        "쿠바와의 긴장이 고조되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_745a7afd",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "러시아, 키예프에 미사일 공격",
+      "preview_ko": "러시아가 키예프에 미사일 공격을 감행했다.",
+      "published_at": "2026-12-26T20:05:20Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "summary_ko": [
+        "러시아가 크리스마스 휴전 직후 키예프를 공격했다.",
+        "휴전이 끝난 직후 공격이 발생했다.",
+        "우크라이나와의 긴장이 다시 고조되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2882b444",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "골드만삭스, 2027년 주목할 주식 발표",
+      "preview_ko": "골드만삭스가 2027년 주목할 주식을 발표했다.",
+      "published_at": "2026-12-26T13:56:32Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+      "summary_ko": [
+        "골드만삭스가 2027년에 주목할 주식을 발표했다.",
+        "투자자들에게 매력적인 주식 목록을 제시했다.",
+        "주식 시장에 긍정적인 신호가 될 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에서 주목할 만한 주식의 동향을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2a643b6b",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "버핏 자녀, 버크셔 해서웨이 지배권 유지",
+      "preview_ko": "워렌 버핏의 자녀들이 버크셔 해서웨이 지배권을 유지하고 있다.",
+      "published_at": "2026-12-26T13:52:10Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "summary_ko": [
+        "워렌 E. 버핏의 유산이 버크셔 해서웨이 주식의 30%에 해당하는 투표권을 소유하게 되었다.",
+        "버핏 자녀들이 현재 버크셔 해서웨이를 지배하고 있다.",
+        "이는 향후 경영 방향에 중요한 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 투자자들은 버크셔 해서웨이의 경영 변화 여부를 주목할 필요가 있다."
+      },
+      "us_tickers": [
+        "BRK.A",
+        "BRK.B"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_5f2b2ec1",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "중국 주식, 미국 반도체 규제로 하락",
+      "preview_ko": "중국 블루칩 주식이 미국의 반도체 규제로 하락세를 보이고 있다.",
+      "published_at": "2026-12-25T05:23:17Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+      "summary_ko": [
+        "중국 블루칩 주식이 금요일에 하락하며 주간 2% 손실을 기록할 것으로 보인다.",
+        "미국의 반도체 규제 강화가 투자 심리를 위축시키고 있다.",
+        "이는 한국 반도체 업종에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 중국 주식 하락을 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "000001.SS"
+      ],
+      "moves_ko": [
+        "필라델피아 반도체 −0.90%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_3db8d5d1",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "preview_ko": "",
+      "published_at": "2026-12-25T02:26:05Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8695fe73",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "2026년 한국의 AI 붐과 KOSPI 변화",
+      "preview_ko": "한국의 AI 붐이 반도체 산업에 영향을 미쳤다.",
+      "published_at": "2026-12-24T06:41:17Z",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "summary_ko": [
+        "2026년 한국의 AI 붐이 반도체 산업에 큰 변화를 가져왔다.",
+        "AI가 공공 서비스와 대중문화에 도입되었다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 대형주가 AI 관련 주식의 상승세를 따라가는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_66b34390",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국과 중국, 무역 휴전 연장 소식",
+      "preview_ko": "미국과 중국의 무역 휴전 연장으로 주가 상승.",
+      "published_at": "2026-12-27T18:20:28Z",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+      "summary_ko": [
+        "미국과 중국이 무역 휴전을 연장했다는 소식이 전해졌다.",
+        "이로 인해 주식 시장이 상승세를 보였다.",
+        "무역 관계의 안정성이 긍정적인 영향을 미칠 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 수출 관련 업종의 긍정적인 반응 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "S&P 500 +0.71%",
+        "나스닥100 +0.50%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_198f2bb6",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI와 전쟁 우려로 미국 주식 하락",
+      "preview_ko": "AI와 전쟁 우려가 다시 부각되며 하락세를 보임.",
+      "published_at": "2026-12-27T16:24:09Z",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
+      "summary_ko": [
+        "미국 주식이 AI와 전쟁 우려로 하락했다.",
+        "투자자들은 불확실한 시장 상황에 주목하고 있다.",
+        "이러한 흐름은 한국 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 미국 주식 하락에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "SPY"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_92ed204e",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "중국 증권 그룹, 주식 시장 안정화 지원 촉구",
+      "preview_ko": "중국 증권 그룹이 주식 시장 안정화를 촉구했다.",
+      "published_at": "2026-12-27T07:04:56Z",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRHdzUjZGSUtiSVVBX2JBekx5b2JaS2YyM0tnLS1zcnItMVNYa0NLbHFudlhCRXVQdjZNbXA5eFhQZUJoS0ptY0dvdG1Tcm1rMzIwVGxqYnk2dEJxUUN0dVY1REVoUlFwUjZJMFdzUFZFZ0l1dmMxd21JS25kYW5XOC1VY0Myc1NQeUVybC1tNW9ZSi1jVW1ieVRMbFBoN1pXNktlTDkyOGhhY0FKZU8xRkVHbW1IYUw4TWQzVDE5bVpUbVBPUURtbWNRMmZQa0ZiQXo4Qg?oc=5",
+      "summary_ko": [
+        "중국 증권 그룹이 주식 시장 안정화를 위한 지원을 촉구했다.",
+        "이로 인해 중국 주식 시장의 변동성이 커질 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 중국 시장의 영향을 받을 수 있는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_f3cc48e3",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "중국 증권 그룹, 지원 촉구",
+      "preview_ko": "중국 증권 그룹이 주식 시장 지원을 촉구했다.",
+      "published_at": "2026-12-27T04:15:00Z",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5",
+      "summary_ko": [
+        "중국 증권 그룹이 주식 시장 안정화를 위한 지원을 촉구했다.",
+        "이로 인해 중국 주식 시장의 변동성이 커질 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 중국 시장의 영향을 받을 수 있는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_811aba5d",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 국가 부채 41조 달러에 근접",
+      "preview_ko": "높은 금리가 국가 부채에 미치는 영향 분석",
+      "published_at": "2026-12-27T20:44:43Z",
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5",
+      "summary_ko": [
+        "미국의 국가 부채가 41조 달러에 근접하고 있다.",
+        "높은 금리가 국가 부채에 미치는 비용에 대한 우려가 커지고 있다.",
+        "이로 인해 금리 인상에 대한 논의가 더욱 활발해질 것으로 보인다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_323f6ee9",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "넷플릭스와 코카콜라, 금리 인상에 대한 저항력 비교",
+      "preview_ko": "금리 인상에 따른 두 기업의 주가 저항력 분석",
+      "published_at": "2026-12-27T20:34:43Z",
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWZmNjJfb2pJbEFKOEdheUEzVi1Cd3RUX1VUSU5DUm5SZHdvVjVFUnF3Vlp2bzNaRjhFdzAwQmptVUotbDd3SjlST2xyaW9waks5cmRmSmtONGJPZVc1akZlS2V3cEdXa0kxY0xOYzVCVDA4V096by1ma05Td0tSMEpaUlVFUHBqZ28wY21OMWNoSGtJbzFZY1AzNG8?oc=5",
+      "summary_ko": [
+        "넷플릭스와 코카콜라의 주식이 금리 인상에 어떻게 반응할지 비교하고 있다.",
+        "각 기업의 재무 구조와 시장 반응이 주요 포인트로 언급된다.",
+        "투자자들은 두 기업의 안정성을 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [
+        "NFLX",
+        "KO"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_9c9517d8",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "2029년과 2030년 모기지 금리 예측",
+      "preview_ko": "향후 모기지 금리에 대한 예측과 전망",
+      "published_at": "2026-12-27T19:05:26Z",
+      "source": "Norada Real Estate Investments",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXdmTUZWUUszWFFJNjM5eUtLaWlKRk51djVwQkxfd2djZnlXaEE2VWw4dW9jV2g3Tm42Z3ZQRlh4OU1HMTBaaTYzWkx1ZmZNcW5vSW5FanFVT2lkMTVyY0Flc2tZOVpBd00zb0wwN25YNmNvQ3dfYm9Cc2c0NlhNMGdJUTdFWjQxd2RqNE9OTm1HdlV0eDJTM08yd3kwMHlpbWZDTVZ6Um1sUQ?oc=5",
+      "summary_ko": [
+        "2029년과 2030년의 모기지 금리에 대한 예측이 제시되고 있다.",
+        "금리 인상이 지속될 경우 모기지 시장에 미치는 영향이 우려된다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_914aae2a",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "2027년 주식 시장 전망: 부채, 금리, 인플레이션",
+      "preview_ko": "2027년 주식 시장에 대한 주요 전망",
+      "published_at": "2026-12-27T17:35:46Z",
+      "source": "STL.News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81QURwTVhLRWNLZHRzS2sxajZNVDM2RFJCYm9FdjQ1SWs2TlpyQlN4QUxMNlFHWTR3M1ZxQ3Bzb1NxVnh1R1dqcEZGZHFZOGcwcmJYRHhfN3pGX1NuU1dGcHB2blV4MzY1aGNYZlFzVHctaTU5QW9TelZBY1I?oc=5",
+      "summary_ko": [
+        "2027년 주식 시장 전망이 부채, 금리, 인플레이션을 중심으로 논의되고 있다.",
+        "투자자들은 이러한 요소들이 시장에 미치는 영향을 주의 깊게 살펴봐야 한다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    }
+  ],
+  "calendar_actuals": [],
+  "total_batches": 15,
+  "failed_batches": 0,
+  "picked": [
+    "n_5f2b2ec1",
+    "n_66b34390",
+    "n_92ed204e",
+    "n_198f2bb6",
+    "n_811aba5d",
+    "n_58f47530",
+    "n_5252244f",
+    "n_2a643b6b"
+  ],
+  "notes": [
+    "1 summaries replaced by titles: numbers not in article"
+  ],
+  "llm_usage": {
+    "gpt-4o-mini": 56034,
+    "gpt-5.5": 5628
+  }
+}

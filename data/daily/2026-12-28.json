@@ -1,0 +1,560 @@
+{
+  "schema_version": "1.1",
+  "run_date": "2026-12-28",
+  "weekday_ko": "월",
+  "us_session": "2026-12-24",
+  "us_market_closed": true,
+  "generated_at": "2026-12-27T21:22:13Z",
+  "run_status": "OK",
+  "banner": {
+    "level": "info",
+    "text_ko": "어젯밤 미국장은 휴장했습니다. 직전 거래일 기준입니다."
+  },
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "symbol": "^NDX",
+      "group": "index",
+      "required": true,
+      "value": 28003.51,
+      "unit": null,
+      "change": 138.47,
+      "change_pct": 0.5,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        27826.76,
+        27897.92,
+        27528.26,
+        27865.04,
+        28003.51
+      ],
+      "as_of": "2026-12-24T18:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형 비금융 기업 100개의 흐름을 보는 지수입니다. 국내 기술주와의 연결을 살펴보는 관찰 지표입니다."
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "symbol": "NQ=F",
+      "group": "futures",
+      "required": true,
+      "value": 28277.0,
+      "unit": null,
+      "change": 134.5,
+      "change_pct": 0.48,
+      "change_bp": null,
+      "contract": "2027-03",
+      "spark": [
+        27370.68,
+        28177.5,
+        27814.5,
+        28142.5,
+        28277.0
+      ],
+      "as_of": "2026-12-24T17:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "나스닥100 근월물 선물입니다. 미국장 마감 이후 분위기 변화를 보여주며, 현물과 기준 시각이 다를 수 있습니다."
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "symbol": "^GSPC",
+      "group": "index",
+      "required": true,
+      "value": 7430.93,
+      "unit": null,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        7301.33,
+        7349.16,
+        7318.07,
+        7378.44,
+        7430.93
+      ],
+      "as_of": "2026-12-24T18:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 대형주 시장 전반의 흐름을 확인하는 지수입니다."
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "symbol": "ES=F",
+      "group": "futures",
+      "required": true,
+      "value": 7496.5,
+      "unit": null,
+      "change": 55.0,
+      "change_pct": 0.74,
+      "change_bp": null,
+      "contract": "2027-03",
+      "spark": [
+        7215.06,
+        7414.75,
+        7383.5,
+        7441.5,
+        7496.5
+      ],
+      "as_of": "2026-12-24T17:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 근월물 선물입니다. 미국장 마감 이후에도 달라지는 시장 분위기를 볼 수 있습니다."
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "symbol": "^VIX",
+      "group": "volatility",
+      "required": true,
+      "value": 14.82,
+      "unit": null,
+      "change": -0.86,
+      "change_pct": -5.48,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        17.39,
+        17.0,
+        17.35,
+        15.68,
+        14.82
+      ],
+      "as_of": "2026-12-24T18:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "S&P 500 옵션 가격으로 계산한 시장의 예상 변동성입니다. 하락이 국내장 상승을 보장하지는 않습니다."
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "symbol": "^TNX",
+      "group": "rates",
+      "required": true,
+      "value": 5.03,
+      "unit": "%",
+      "change": 0.0,
+      "change_pct": null,
+      "change_bp": 0,
+      "contract": null,
+      "spark": [
+        4.98,
+        5.01,
+        5.01,
+        5.03,
+        5.03
+      ],
+      "as_of": "2026-12-24T18:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 10년 만기 국채 수익률입니다. 변화는 bp로 표시하며, 3bp는 0.03%포인트입니다."
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "symbol": "KRW=X",
+      "group": "fx",
+      "required": true,
+      "value": 1332.78,
+      "unit": "원",
+      "change": -3.55,
+      "change_pct": -0.27,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        1338.8,
+        1342.4,
+        1331.51,
+        1336.33,
+        1332.78
+      ],
+      "as_of": "2026-12-25T21:55:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "1달러당 원화 가격입니다. 값이 오르면 원화 약세를 뜻합니다. 역외 시세 기준이며 기준 시각을 함께 표시합니다."
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "symbol": "^SOX",
+      "group": "sector",
+      "required": false,
+      "value": 9743.25,
+      "unit": null,
+      "change": -88.02,
+      "change_pct": -0.9,
+      "change_bp": null,
+      "contract": null,
+      "spark": [
+        10194.41,
+        10125.62,
+        9662.64,
+        9831.27,
+        9743.25
+      ],
+      "as_of": "2026-12-24T18:00:00Z",
+      "source": "yfinance",
+      "stale": false,
+      "missing": false,
+      "description_ko": "미국 반도체 업종 지수입니다. 국내 반도체 업종과의 연결을 관찰하는 데 초점을 둡니다."
+    }
+  ],
+  "sentiment": {
+    "source": "VIX",
+    "vix": 14.82,
+    "score": 94,
+    "label": "극도의 탐욕",
+    "label_en": "EXTREME GREED",
+    "method": "vix_percentile_252d_v0",
+    "note_ko": "VIX 기반 자체 산출 · CNN Fear & Greed 아님"
+  },
+  "outlook": null,
+  "calendar": {
+    "released": [],
+    "upcoming": [],
+    "status": "ok"
+  },
+  "news": [
+    {
+      "id": "n_5f2b2ec1",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "중국 주식, 미국 반도체 규제로 하락",
+      "preview_ko": "중국 블루칩 주식이 미국의 반도체 규제로 하락세를 보이고 있다.",
+      "published_at": "2026-12-25T05:23:17Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+      "summary_ko": [
+        "중국 블루칩 주식이 금요일에 하락하며 주간 2% 손실을 기록할 것으로 보인다.",
+        "미국의 반도체 규제 강화가 투자 심리를 위축시키고 있다.",
+        "이는 한국 반도체 업종에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 중국 주식 하락을 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "000001.SS"
+      ],
+      "moves_ko": [
+        "필라델피아 반도체 −0.90%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_66b34390",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국과 중국, 무역 휴전 연장 소식",
+      "preview_ko": "미국과 중국의 무역 휴전 연장으로 주가 상승.",
+      "published_at": "2026-12-27T18:20:28Z",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+      "summary_ko": [
+        "미국과 중국이 무역 휴전을 연장했다는 소식이 전해졌다.",
+        "이로 인해 주식 시장이 상승세를 보였다.",
+        "무역 관계의 안정성이 긍정적인 영향을 미칠 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 수출 관련 업종의 긍정적인 반응 여부 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [
+        "S&P 500 +0.71%",
+        "나스닥100 +0.50%"
+      ],
+      "coverage": 1
+    },
+    {
+      "id": "n_92ed204e",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "중국 증권 그룹, 주식 시장 안정화 지원 촉구",
+      "preview_ko": "중국 증권 그룹이 주식 시장 안정화를 촉구했다.",
+      "published_at": "2026-12-27T07:04:56Z",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRHdzUjZGSUtiSVVBX2JBekx5b2JaS2YyM0tnLS1zcnItMVNYa0NLbHFudlhCRXVQdjZNbXA5eFhQZUJoS0ptY0dvdG1Tcm1rMzIwVGxqYnk2dEJxUUN0dVY1REVoUlFwUjZJMFdzUFZFZ0l1dmMxd21JS25kYW5XOC1VY0Myc1NQeUVybC1tNW9ZSi1jVW1ieVRMbFBoN1pXNktlTDkyOGhhY0FKZU8xRkVHbW1IYUw4TWQzVDE5bVpUbVBPUURtbWNRMmZQa0ZiQXo4Qg?oc=5",
+      "summary_ko": [
+        "중국 증권 그룹이 주식 시장 안정화를 위한 지원을 촉구했다.",
+        "이로 인해 중국 주식 시장의 변동성이 커질 것으로 예상된다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 중국 시장의 영향을 받을 수 있는지 확인."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_198f2bb6",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "AI와 전쟁 우려로 미국 주식 하락",
+      "preview_ko": "AI와 전쟁 우려가 다시 부각되며 하락세를 보임.",
+      "published_at": "2026-12-27T16:24:09Z",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
+      "summary_ko": [
+        "미국 주식이 AI와 전쟁 우려로 하락했다.",
+        "투자자들은 불확실한 시장 상황에 주목하고 있다.",
+        "이러한 흐름은 한국 시장에도 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 미국 주식 하락에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [
+        "SPY"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_811aba5d",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국 국가 부채 41조 달러에 근접",
+      "preview_ko": "높은 금리가 국가 부채에 미치는 영향 분석",
+      "published_at": "2026-12-27T20:44:43Z",
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5",
+      "summary_ko": [
+        "미국의 국가 부채가 41조 달러에 근접하고 있다.",
+        "높은 금리가 국가 부채에 미치는 비용에 대한 우려가 커지고 있다.",
+        "이로 인해 금리 인상에 대한 논의가 더욱 활발해질 것으로 보인다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_58f47530",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이란, 핵 활동 강화 중",
+      "preview_ko": "이란의 핵 활동이 이전보다 강해졌다고 주장.",
+      "published_at": "2026-12-27T13:42:06Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "summary_ko": [
+        "이란의 원자력청장이 핵 활동이 강화되었다고 밝혔다.",
+        "국제 검사단의 접근을 허용할 계획이 없다고 전했다.",
+        "중동의 핵 긴장이 다시 고조되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_5252244f",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이스라엘, 레바논 동부 공습 시작",
+      "preview_ko": "이스라엘의 공습으로 중동 긴장이 고조되고 있다.",
+      "published_at": "2026-12-27T19:33:03Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+      "summary_ko": [
+        "이스라엘이 레바논 동부에 공습을 단행했다.",
+        "이번 공습은 헤즈볼라 군 사령관의 사망 이후 발생했다.",
+        "중동 지역의 긴장이 다시 고조되고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_2a643b6b",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "버핏 자녀, 버크셔 해서웨이 지배권 유지",
+      "preview_ko": "워렌 버핏의 자녀들이 버크셔 해서웨이 지배권을 유지하고 있다.",
+      "published_at": "2026-12-26T13:52:10Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "summary_ko": [
+        "워렌 E. 버핏의 유산이 버크셔 해서웨이 주식의 30%에 해당하는 투표권을 소유하게 되었다.",
+        "버핏 자녀들이 현재 버크셔 해서웨이를 지배하고 있다.",
+        "이는 향후 경영 방향에 중요한 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 투자자들은 버크셔 해서웨이의 경영 변화 여부를 주목할 필요가 있다."
+      },
+      "us_tickers": [
+        "BRK.A",
+        "BRK.B"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "ORCL",
+      "name": "Oracle",
+      "change_pct": 1.88,
+      "theme": "클라우드 · 기업용 소프트웨어",
+      "momentum_ko": "",
+      "related_news_ids": [],
+      "kr_stocks": [
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        },
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "link": "same_theme",
+          "relation_ko": "클라우드"
+        }
+      ],
+      "mapping_source": "auto",
+      "mapping_reviewed": "2026-12-16"
+    }
+  ],
+  "themes_rule_ko": "S&P 500(+0.71%)보다 1%p 이상 오른 종목만",
+  "briefing": {
+    "direction": "flat",
+    "direction_ko": "보합 우세",
+    "confidence": "low",
+    "headline_ko": [
+      "미장 휴장,",
+      "반도체 먼저 확인."
+    ],
+    "headline_emphasis": "반도체",
+    "points": [
+      {
+        "title_ko": "휴장 영향",
+        "text_ko": "미장 휴장으로 미국 지수 신호는 제한적입니다."
+      },
+      {
+        "title_ko": "매크로",
+        "text_ko": "원 / 달러와 VIX 흐름을 함께 관찰합니다."
+      },
+      {
+        "title_ko": "국내 연결",
+        "text_ko": "반도체 규제 뉴스의 국내 반응을 확인합니다."
+      }
+    ],
+    "focus_chips": [
+      {
+        "label": "반도체",
+        "anchor": "#news"
+      },
+      {
+        "label": "클라우드 · 기업용 소프트웨어",
+        "anchor": "#themes"
+      }
+    ],
+    "risks_ko": [
+      "반도체 규제와 중국 시장 반응을 함께 확인합니다."
+    ],
+    "source": "gpt-5.5",
+    "label": "참고용"
+  },
+  "sources": [
+    {
+      "name": "yfinance",
+      "items": [
+        "NDX",
+        "NQ",
+        "SPX",
+        "ES",
+        "VIX",
+        "US10Y",
+        "USDKRW",
+        "SOX",
+        "themes"
+      ]
+    },
+    {
+      "name": "KRX 상장 목록(FinanceDataReader)",
+      "items": [
+        "themes"
+      ]
+    },
+    {
+      "name": "Forex Factory",
+      "items": [
+        "calendar"
+      ]
+    },
+    {
+      "name": "CNBC Top News RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "CNBC Markets RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "MarketWatch Top Stories RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - US stocks RSS",
+      "items": [
+        "news"
+      ]
+    },
+    {
+      "name": "Google News - Fed / rates RSS",
+      "items": [
+        "news"
+      ]
+    }
+  ],
+  "warnings": []
+}

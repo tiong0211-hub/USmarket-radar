@@ -1,0 +1,180 @@
+{
+  "run_date": "2026-12-28",
+  "us_market_closed": true,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 28003.51,
+      "unit": null,
+      "change_pct": 0.5,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 28277.0,
+      "unit": null,
+      "change_pct": 0.48,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7430.93,
+      "unit": null,
+      "change_pct": 0.71,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7496.5,
+      "unit": null,
+      "change_pct": 0.74,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 14.82,
+      "unit": null,
+      "change_pct": -5.48,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 5.03,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": 0
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1332.78,
+      "unit": "원",
+      "change_pct": -0.27,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 9743.25,
+      "unit": null,
+      "change_pct": -0.9,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 94,
+    "label": "극도의 탐욕",
+    "vix": 14.82
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "중국 주식, 미국 반도체 규제로 하락",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [
+        "필라델피아 반도체 −0.90%"
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 대형주가 중국 주식 하락을 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "미국과 중국, 무역 휴전 연장 소식",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [
+        "S&P 500 +0.71%",
+        "나스닥100 +0.50%"
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 수출 관련 업종의 긍정적인 반응 여부 확인."
+      }
+    },
+    {
+      "title_ko": "중국 증권 그룹, 주식 시장 안정화 지원 촉구",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 중국 시장의 영향을 받을 수 있는지 확인."
+      }
+    },
+    {
+      "title_ko": "AI와 전쟁 우려로 미국 주식 하락",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 증시가 미국 주식 하락에 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "미국 국가 부채 41조 달러에 근접",
+      "category": "macro_rates",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 직접 연결 고리 약함."
+      }
+    },
+    {
+      "title_ko": "이란, 핵 활동 강화 중",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      }
+    },
+    {
+      "title_ko": "이스라엘, 레바논 동부 공습 시작",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 시장에 미치는 직접적인 영향은 약함."
+      }
+    },
+    {
+      "title_ko": "버핏 자녀, 버크셔 해서웨이 지배권 유지",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 투자자들은 버크셔 해서웨이의 경영 변화 여부를 주목할 필요가 있다."
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "ORCL",
+      "change_pct": 1.88,
+      "theme": "클라우드 · 기업용 소프트웨어"
+    }
+  ],
+  "outlook": null
+}
