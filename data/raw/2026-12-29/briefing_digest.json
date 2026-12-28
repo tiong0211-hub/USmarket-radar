@@ -1,0 +1,203 @@
+{
+  "run_date": "2026-12-29",
+  "us_market_closed": false,
+  "indicators": [
+    {
+      "key": "NDX",
+      "label": "나스닥100",
+      "kind": "현물",
+      "value": 27924.63,
+      "unit": null,
+      "change_pct": -0.28,
+      "change_bp": null
+    },
+    {
+      "key": "NQ",
+      "label": "나스닥100",
+      "kind": "선물",
+      "value": 28198.0,
+      "unit": null,
+      "change_pct": -0.26,
+      "change_bp": null
+    },
+    {
+      "key": "SPX",
+      "label": "S&P 500",
+      "kind": "현물",
+      "value": 7418.97,
+      "unit": null,
+      "change_pct": -0.16,
+      "change_bp": null
+    },
+    {
+      "key": "ES",
+      "label": "S&P 500",
+      "kind": "선물",
+      "value": 7482.75,
+      "unit": null,
+      "change_pct": -0.15,
+      "change_bp": null
+    },
+    {
+      "key": "VIX",
+      "label": "CBOE VIX",
+      "kind": "변동성",
+      "value": 15.46,
+      "unit": null,
+      "change_pct": 4.32,
+      "change_bp": null
+    },
+    {
+      "key": "US10Y",
+      "label": "미국 10년물",
+      "kind": "금리",
+      "value": 5.04,
+      "unit": "%",
+      "change_pct": null,
+      "change_bp": 1
+    },
+    {
+      "key": "USDKRW",
+      "label": "원 / 달러",
+      "kind": "환율",
+      "value": 1338.48,
+      "unit": "원",
+      "change_pct": 0.17,
+      "change_bp": null
+    },
+    {
+      "key": "SOX",
+      "label": "필라델피아 반도체",
+      "kind": "업종",
+      "value": 9825.07,
+      "unit": null,
+      "change_pct": 0.84,
+      "change_bp": null
+    }
+  ],
+  "sentiment": {
+    "score": 82,
+    "label": "극도의 탐욕",
+    "vix": 15.46
+  },
+  "calendar_released": [],
+  "calendar_upcoming": [],
+  "top_news": [
+    {
+      "title_ko": "트럼프, 연준을 '가장 위험한 적'으로 지목",
+      "category": "macro_rates",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리 및 금융주에 미치는 영향을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "트럼프, 수출 통제 법안 서명 없이 법으로 통과",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종에 미치는 영향을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "트럼프, 캐나다 자동차 부품에 50% 관세 부과 예고",
+      "category": "geopolitics_commodities",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 자동차 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "2026년 한국, AI 붐으로 변화",
+      "category": "theme_earnings",
+      "importance": 4,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 및 AI 관련 주식의 반응 확인 필요"
+      }
+    },
+    {
+      "title_ko": "미국의 쿠바 공습에도 유가 하락",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 에너지 관련 주가가 유가 하락에 따라 약세로 출발하는지 확인"
+      }
+    },
+    {
+      "title_ko": "엔비디아, 2027년 반전의 주인공 될 가능성",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 동향을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "여행주, 2027년 매수 기회 제공",
+      "category": "theme_earnings",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 여행 관련 업종의 반응을 확인할 필요가 있다."
+      }
+    },
+    {
+      "title_ko": "이란의 핵 활동, 이전보다 강해져",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "moves_ko": [],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "중동 정세 불안정성이 한국 시장에 미치는 영향 확인"
+      }
+    }
+  ],
+  "themes": [
+    {
+      "us_ticker": "ASML",
+      "change_pct": 4.28,
+      "theme": "EUV 노광"
+    },
+    {
+      "us_ticker": "INTC",
+      "change_pct": 2.4,
+      "theme": "파운드리 · 첨단 공정"
+    },
+    {
+      "us_ticker": "NVO",
+      "change_pct": 2.37,
+      "theme": "바이오 · 비만치료제"
+    },
+    {
+      "us_ticker": "AMAT",
+      "change_pct": 2.17,
+      "theme": "반도체 장비"
+    },
+    {
+      "us_ticker": "AVGO",
+      "change_pct": 1.44,
+      "theme": "AI 반도체 · HBM"
+    },
+    {
+      "us_ticker": "VRT",
+      "change_pct": 1.09,
+      "theme": "데이터센터 · 전력 인프라"
+    }
+  ],
+  "outlook": {
+    "direction": "flat",
+    "strong": false
+  }
+}

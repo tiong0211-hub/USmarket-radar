@@ -1,0 +1,346 @@
+{
+  "articles": [
+    {
+      "id": "n_5b3efb4a",
+      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+      "link": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+      "summary": "Oil prices ‌dropped on Monday despite a brief spike following the U.S. military strike on Cuba.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T20:13:00Z"
+    },
+    {
+      "id": "n_ffe619cd",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T20:02:19Z"
+    },
+    {
+      "id": "n_d7b25c26",
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T19:56:55Z"
+    },
+    {
+      "id": "n_b89e3c93",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T19:49:20Z"
+    },
+    {
+      "id": "n_ee0100b9",
+      "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
+      "link": "https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html",
+      "summary": "Investors expect that the companies most able to navigate the new regulatory landscape will be the hyperscalers.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T19:33:35Z"
+    },
+    {
+      "id": "n_8eb6cbab",
+      "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
+      "link": "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html",
+      "summary": "The flight-tracking service FlightAware reported more than 800 cancellations and more than 1,100 delays in the U.S. on Monday.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T19:23:02Z"
+    },
+    {
+      "id": "n_59140a72",
+      "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
+      "link": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T18:21:59Z"
+    },
+    {
+      "id": "n_978f6012",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T18:11:48Z"
+    },
+    {
+      "id": "n_22fe071d",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T17:31:11Z"
+    },
+    {
+      "id": "n_25449720",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T17:16:45Z"
+    },
+    {
+      "id": "n_74287a3a",
+      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T16:59:21Z"
+    },
+    {
+      "id": "n_a3c8aaea",
+      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T16:52:31Z"
+    },
+    {
+      "id": "n_6387ed79",
+      "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
+      "link": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
+      "summary": "Josh Brown and Sean Russo revisit Marriott and Airbnb, comparing earnings, chart momentum and the stock levels they’re watching heading into 2027.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T16:00:01Z"
+    },
+    {
+      "id": "n_a2986c31",
+      "title": "Here's when it may make sense to reduce your 401(k) contributions",
+      "link": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T15:15:10Z"
+    },
+    {
+      "id": "n_3c7ecbbe",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T14:33:25Z"
+    },
+    {
+      "id": "n_10510f02",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T14:21:13Z"
+    },
+    {
+      "id": "n_11c3f79a",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T13:00:41Z"
+    },
+    {
+      "id": "n_5e30fd6b",
+      "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+      "link": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+      "summary": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T11:00:01Z"
+    },
+    {
+      "id": "n_5abde78c",
+      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+      "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+      "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T06:00:01Z"
+    },
+    {
+      "id": "n_645c1c50",
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-28T02:01:54Z"
+    },
+    {
+      "id": "n_58f47530",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-27T13:42:06Z"
+    },
+    {
+      "id": "n_c1edbd99",
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-27T06:00:01Z"
+    },
+    {
+      "id": "n_2a643b6b",
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-26T13:52:10Z"
+    },
+    {
+      "id": "n_d5444169",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-25T12:00:01Z"
+    },
+    {
+      "id": "n_3db8d5d1",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-25T02:26:05Z"
+    },
+    {
+      "id": "n_e837826b",
+      "title": "Business is booming in the year-round Christmas town",
+      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "source": "CNBC Top News",
+      "feed": "CNBC Top News",
+      "published_at": "2026-12-24T22:35:24Z"
+    },
+    {
+      "id": "n_8695fe73",
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "source": "CNBC Markets",
+      "feed": "CNBC Markets",
+      "published_at": "2026-12-28T03:51:54Z"
+    },
+    {
+      "id": "n_f3b43f83",
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T20:59:00Z"
+    },
+    {
+      "id": "n_f96a3436",
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T20:55:00Z"
+    },
+    {
+      "id": "n_477a8ba0",
+      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "summary": "When picking dividend stocks, look beyond simply the yield",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T19:31:00Z"
+    },
+    {
+      "id": "n_08a02b8b",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T19:15:00Z"
+    },
+    {
+      "id": "n_abcdc15b",
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T19:00:00Z"
+    },
+    {
+      "id": "n_39a1b62b",
+      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+      "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T18:13:00Z"
+    },
+    {
+      "id": "n_6b7f8817",
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T17:45:00Z"
+    },
+    {
+      "id": "n_f217052a",
+      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+      "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T17:06:00Z"
+    },
+    {
+      "id": "n_fd4422ba",
+      "title": "The retirement cost families aren’t talking about",
+      "link": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+      "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T16:55:00Z"
+    },
+    {
+      "id": "n_3a0a8f3f",
+      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+      "source": "MarketWatch Top Stories",
+      "feed": "MarketWatch Top Stories",
+      "published_at": "2026-12-28T15:58:00Z"
+    }
+  ],
+  "feeds_ok": [
+    "CNBC Top News",
+    "CNBC Markets",
+    "MarketWatch Top Stories"
+  ],
+  "notes": [
+    "Google News - US stocks: HTTPStatusError",
+    "Google News - Fed / rates: HTTPStatusError"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "run_date": "2026-12-29",
+  "us_session": "2026-12-28",
+  "started_at": "2026-12-28T21:20:55Z",
+  "finished_at": "2026-12-28T21:22:03Z",
+  "run_status": "DEGRADED",
+  "modules": {
+    "M1": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 0.5,
+      "error": null,
+      "notes": []
+    },
+    "M2": {
+      "status": "DEGRADED",
+      "attempts": 1,
+      "duration_s": 30.9,
+      "error": null,
+      "notes": [
+        "Google News - US stocks: HTTPStatusError",
+        "Google News - Fed / rates: HTTPStatusError"
+      ]
+    },
+    "M3": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 0.1,
+      "error": null,
+      "notes": []
+    },
+    "M4": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 0.9,
+      "error": null,
+      "notes": []
+    },
+    "M5": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 0.0,
+      "error": null,
+      "notes": []
+    },
+    "M12": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 0.0,
+      "error": null,
+      "notes": []
+    },
+    "M6": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 32.2,
+      "error": null,
+      "notes": [
+        "1 summaries replaced by titles: numbers not in article"
+      ]
+    },
+    "M7": {
+      "status": "DEGRADED",
+      "attempts": 1,
+      "duration_s": 0.7,
+      "error": null,
+      "notes": [
+        "KRX listing unavailable (ValueError): codes not checked, proposals skipped"
+      ]
+    },
+    "M8": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 2.6,
+      "error": null,
+      "notes": []
+    },
+    "M9": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 0.0,
+      "error": null,
+      "notes": []
+    },
+    "M10": {
+      "status": "SUCCEEDED",
+      "attempts": 1,
+      "duration_s": 0.0,
+      "error": null,
+      "notes": []
+    }
+  },
+  "indicators_missing": [],
+  "llm_usage": {
+    "gpt-4o-mini": 15076,
+    "gpt-5.5": 6815
+  }
+}

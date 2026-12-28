@@ -1,0 +1,465 @@
+{
+  "news": [
+    {
+      "id": "n_5b3efb4a",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "미국의 쿠바 공습에도 유가 하락",
+      "preview_ko": "미국의 쿠바 공습에도 유가가 하락했다.",
+      "published_at": "2026-12-28T20:13:00Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+      "summary_ko": [
+        "유가가 하락세를 보이고 있다.",
+        "미국의 쿠바 공습 이후 잠시 상승했으나 다시 하락했다.",
+        "유가 하락은 한국 시장에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 에너지 관련 주가가 유가 하락에 따라 약세로 출발하는지 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_74287a3a",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "엔비디아, 2027년 반전의 주인공 될 가능성",
+      "preview_ko": "엔비디아가 2027년 '반전' 주식으로 주목받고 있다.",
+      "published_at": "2026-12-28T16:59:21Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "summary_ko": [
+        "엔비디아가 2027년의 놀라운 '반대' 선택이 될 수 있다는 분석이 나왔다.",
+        "투자자들은 엔비디아의 주가 움직임에 주목하고 있다.",
+        "마이크 카우가 엔비디아 거래 전략을 공유했다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 반도체 업종의 동향을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVDA"
+      ],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_6387ed79",
+      "category": "theme_earnings",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "여행주, 2027년 매수 기회 제공",
+      "preview_ko": "여행주가 2027년 매수 기회를 제공하고 있다.",
+      "published_at": "2026-12-28T16:00:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
+      "summary_ko": [
+        "조쉬 브라운과 숀 루소가 여행주에 대한 분석을 진행했다.",
+        "메리어트와 에어비앤비의 실적과 차트 모멘텀을 비교했다.",
+        "2027년을 대비한 주식 수준을 주목하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 여행 관련 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_3c7ecbbe",
+      "category": "macro_rates",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "트럼프, 연준을 '가장 위험한 적'으로 지목",
+      "preview_ko": "트럼프가 연준을 '가장 위험한 적'으로 지목했다.",
+      "published_at": "2026-12-28T14:33:25Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "summary_ko": [
+        "트럼프가 연준에 대해 비판적인 발언을 했다.",
+        "그는 금리 인하를 촉구하고 있다.",
+        "연준의 정책이 경제에 미치는 영향에 대한 우려가 커지고 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금리 및 금융주에 미치는 영향을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_10510f02",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "트럼프, 수출 통제 법안 서명 없이 법으로 통과",
+      "preview_ko": "트럼프가 수출 통제 법안을 서명 없이 통과시킬 예정이다.",
+      "published_at": "2026-12-28T14:21:13Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "summary_ko": [
+        "트럼프가 반도체 수출 통제 법안에 대한 입장을 밝혔다.",
+        "법안이 자동으로 법으로 통과될 예정이다.",
+        "이 법안은 반도체 산업에 큰 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 업종에 미치는 영향을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 2
+    },
+    {
+      "id": "n_11c3f79a",
+      "category": "geopolitics_commodities",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "트럼프, 캐나다 자동차 부품에 50% 관세 부과 예고",
+      "preview_ko": "트럼프가 캐나다 자동차 부품에 50% 관세를 부과할 예정이다.",
+      "published_at": "2026-12-28T13:00:41Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "summary_ko": [
+        "트럼프가 캐나다와의 무역 협상 진전을 언급하며 관세 부과를 예고했다.",
+        "자동차 부품에 대한 관세 인상이 예상된다.",
+        "이 조치는 자동차 산업에 큰 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 자동차 업종의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_58f47530",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "이란의 핵 활동, 이전보다 강해져",
+      "preview_ko": "이란의 원자력 수장, 국제 검증단 수용 계획 없음.",
+      "published_at": "2026-12-27T13:42:06Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "summary_ko": [
+        "이란 원자력 기구 수장이 핵 활동이 이전보다 강해졌다고 언급했다.",
+        "이란은 국제 검증단의 수용 계획이 없다고 밝혔다.",
+        "이란의 핵 활동 강화는 중동 지역의 긴장을 높일 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "중동 정세 불안정성이 한국 시장에 미치는 영향 확인"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_c1edbd99",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "중국의 유사차, 서구 자동차업체에 도전",
+      "preview_ko": "BYD가 랜드로버 디자인 권리 문제 제기.",
+      "published_at": "2026-12-27T06:00:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "summary_ko": [
+        "중국 BYD가 랜드로버 디자인 권리를 도전하고 있다.",
+        "중국 차가 영국 신차 차트에서 상위를 차지하고 있다.",
+        "서구 자동차업체들은 중국의 도전에 직면하고 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 자동차 업종의 경쟁력 확인 필요"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_2a643b6b",
+      "category": "theme_earnings",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "버핏 자녀들, 버크셔 해서웨이 지배 유지",
+      "preview_ko": "워렌 버핏의 유산이 버크셔 해서웨이 지분 소유.",
+      "published_at": "2026-12-26T13:52:10Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "summary_ko": [
+        "워렌 E. 버핏의 유산이 버크셔 해서웨이의 30% 지분을 소유하게 되었다.",
+        "버핏 자녀들이 현재 버크셔 해서웨이를 지배하고 있다.",
+        "버핏의 유산이 기업의 향후 방향에 영향을 미칠 수 있다."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 투자자들의 대형주 투자 심리 확인 필요"
+      },
+      "us_tickers": [
+        "BRK.A",
+        "BRK.B"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_d5444169",
+      "category": "other",
+      "importance": 1,
+      "importance_label_ko": "",
+      "title_ko": "AI, 사이버 공격 가속화 중",
+      "preview_ko": "AI가 사이버 보안 전문가들에게 도전 과제.",
+      "published_at": "2026-12-25T12:00:01Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "summary_ko": [
+        "AI가 사이버 공격의 양상을 변화시키고 있다.",
+        "해커들은 여전히 기존의 침입 전술을 사용하고 있다.",
+        "사이버 보안 분야의 변화가 한국 시장에 미치는 영향 확인 필요."
+      ],
+      "kr_impact": {
+        "direction": "neutral",
+        "text": "국내 사이버 보안 업종의 동향 확인 필요"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3db8d5d1",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "preview_ko": "",
+      "published_at": "2026-12-25T02:26:05Z",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_8695fe73",
+      "category": "theme_earnings",
+      "importance": 4,
+      "importance_label_ko": "관찰 중요도 높음",
+      "title_ko": "2026년 한국, AI 붐으로 변화",
+      "preview_ko": "AI가 한국의 반도체 산업에 큰 영향을 미쳤다.",
+      "published_at": "2026-12-28T03:51:54Z",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "summary_ko": [
+        "2026년 한국의 AI 붐이 반도체 산업에 큰 변화를 가져왔다.",
+        "AI가 공공 서비스와 대중문화에까지 영향을 미쳤다.",
+        "한국의 기술 산업 변화가 국내 주식 시장에 미치는 영향 확인 필요."
+      ],
+      "kr_impact": {
+        "direction": "positive",
+        "text": "국내 반도체 및 AI 관련 주식의 반응 확인 필요"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 1
+    },
+    {
+      "id": "n_f3b43f83",
+      "category": "macro_rates",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "트럼프, 연준을 미국의 최대 적으로 지목",
+      "preview_ko": "트럼프, 연준의 금리 인상에 대한 우려 표명.",
+      "published_at": "2026-12-28T20:59:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "summary_ko": [
+        "트럼프가 연준을 미국의 최대 적이라고 언급했다.",
+        "월스트리트는 트럼프의 발언에 귀 기울이지 않고 있다.",
+        "연준의 금리 정책이 한국 시장에 미치는 영향 확인 필요."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 금융주에 미치는 영향 확인 필요"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f96a3436",
+      "category": "macro_rates",
+      "importance": 2,
+      "importance_label_ko": "",
+      "title_ko": "천연가스 가격 하락, 공급 과잉 우려",
+      "preview_ko": "온화한 날씨로 천연가스 가격이 하락했다.",
+      "published_at": "2026-12-28T20:55:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "summary_ko": [
+        "온화한 날씨로 천연가스 가격이 하락하고 있다.",
+        "쿠바의 운송 위험이 공급 과잉 우려를 증대시키고 있다.",
+        "국내 에너지 관련 주식의 반응 확인 필요."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 에너지 업종의 반응 확인 필요"
+      },
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_08a02b8b",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "preview_ko": "",
+      "published_at": "2026-12-28T19:15:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_abcdc15b",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "preview_ko": "",
+      "published_at": "2026-12-28T19:00:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_39a1b62b",
+      "category": "geopolitics_commodities",
+      "importance": 3,
+      "importance_label_ko": "업종 확산 관찰",
+      "title_ko": "중국에 대한 AI 칩 수출 통제의 영향",
+      "preview_ko": "AI 칩 수출 통제가 중국과의 무역에 미칠 영향.",
+      "published_at": "2026-12-28T18:13:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "summary_ko": [
+        "중국에 대한 AI 칩 수출 통제가 논의되고 있다.",
+        "이로 인해 광학 주식은 하락하고 희토류 주식은 상승 중이다.",
+        "트럼프의 발언이 중국의 보복을 촉발할 수 있다는 우려가 있다."
+      ],
+      "kr_impact": {
+        "direction": "negative",
+        "text": "국내 반도체 및 AI 관련 주식의 반응을 확인할 필요가 있다."
+      },
+      "us_tickers": [
+        "NVIDIA"
+      ],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_6b7f8817",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "preview_ko": "",
+      "published_at": "2026-12-28T17:45:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_f217052a",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+      "preview_ko": "",
+      "published_at": "2026-12-28T17:06:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_fd4422ba",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "The retirement cost families aren’t talking about",
+      "preview_ko": "",
+      "published_at": "2026-12-28T16:55:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    },
+    {
+      "id": "n_3a0a8f3f",
+      "category": "other",
+      "importance": 3,
+      "importance_label_ko": "요약 없음",
+      "title_ko": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "preview_ko": "",
+      "published_at": "2026-12-28T15:58:00Z",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "summary_ko": [],
+      "kr_impact": null,
+      "us_tickers": [],
+      "moves_ko": [],
+      "coverage": 0
+    }
+  ],
+  "calendar_actuals": [],
+  "total_batches": 4,
+  "failed_batches": 0,
+  "picked": [
+    "n_3c7ecbbe",
+    "n_10510f02",
+    "n_11c3f79a",
+    "n_8695fe73",
+    "n_5b3efb4a",
+    "n_74287a3a",
+    "n_6387ed79",
+    "n_58f47530"
+  ],
+  "notes": [
+    "1 summaries replaced by titles: numbers not in article"
+  ],
+  "llm_usage": {
+    "gpt-4o-mini": 15076,
+    "gpt-5.5": 3664
+  }
+}
