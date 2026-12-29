@@ -1,0 +1,39 @@
+{
+  "direction": "gap_down",
+  "direction_ko": "갭하락 우세",
+  "confidence": "medium",
+  "headline_ko": [
+    "미 증시 하락,",
+    "반도체 먼저 확인"
+  ],
+  "headline_emphasis": "반도체",
+  "points": [
+    {
+      "title_ko": "위험회피",
+      "text_ko": "나스닥100과 S&P 500이 동반 하락했습니다."
+    },
+    {
+      "title_ko": "금리부담",
+      "text_ko": "미국 10년물 +3bp가 기술주 부담으로 작용했습니다."
+    },
+    {
+      "title_ko": "국내연결",
+      "text_ko": "필라델피아 반도체 약세에 반도체를 관찰합니다."
+    }
+  ],
+  "focus_chips": [
+    {
+      "label": "반도체",
+      "anchor": "#news"
+    },
+    {
+      "label": "원전 · 전력",
+      "anchor": "#themes"
+    }
+  ],
+  "risks_ko": [
+    "오늘 밤 FOMC 의사록 확인 전 변동성을 주의합니다."
+  ],
+  "source": "gpt-5.5",
+  "label": "참고용"
+}
